@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2028 POTUS Candidate Watch</title>
+<meta name="description" content="A daily, even-handed tracker of the potential 2028 presidential candidates in both parties: what they said and did, their schedules, polls and video.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <p class="kicker">Updated twice a day · <span id="edition">Loading…</span></p>
+    <h1>2028 POTUS Candidate Watch</h1>
+    <p class="lede">What the potential 2028 presidential candidates in both parties said and did, where they're going, how they poll, and where to watch them.</p>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Party">
+        <button type="button" data-party="all" aria-pressed="true">Both parties</button>
+        <button type="button" data-party="D" aria-pressed="false">Democrats</button>
+        <button type="button" data-party="R" aria-pressed="false">Republicans</button>
+      </div>
+      <a class="howlink" href="about.html">How this works</a>
+    </div>
+    <p class="preview-note" id="preview-note" hidden>Preview: this build includes items that have not passed the accuracy check yet. It is not the public version.</p>
+  </header>
+
+  <nav class="jump" aria-label="Sections">
+    <a href="#race">The race</a><a href="#schedule">Schedule</a><a href="#watch">Watch</a><a href="#polls">Polls</a><a href="#markets">Markets</a><a href="#roster">Candidates</a><a href="#calendar">Calendar</a>
+  </nav>
+
+  <section id="race" class="card">
+    <div class="sh"><h2>The 2028 race</h2><span id="day-label"></span></div>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Group stories">
+        <button type="button" data-view="cand" aria-pressed="true">By candidate</button>
+        <button type="button" data-view="kind" aria-pressed="false">By story type</button>
+      </div>
+      <label class="pick">Day <select id="day"></select></label>
+    </div>
+    <div id="stories"><p class="empty">Loading…</p></div>
+    <p class="note">Tap a story for the details and the source.</p>
+    <h3 class="sub">Coverage, speeches &amp; appearances</h3>
+    <ul id="coverage" class="list"></ul>
+  </section>
+
+  <section id="schedule" class="card">
+    <div class="sh"><h2>Schedule</h2><span>Eastern time</span></div>
+    <div class="cols">
+      <div><h3>Today</h3><ul id="sched-today" class="list"></ul></div>
+      <div><h3>Coming up</h3><ul id="sched-next" class="list"></ul></div>
+    </div>
+    <p class="note">Confirmed: announced by the person, campaign or organizer. Reported: reported by a news outlet. Expected: on a calendar or set by law. Window: a period in which a decision is reported to be coming.</p>
+  </section>
+
+  <section id="watch" class="card">
+    <div class="sh"><h2>Watch</h2><span>Newest first</span></div>
+    <label class="pick">Show <select id="who"><option value="">Everyone</option></select></label>
+    <ul id="clips" class="vgrid"></ul>
+    <p class="note">Videos open on the original site.</p>
+  </section>
+
+  <section id="polls" class="card">
+    <div class="sh"><h2>Polls</h2><span>National polls</span></div>
+    <p class="explain"><b>Primary polls</b> ask a party's voters whom they want as the nominee. This is the race that matters now.</p>
+    <div class="cols">
+      <div class="pD"><h3>Democratic primary · 30-day average</h3><div id="avg-D"></div></div>
+      <div class="pR"><h3>Republican primary · 30-day average</h3><div id="avg-R"></div></div>
+    </div>
+    <p class="note">Average of national primary polls that ended within 30 days of the newest one. A candidate a pollster didn't test is left out of that poll. n is how many polls tested them.</p>
+    <details>
+      <summary>Show individual primary polls</summary>
+      <div id="poll-tables"></div>
+    </details>
+    <h3 class="sub">Who should be president</h3>
+    <p class="explain">All voters choose between one Democrat and one Republican. A sign of broad appeal, not of who wins the nomination.</p>
+    <ul id="matchups" class="mu"></ul>
+  </section>
+
+  <section id="markets" class="card">
+    <div class="sh"><h2>Prediction markets</h2><span>Prices, not polls</span></div>
+    <div class="seg" role="group" aria-label="Market">
+      <button type="button" data-market="dem" aria-pressed="true">Democratic nominee</button>
+      <button type="button" data-market="gop" aria-pressed="false">Republican nominee</button>
+      <button type="button" data-market="winner" aria-pressed="false">2028 winner</button>
+    </div>
+    <div id="odds"></div>
+    <p class="note">The price of a contract that pays out if the person wins, read as a rough percentage chance. Each exchange's time and link are shown under its column.</p>
+  </section>
+
+  <section id="roster" class="card">
+    <div class="sh"><h2>The candidates</h2><span>Everyone being tracked, with what they've said about running</span></div>
+    <input type="search" id="q" placeholder="Search names, roles, notes" aria-label="Search the candidates">
+    <div id="people" class="cols"></div>
+  </section>
+
+  <section id="calendar" class="card">
+    <div class="sh"><h2>2028 primary calendar</h2><span>As approved by each national party</span></div>
+    <div id="cal" class="cols"></div>
+    <div id="cal-shared" class="miles"></div>
+  </section>
+
+  <footer class="foot">
+    <p>Every item links to its source. Summaries are written in our own words. Before anything appears here, it is checked against its source. <a href="about.html">How this works</a></p>
+    <p id="built"></p>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
