@@ -1,7 +1,13 @@
 name: odds
 # Refreshes the prediction-market table in data/site.json from Kalshi, Polymarket US and PredictIt.
-# Scheduled runs are added only after the user approves the dry-run results.
+# Schedule approved by the user Dec 13, 2026. Times are UTC: 5:07 AM, 11:37 AM, 5:07 PM, 9:07 PM ET
+# in winter (one hour later in summer), chosen to stay clear of the 6:30 AM and 1 PM ET refreshes.
 on:
+  schedule:
+    - cron: "7 10 * * *"
+    - cron: "37 16 * * *"
+    - cron: "7 22 * * *"
+    - cron: "7 2 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
