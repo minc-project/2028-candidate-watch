@@ -1,12 +1,40 @@
 name: odds
+# Refreshes the prediction-market table in data/site.json from Kalshi, Polymarket US and PredictIt.
+# Scheduled runs are added only after the user approves the dry-run results.
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print only, write nothing"
+        type: boolean
+        default: true
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: odds
+  cancel-in-progress: false
 jobs:
-  probe:
+  odds:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/odds_probe.py
+      - name: Fetch odds
+        run: python3 tools/fetch_odds.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+      - name: Commit and push
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git config user.name "odds bot"
+          git config user.email "noreply@github.com"
+          git add data/site.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "odds: refresh from exchanges"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
+            # the twice-daily website update may have pushed first: redo on top of it
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/fetch_odds.py && git add data/site.json
+            git diff --cached --quiet && { echo "no changes"; exit 0; }
+            git commit -q -m "odds: refresh from exchanges"
+          done
+          echo "push failed"; exit 1
