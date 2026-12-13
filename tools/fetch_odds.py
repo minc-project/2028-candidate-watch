@@ -57,8 +57,14 @@ class Names:
         self.by_norm = {norm(r['name']).replace(' ', ''): r for r in roster}
         self.roster = roster
 
+    # one spelling per person across exchanges for people not on the candidate list
+    ALIASES = {'donaldjtrump': 'Donald Trump', 'mtaylorgreene': 'Marjorie Taylor Greene',
+               'stephenasmith': 'Stephen A. Smith'}
+
     def match(self, name):
         key = norm(name).replace(' ', '')
+        if key in self.ALIASES:
+            return {'name': self.ALIASES[key], 'party': None}
         if key in self.by_norm:                       # J.D. Vance -> JD Vance
             return self.by_norm[key]
         toks = norm(name).split()
@@ -72,7 +78,7 @@ class Names:
 
     def row(self, name, market, value):
         r = self.match(name)
-        party = r['party'] if r else {'dem': 'D', 'gop': 'R'}.get(market, '')
+        party = r['party'] if r and r.get('party') else {'dem': 'D', 'gop': 'R'}.get(market, '')
         return {'name': r['name'] if r else name.strip(), 'party': party, 'pct': value}
 
 
