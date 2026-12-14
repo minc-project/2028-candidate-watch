@@ -1,0 +1,50 @@
+name: feeds
+
+# Reads the tracker's RSS and Substack feeds (feeds/list.json) and saves the
+# last 48 hours of titles, links and dates to feeds/items.json, shortly before
+# each refresh (6:30 AM and 1 PM ET). Two times each, so it works in winter and summer.
+on:
+  schedule:
+    - cron: "47 9 * * *"
+    - cron: "47 10 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print the report; do not save"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read feeds
+        run: python3 tools/fetch_feeds.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+      - name: Save
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git config user.name "feeds bot"
+          git config user.email "noreply@github.com"
+          git add feeds/items.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "feeds: refresh"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
+            sleep 10
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/fetch_feeds.py && git add feeds/items.json
+            git diff --cached --quiet && { echo "no changes"; exit 0; }
+            git commit -q -m "feeds: refresh"
+          done
+          echo "push failed"; exit 1
