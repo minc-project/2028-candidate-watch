@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-15T12:11:20Z",
+"asOf": "2026-12-15T17:41:11Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,8 +9,8 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 20,
-"newest": "2026-12-15T11:12:16Z"
+"items": 21,
+"newest": "2026-12-15T13:06:29Z"
 },
 {
 "id": "cbs-politics",
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 29,
-"newest": "2026-12-15T11:14:05Z"
+"items": 27,
+"newest": "2026-12-15T17:30:29Z"
 },
 {
 "id": "cnn-politics",
@@ -40,7 +40,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-15T11:00:42Z"
+"newest": "2026-12-15T16:47:58Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://freebeacon.com/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
-"newest": "2026-12-15T10:00:12Z"
+"items": 7,
+"newest": "2026-12-15T15:00:51Z"
 },
 {
 "id": "national-review",
@@ -59,8 +59,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 11,
-"newest": "2026-12-15T11:00:00Z"
+"items": 12,
+"newest": "2026-12-15T16:32:52Z"
 },
 {
 "id": "nbc-politics",
@@ -69,8 +69,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 16,
-"newest": "2026-12-15T11:38:35Z"
+"items": 14,
+"newest": "2026-12-15T16:35:50Z"
 },
 {
 "id": "newsnation-politics",
@@ -79,8 +79,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 21,
-"newest": "2026-12-15T11:00:00Z"
+"items": 27,
+"newest": "2026-12-15T17:25:23Z"
 },
 {
 "id": "npr-politics",
@@ -90,37 +90,37 @@
 "ok": true,
 "status": 200,
 "items": 7,
-"newest": "2026-12-15T10:16:20Z"
+"newest": "2026-12-15T17:01:00Z"
 },
 {
 "id": "sub-almanac",
 "name": "Almanac of American Politics (Louis Jacobson)",
 "kind": "substack",
 "url": "https://almanacofamericanpolitics.substack.com/feed",
-"ok": true,
-"status": 200,
-"items": 4,
-"newest": "2026-12-14T16:01:58Z"
+"ok": false,
+"status": 403,
+"error": "HTTPError: HTTP Error 403: Forbidden",
+"items": 0
 },
 {
 "id": "sub-breaking-points",
 "name": "Breaking Points",
 "kind": "substack",
 "url": "https://breakingpoints.substack.com/feed",
-"ok": true,
-"status": 200,
-"items": 0,
-"newest": "2026-12-06T13:27:50Z"
+"ok": false,
+"status": 403,
+"error": "HTTPError: HTTP Error 403: Forbidden",
+"items": 0
 },
 {
 "id": "sub-cillizza",
 "name": "So What (Chris Cillizza)",
 "kind": "substack",
 "url": "https://chriscillizza.substack.com/feed",
-"ok": true,
-"status": 200,
-"items": 2,
-"newest": "2026-12-14T17:51:12Z"
+"ok": false,
+"status": 403,
+"error": "HTTPError: HTTP Error 403: Forbidden",
+"items": 0
 },
 {
 "id": "sub-downballot",
@@ -129,8 +129,8 @@
 "url": "https://www.the-downballot.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
-"newest": "2026-12-14T13:02:25Z"
+"items": 2,
+"newest": "2026-12-15T13:02:52Z"
 },
 {
 "id": "sub-free-press",
@@ -139,8 +139,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 15,
-"newest": "2026-12-15T11:01:06Z"
+"items": 16,
+"newest": "2026-12-15T14:00:27Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -149,8 +149,8 @@
 "url": "https://www.jimacosta.com/feed",
 "ok": true,
 "status": 200,
-"items": 3,
-"newest": "2026-12-14T22:21:02Z"
+"items": 5,
+"newest": "2026-12-15T17:08:04Z"
 },
 {
 "id": "sub-josh-barro",
@@ -237,10 +237,10 @@
 "name": "Middle of Somewhere (Salena Zito)",
 "kind": "substack",
 "url": "https://salenazito.substack.com/feed",
-"ok": true,
-"status": 200,
-"items": 2,
-"newest": "2026-12-15T12:02:03Z"
+"ok": false,
+"status": 403,
+"error": "HTTPError: HTTP Error 403: Forbidden",
+"items": 0
 },
 {
 "id": "sub-silver-bulletin",
@@ -250,7 +250,7 @@
 "ok": true,
 "status": 200,
 "items": 3,
-"newest": "2026-12-15T00:58:26Z"
+"newest": "2026-12-15T16:49:00Z"
 },
 {
 "id": "sub-strength-in-numbers",
@@ -259,7 +259,7 @@
 "url": "https://www.gelliottmorris.com/feed",
 "ok": true,
 "status": 200,
-"items": 2,
+"items": 1,
 "newest": "2026-12-14T14:11:39Z"
 },
 {
@@ -269,8 +269,8 @@
 "url": "https://www.readtangle.com/feed",
 "ok": true,
 "status": 200,
-"items": 3,
-"newest": "2026-12-14T16:50:02Z"
+"items": 4,
+"newest": "2026-12-15T16:50:00Z"
 },
 {
 "id": "sub-tara-palmeri",
@@ -287,10 +287,10 @@
 "name": "Real Patriotism (Terry Moran)",
 "kind": "substack",
 "url": "https://terrymoran.substack.com/feed",
-"ok": true,
-"status": 200,
-"items": 1,
-"newest": "2026-12-14T04:55:21Z"
+"ok": false,
+"status": 403,
+"error": "HTTPError: HTTP Error 403: Forbidden",
+"items": 0
 },
 {
 "id": "sub-zeteo",
@@ -300,7 +300,7 @@
 "ok": true,
 "status": 200,
 "items": 6,
-"newest": "2026-12-15T12:03:53Z"
+"newest": "2026-12-15T16:02:06Z"
 },
 {
 "id": "the-bulwark",
@@ -309,8 +309,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 14,
-"newest": "2026-12-15T03:17:45Z"
+"items": 15,
+"newest": "2026-12-15T16:37:06Z"
 },
 {
 "id": "the-dispatch",
@@ -329,8 +329,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-15T11:00:00Z"
+"items": 15,
+"newest": "2026-12-15T16:41:34Z"
 },
 {
 "id": "washington-examiner",
@@ -340,10 +340,370 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-15T12:00:00Z"
+"newest": "2026-12-15T17:26:36Z"
 }
 ],
 "items": [
+{
+"feed": "cbs-politics",
+"title": "U.S. agrees to sell Turkey F-35s, Trump says",
+"link": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+"published": "2026-12-15T17:30:29Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Congress could cut off the corporate moonshiners this week",
+"link": "https://www.washingtonexaminer.com/opinion/columnists/4834635/congress-moonshiners-ethanol-corporate-welfare/",
+"published": "2026-12-15T17:26:36Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump administration cut off disaster aid to Minnesota, Walz says",
+"link": "https://www.newsnationnow.com/politics/trump-administration-cut-off-disaster-aid-to-minnesota-walz-says/",
+"published": "2026-12-15T17:25:23Z"
+},
+{
+"feed": "sub-jim-acosta",
+"title": "Daily Update: G20 ‘Disaster’ Caught on Hot Mic, Trump Sucks Up To Putin, Judge Smacks Down Revenge Case, and More",
+"link": "https://www.jimacosta.com/p/daily-update-g20-disaster-caught",
+"published": "2026-12-15T17:08:04Z"
+},
+{
+"feed": "npr-politics",
+"title": "Trump puts himself at the center of G20 in Miami",
+"link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+"published": "2026-12-15T17:01:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "SpaceX’s stock gift to Trump Accounts raises questions beyond its dollar value",
+"link": "https://www.washingtonexaminer.com/restoring-america/community-family/4833727/spacex-trump-accounts-gift-children-stock-parents-need-to-know-rules-eligibility/",
+"published": "2026-12-15T17:00:00Z"
+},
+{
+"feed": "sub-tangle",
+"title": "SCOTUS hears third-country deportations case.",
+"link": "https://www.readtangle.com/scotus-third-country-deportations/",
+"published": "2026-12-15T16:50:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "GOP rep Dan Meuser apologies after telling reporter to 'drop dead'",
+"link": "https://www.newsnationnow.com/politics/pennsylvania-rep-dan-meuser-reporter-droip-dead/",
+"published": "2026-12-15T16:49:25Z"
+},
+{
+"feed": "sub-silver-bulletin",
+"title": "How popular is Donald Trump?",
+"link": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
+"published": "2026-12-15T16:49:00Z"
+},
+{
+"feed": "fox-politics",
+"title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
+"link": "https://www.foxnews.com/politics/russia-breaks-down-how-trump-could-end-ukraine-war-after-biden-europe-fell-short-much-more-realistic",
+"published": "2026-12-15T16:47:58Z"
+},
+{
+"feed": "washington-examiner",
+"title": "DC minimum wage petition garners enough signatures to qualify for ballot after fraud scandal",
+"link": "https://www.washingtonexaminer.com/news/business/4834592/dc-minimum-wage-petition-makes-ballot-signature-fraud/",
+"published": "2026-12-15T16:46:25Z"
+},
+{
+"feed": "cbs-politics",
+"title": "DOJ channels Trump to warn court of \"harm and death\" without arch",
+"link": "https://www.cbsnews.com/news/trump-justice-department-arch-construction-appeals-court/",
+"published": "2026-12-15T16:45:55Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Russia gets the G20 photos it wanted as Trump says the quiet part aloud",
+"link": "https://www.washingtonexaminer.com/news/washington-secrets/4834411/russia-gets-g20-photos-it-wanted/",
+"published": "2026-12-15T16:45:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Left-wing bloc of freshman Democrats backs Jeffries speakership in reversal of previous stance",
+"link": "https://www.washingtonexaminer.com/news/house/4834540/left-wing-freshman-democrats-support-jeffries-speaker/",
+"published": "2026-12-15T16:42:08Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Khanna set to hold rallies in Pennsylvania, California amid 2028 speculation",
+"link": "https://thehill.com/homenews/campaign/6281844-khanna-2027-rallies-president-speculation/",
+"published": "2026-12-15T16:41:34Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Hochul commits $350 million in subway safety funding in response to Jacky Liang’s death",
+"link": "https://www.washingtonexaminer.com/news/campaigns/state/4834482/hochul-commits-350-million-subway-safety-fund-following-jacky-liang-death/",
+"published": "2026-12-15T16:39:10Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Russia Just Released a Very Telling Photo From Mar-a-Lago (w/ Michael Weiss) | Morning Shots",
+"link": "https://www.thebulwark.com/p/russia-just-released-a-very-telling",
+"published": "2026-12-15T16:37:06Z"
+},
+{
+"feed": "nbc-politics",
+"title": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
+"link": "https://www.nbcnews.com/politics/justice-department/doj-argues-trumps-arch-isnt-built-public-risk-harm-death-rcna614713",
+"published": "2026-12-15T16:35:50Z"
+},
+{
+"feed": "washington-examiner",
+"title": "WATCH LIVE: Mike Johnson delivers final floor speech as House speaker",
+"link": "https://www.washingtonexaminer.com/news/house/4834594/watch-live-mike-johnson-final-floor-speech-as-speaker/",
+"published": "2026-12-15T16:34:38Z"
+},
+{
+"feed": "national-review",
+"title": "Is the Christmas Story About Immigration?",
+"link": "https://www.nationalreview.com/article/is-the-christmas-story-about-immigration",
+"published": "2026-12-15T16:32:52Z"
+},
+{
+"feed": "sub-silver-bulletin",
+"title": "How popular is the Iran War?",
+"link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
+"published": "2026-12-15T16:32:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Oversight Democrats release road map for Epstein investigation",
+"link": "https://www.washingtonexaminer.com/news/investigations/4834467/oversight-democrat-road-map-epstein-investigation/",
+"published": "2026-12-15T16:28:07Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
+"link": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
+"published": "2026-12-15T16:20:27Z"
+},
+{
+"feed": "fox-politics",
+"title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
+"link": "https://www.foxnews.com/politics/sickening-pelosi-tribute-president-bush-sparks-conservative-firestorm",
+"published": "2026-12-15T16:17:13Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Johnson gives final floor speech as House Speaker",
+"link": "https://thehill.com/homenews/house/6281312-watch-live-house-speaker-mike-johnson-final-floor-speech-gop/",
+"published": "2026-12-15T16:09:26Z"
+},
+{
+"feed": "sub-zeteo",
+"title": "No Answers for 120 Kids Killed at an Iranian School Nine Months Ago",
+"link": "https://zeteo.com/p/no-answers-for-120-kids-killed-at",
+"published": "2026-12-15T16:02:06Z"
+},
+{
+"feed": "fox-politics",
+"title": "Senate sends Melania Trump-backed foster care bill to president's desk",
+"link": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk",
+"published": "2026-12-15T16:00:42Z"
+},
+{
+"feed": "washington-examiner",
+"title": "America’s cyber responders can’t be everywhere at once",
+"link": "https://www.washingtonexaminer.com/op-eds/4833654/cybersecurity-incident-response-surge-capacity-cannot-call-same-responder/",
+"published": "2026-12-15T16:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "First Columbus, now the wrong Jackson",
+"link": "https://www.washingtonexaminer.com/op-eds/4833801/jackson-park-renamed-chicago/",
+"published": "2026-12-15T16:00:00Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump admin agrees to unwind DOGE layoff plans — but the union victory only goes so far",
+"link": "https://www.foxnews.com/politics/trump-admin-agrees-unwind-doge-layoff-plans-union-victory-only-goes-so-far",
+"published": "2026-12-15T15:59:50Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Most Democratic voters say Harris shouldn't run again: Survey",
+"link": "https://thehill.com/homenews/campaign/6281143-democrats-oppose-harris-2028/",
+"published": "2026-12-15T15:50:51Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Gov. Kathy Hochul boosts subway security amid concerns of NYC violence",
+"link": "https://www.nbcnews.com/news/us-news/gov-kathy-hochul-boosts-subway-security-concerns-nyc-violence-rcna614709",
+"published": "2026-12-15T15:50:08Z"
+},
+{
+"feed": "sub-jim-acosta",
+"title": "JAMM: Trump’s G20 Grift-A-Thon Edition",
+"link": "https://www.jimacosta.com/p/jamm-trumps-g20-grift-a-thon-edition",
+"published": "2026-12-15T15:48:08Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Democrats press Jon Ossoff to enter 2028 race: Join the live discussion",
+"link": "https://thehill.com/homenews/campaign/fight-for-2028/6281387-jon-ossoff-2028-presidential-race-democrats-pressures-live-discussion/",
+"published": "2026-12-15T15:38:45Z"
+},
+{
+"feed": "fox-politics",
+"title": "New docs offer glimpse into what happened inside Omar's house during surprise pre-dawn raid",
+"link": "https://www.foxnews.com/politics/new-docs-offer-glimpse-what-happened-inside-omars-house-during-surprise-pre-dawn-raid",
+"published": "2026-12-15T15:34:30Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Coyote grief study's federal funding pulled over alleged \"inhumane\" tactics",
+"link": "https://www.cbsnews.com/news/funding-coyote-grief-study-pulled-usda-national-science-foundation-inhumane-tactics/",
+"published": "2026-12-15T15:28:38Z"
+},
+{
+"feed": "fox-politics",
+"title": "Schumer gets early Christmas gift as GOP's Senate majority shrinks",
+"link": "https://www.foxnews.com/politics/schumer-gets-early-christmas-gift-gops-senate-majority-shrinks",
+"published": "2026-12-15T15:14:17Z"
+},
+{
+"feed": "free-beacon",
+"title": "Democrats Roll Out ‘Tax the Rich 2027’ ‘Menu’ of $6.5 Trillion in Tax Increases",
+"link": "https://freebeacon.com/democrats/democrats-roll-out-tax-the-rich-2027-menu-of-6-5-trillion-in-tax-increases/",
+"published": "2026-12-15T15:00:51Z"
+},
+{
+"feed": "fox-politics",
+"title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
+"link": "https://www.foxnews.com/politics/gop-congressman-leads-push-urging-texas-gov-elect-gina-hinojosa-extend-border-crackdown",
+"published": "2026-12-15T15:00:23Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Banned Nvidia chips now powering some Chinese defense projects",
+"link": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+"published": "2026-12-15T14:43:32Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Lawmakers race to finish defense, college sports, surveillance bills",
+"link": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
+"published": "2026-12-15T14:39:16Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "New Mexico's governor-elect Deb Haaland calls affordability a 'top priority'",
+"link": "https://www.newsnationnow.com/morninginamerica/new-mexicos-gov-elect-deb-haaland-says-affordability-is-top-priority/",
+"published": "2026-12-15T14:36:39Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Vance Has Jokes",
+"link": "https://www.thebulwark.com/p/vance-has-jokes-they-suck-g20-trump-putin-miller-deportations-2028",
+"published": "2026-12-15T14:29:43Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Watch live: Trump joins world leaders for signing ceremony amid G20 summit",
+"link": "https://www.newsnationnow.com/politics/watch-live-trump-joins-world-leaders-for-signing-ceremony-amid-g20-summit/",
+"published": "2026-12-15T14:08:50Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+"link": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+"published": "2026-12-15T14:08:45Z"
+},
+{
+"feed": "sub-free-press",
+"title": "This Week in Canada: The Right to Life, Liberty, and Fentanyl",
+"link": "https://www.thefp.com/p/this-week-in-canada-the-right-to-life-liberty-fentanyl",
+"published": "2026-12-15T14:00:27Z"
+},
+{
+"feed": "fox-politics",
+"title": "WHAT DO YOU THINK? George W Bush praises Nancy Pelosi",
+"link": "https://www.foxnews.com/politics/what-do-you-think-george-w-bush-praises-nancy-pelosi",
+"published": "2026-12-15T13:46:13Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Congress to hold Kratom hearing, popular gas station drug",
+"link": "https://www.newsnationnow.com/morninginamerica/congress-holds-kratom-hearing-popular-gas-station-drug/",
+"published": "2026-12-15T13:21:40Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump tells G20 leaders he doesn't respect some of them 'even the slightest'",
+"link": "https://www.newsnationnow.com/politics/trump-g20-leaders-respect/",
+"published": "2026-12-15T13:15:32Z"
+},
+{
+"feed": "sub-tangle",
+"title": "My five favorite books of 2026.",
+"link": "https://www.readtangle.com/my-five-favorite-books-of-2026/",
+"published": "2026-12-15T13:10:36Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump admin cuts off federal aid to Minnesota amid 'rampant' fraud",
+"link": "https://www.foxnews.com/politics/trump-admin-cuts-federal-aid-minnesota-amid-rampant-fraud",
+"published": "2026-12-15T13:07:24Z"
+},
+{
+"feed": "abc-politics",
+"title": "The next Congress inherits a looming Social Security crisis. And the clock is ticking",
+"link": "https://abcnews.com/Politics/wireStory/congress-inherits-looming-social-security-crisis-clock-ticking-138935422",
+"published": "2026-12-15T13:06:29Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump puts Mamdani in a bind with Liang Jiecai pressure campaign",
+"link": "https://www.newsnationnow.com/politics/trump-puts-mamdani-in-a-bind-with-jacky-liang-pressure-campaign/",
+"published": "2026-12-15T13:04:08Z"
+},
+{
+"feed": "sub-downballot",
+"title": "Morning Digest: Arizona Republicans just landed their first Senate candidate. They’d probably prefer another.",
+"link": "https://www.the-downballot.com/p/morning-digest-arizona-republicans",
+"published": "2026-12-15T13:02:52Z"
+},
+{
+"feed": "nbc-politics",
+"title": "House Democrats release a road map of how they’ll continue the Epstein investigation",
+"link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635",
+"published": "2026-12-15T13:00:40Z"
+},
+{
+"feed": "fox-politics",
+"title": "EXCLUSIVE: Trump’s nationwide crime crackdown gains momentum as governors rally behind White House",
+"link": "https://www.foxnews.com/politics/exclusive-trumps-nationwide-crime-crackdown-gains-momentum-governors-rally-white-house",
+"published": "2026-12-15T13:00:13Z"
+},
+{
+"feed": "cbs-politics",
+"title": "What to know about the G20 summit at Trump's Doral resort",
+"link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+"published": "2026-12-15T12:37:55Z"
+},
+{
+"feed": "npr-politics",
+"title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+"link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+"published": "2026-12-15T12:31:01Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Putin’s Controversial Return to G20 Summit Fuels Tensions",
+"link": "https://www.today.com/video/russia-s-putin-makes-speech-via-videoconference-at-g20-275292229518",
+"published": "2026-12-15T12:29:07Z"
+},
+{
+"feed": "fox-politics",
+"title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
+"link": "https://www.foxnews.com/politics/former-president-george-w-bush-credits-pelosi-patriotism-faith-compassion",
+"published": "2026-12-15T12:20:12Z"
+},
 {
 "feed": "sub-politics-war-room",
 "title": "ROLE OF TRUMP PRESS SECRETARY: SYCOPHANCY",
@@ -352,27 +712,9 @@
 },
 {
 "feed": "sub-zeteo",
-"title": "Wanna Hear JD Vance’s Sick Joke?",
+"title": "First Draft: Wanna Hear JD Vance’s Sick Joke?",
 "link": "https://zeteo.com/p/wanna-hear-jd-vances-sick-joke",
 "published": "2026-12-15T12:03:53Z"
-},
-{
-"feed": "sub-salena-zito",
-"title": "America’s small colleges are closing. Their communities pay the price.",
-"link": "https://salenazito.substack.com/p/americas-small-colleges-are-closing",
-"published": "2026-12-15T12:02:03Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Gadi Eisenkot and JD Vance are making the same dangerous mistake on Iran",
-"link": "https://www.washingtonexaminer.com/op-eds/4833785/iran-containment-regime-change-gadi-eisenkot/",
-"published": "2026-12-15T12:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Mike Johnson tees up votes on annual defense and spy powers bills after revolt",
-"link": "https://www.washingtonexaminer.com/news/4834351/mike-johnson-house-fisa-extension/",
-"published": "2026-12-15T12:00:00Z"
 },
 {
 "feed": "the-dispatch",
@@ -382,7 +724,7 @@
 },
 {
 "feed": "nbc-politics",
-"title": "I don’t like or respect some of you, Trump tells world leaders at G20",
+"title": "U.S. officials share drinks with Putin’s top diplomat as Trump chides world leaders",
 "link": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
 "published": "2026-12-15T11:38:35Z"
 },
@@ -391,12 +733,6 @@
 "title": "Two shootings motivated by hate. Two different responses from Congress.",
 "link": "https://popular.info/p/two-shootings-motivated-by-hate-two",
 "published": "2026-12-15T11:31:23Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Banned Nvidia chips now powering some Chinese defense projects",
-"link": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
-"published": "2026-12-15T11:14:05Z"
 },
 {
 "feed": "abc-politics",
@@ -459,30 +795,6 @@
 "published": "2026-12-15T11:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "How PepsiCo’s stock can recover",
-"link": "https://www.washingtonexaminer.com/opinion/4833483/how-pepsico-stock-can-recover/",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Putting America first means paying attention to Africa",
-"link": "https://www.washingtonexaminer.com/op-eds/4833814/america-first-national-security-sahel-sudan/",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Spain’s Prado honors its people. The Smithsonian shames ours",
-"link": "https://www.washingtonexaminer.com/in_focus/4834018/spain-prado-honors-its-people-smithsonian-shames-ours/",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "New England lobstermen ask Trump DOJ to investigate possible price fixing: ‘Economic emergency’",
-"link": "https://www.washingtonexaminer.com/news/justice/4834123/new-england-lobstermen-doj-investigate-price-fixing/",
-"published": "2026-12-15T11:00:00Z"
-},
-{
 "feed": "fox-politics",
 "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
 "link": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
@@ -517,18 +829,6 @@
 "title": "OpenAI Has Courted the Trump Administration. Its Grants Tell a Different Story.",
 "link": "https://freebeacon.com/trump-administration/openai-has-courted-the-trump-administration-its-grants-tell-a-different-story-2/",
 "published": "2026-12-15T10:00:11Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Eisenkot has Trump’s enthusiastic support if fragile alliance survives internal conflict and Netanyahu’s attacks",
-"link": "https://www.washingtonexaminer.com/news/world/4833290/eisenkot-trump-support-alliance-survives-netanyahu/",
-"published": "2026-12-15T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Christmas delivery from Mamdani — less affordability",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4833543/christmas-delivery-mamdani-less-affordability/",
-"published": "2026-12-15T10:00:00Z"
 },
 {
 "feed": "sub-national-press",
@@ -573,22 +873,10 @@
 "published": "2026-12-15T06:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump tells G20 leaders there are ‘a few I don’t respect even in the slightest’",
-"link": "https://www.washingtonexaminer.com/news/white-house/4834371/trump-g20-leaders-no-respect/",
-"published": "2026-12-15T05:10:10Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
 "link": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
 "published": "2026-12-15T04:27:50Z"
-},
-{
-"feed": "washington-examiner",
-"title": "California Supreme Court signals Newsom one vote short of death row commutations",
-"link": "https://www.washingtonexaminer.com/news/justice/4834350/california-supreme-court-newsom-vote-death-row/",
-"published": "2026-12-15T03:49:55Z"
 },
 {
 "feed": "sub-free-press",
@@ -625,12 +913,6 @@
 "title": "'Mr. Trump, just veto it': Cuomo on delayed signing of Epstein bill",
 "link": "https://www.newsnationnow.com/cuomo-show/trump-veto-it-cuomo-epstein-bill/",
 "published": "2026-12-15T01:59:17Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Judge dismisses DOJ's latest attempt to charge James Comey",
-"link": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
-"published": "2026-12-15T01:51:16Z"
 },
 {
 "feed": "abc-politics",
@@ -747,12 +1029,6 @@
 "published": "2026-12-14T23:24:20Z"
 },
 {
-"feed": "cbs-politics",
-"title": "Congress juggles major legislation on key issues in final days",
-"link": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
-"published": "2026-12-14T23:20:51Z"
-},
-{
 "feed": "sub-free-press",
 "title": "Rod Dreher: The Occult Is Going Mainstream",
 "link": "https://www.thefp.com/p/rod-dreher-occult-mainstream-america-religion",
@@ -817,12 +1093,6 @@
 "title": "GOP looks to salvage Trump agenda; Dems see little reason to play ball",
 "link": "https://www.newsnationnow.com/politics/gop-salvage-trump-agenda/",
 "published": "2026-12-14T22:03:56Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Microsoft president on AI safeguards: ‘We need to wake up before it’s too late’",
-"link": "https://www.nbcnews.com/meet-the-press/video/microsoft-president-on-ai-safeguards-we-need-to-wake-up-before-it-s-too-late-275253829864",
-"published": "2026-12-14T22:01:42Z"
 },
 {
 "feed": "npr-politics",
@@ -945,22 +1215,10 @@
 "published": "2026-12-14T18:39:14Z"
 },
 {
-"feed": "cbs-politics",
-"title": "What to know as G20 summit kicks off at Trump's Doral resort",
-"link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-"published": "2026-12-14T18:35:36Z"
-},
-{
 "feed": "fox-politics",
 "title": "DeSantis gives clear answer on possible 2030 campaign",
 "link": "https://www.foxnews.com/politics/desantis-gives-clear-answer-possible-2030-campaign",
 "published": "2026-12-14T18:19:33Z"
-},
-{
-"feed": "sub-cillizza",
-"title": "💥 The 2028 Democratic Race Just Got Blown Wide Open. Here’s My New Top 10.",
-"link": "https://chriscillizza.substack.com/p/the-2028-democratic-race-just-got",
-"published": "2026-12-14T17:51:12Z"
 },
 {
 "feed": "fox-politics",
@@ -1095,12 +1353,6 @@
 "published": "2026-12-14T16:02:07Z"
 },
 {
-"feed": "sub-almanac",
-"title": "Fred Wellman (D), Missouri’s 2nd District",
-"link": "https://almanacofamericanpolitics.substack.com/p/fred-wellman-d-missouris-2nd-district",
-"published": "2026-12-14T16:01:58Z"
-},
-{
 "feed": "fox-politics",
 "title": "Florida turns into a fortress as Trump welcomes world leaders amid heightened security",
 "link": "https://www.foxnews.com/politics/florida-turns-fortress-trump-welcomes-world-leaders-amid-heightened-security",
@@ -1111,12 +1363,6 @@
 "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
 "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509",
 "published": "2026-12-14T16:00:47Z"
-},
-{
-"feed": "fox-politics",
-"title": "Ilhan Omar raid docs remain sealed as DOJ scores major win against 15 media outlets",
-"link": "https://www.foxnews.com/politics/ilhan-omar-raid-docs-sealed-doj-scores-major-win-media-outlets-ongoing-probe",
-"published": "2026-12-14T15:59:37Z"
 },
 {
 "feed": "sub-jim-acosta",
@@ -1137,28 +1383,10 @@
 "published": "2026-12-14T15:37:20Z"
 },
 {
-"feed": "sub-almanac",
-"title": "Jake Johnson (DFL), Minnesota’s 1st District",
-"link": "https://almanacofamericanpolitics.substack.com/p/jake-johnson-d-minnesotas-1st-district",
-"published": "2026-12-14T15:00:38Z"
-},
-{
-"feed": "sub-silver-bulletin",
-"title": "How popular is Donald Trump?",
-"link": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
-"published": "2026-12-14T14:50:00Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Trump-created panel says no active criminal probe of Lisa Cook",
 "link": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
 "published": "2026-12-14T14:45:44Z"
-},
-{
-"feed": "sub-silver-bulletin",
-"title": "How popular is the Iran War?",
-"link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
-"published": "2026-12-14T14:40:00Z"
 },
 {
 "feed": "the-bulwark",
@@ -1191,12 +1419,6 @@
 "published": "2026-12-14T14:02:31Z"
 },
 {
-"feed": "sub-almanac",
-"title": "William Lawrence (D), Michigan’s 7th District",
-"link": "https://almanacofamericanpolitics.substack.com/p/will-lawrence-d-michigans-7th-district",
-"published": "2026-12-14T14:02:03Z"
-},
-{
 "feed": "the-dispatch",
 "title": "Two Smug Rich Guys Being Wrong About Stuff",
 "link": "https://thedispatch.com/newsletter/wanderland/obama-ezra-klein-federal-spending/",
@@ -1207,12 +1429,6 @@
 "title": "Nithya Raman sworn in as Los Angeles mayor",
 "link": "https://www.cbsnews.com/news/nithya-raman-sworn-in-los-angeles-mayor/",
 "published": "2026-12-14T13:54:41Z"
-},
-{
-"feed": "fox-politics",
-"title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
-"link": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
-"published": "2026-12-14T13:28:07Z"
 },
 {
 "feed": "cbs-politics",
@@ -1233,22 +1449,10 @@
 "published": "2026-12-14T12:20:45Z"
 },
 {
-"feed": "fox-politics",
-"title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
-"link": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
-"published": "2026-12-14T12:15:31Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Read full episode transcripts of \"Face the Nation with Margaret Brennan\" from 2026",
 "link": "https://www.cbsnews.com/face-the-nation/transcripts/",
 "published": "2026-12-14T12:08:08Z"
-},
-{
-"feed": "fox-politics",
-"title": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low",
-"link": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
-"published": "2026-12-14T12:02:52Z"
 },
 {
 "feed": "npr-politics",
@@ -1257,22 +1461,10 @@
 "published": "2026-12-14T12:02:02Z"
 },
 {
-"feed": "fox-politics",
-"title": "Chinese 3D printers used at US nuclear weapons lab as Pentagon ban on foreign tech looms",
-"link": "https://www.foxnews.com/politics/chinese-3d-printers-us-nuclear-weapons-lab-pentagon-ban-foreign-tech-looms",
-"published": "2026-12-14T12:00:08Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
 "link": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
 "published": "2026-12-14T11:54:21Z"
-},
-{
-"feed": "sub-salena-zito",
-"title": "At Bedford Springs, a Pastry Chef With No Carpentry Skills Builds the Alleghenies’ Biggest Gingerbread House",
-"link": "https://salenazito.substack.com/p/at-bedford-springs-a-pastry-chef",
-"published": "2026-12-14T11:46:53Z"
 },
 {
 "feed": "abc-politics",
@@ -1303,12 +1495,6 @@
 "title": "What the Milwaukee Mosque Shooter Believed. Plus. . .",
 "link": "https://www.thefp.com/p/what-the-milwaukee-mosque-shooter",
 "published": "2026-12-14T11:02:47Z"
-},
-{
-"feed": "fox-politics",
-"title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
-"link": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
-"published": "2026-12-14T11:00:03Z"
 },
 {
 "feed": "national-review",
@@ -1371,12 +1557,6 @@
 "published": "2026-12-14T10:00:37Z"
 },
 {
-"feed": "fox-politics",
-"title": "Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre'",
-"link": "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre",
-"published": "2026-12-14T10:00:18Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Medicaid fraying under Trump's work rules: \"This is ridiculous\"",
 "link": "https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/",
@@ -1413,12 +1593,6 @@
 "published": "2026-12-14T05:13:27Z"
 },
 {
-"feed": "sub-terry-moran",
-"title": "“The darkest evening of the year”",
-"link": "https://terrymoran.substack.com/p/the-darkest-evening-of-the-year",
-"published": "2026-12-14T04:55:21Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Vance draws Trump-Reagan economic parallels, says globalism era 'is over'",
 "link": "https://www.newsnationnow.com/politics/vance-trump-reagan-economic-parallels-globalism-era-over/",
@@ -1437,12 +1611,6 @@
 "published": "2026-12-14T03:43:37Z"
 },
 {
-"feed": "fox-politics",
-"title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
-"link": "https://www.foxnews.com/politics/georgia-mayor-escorted-meeting-refusing-give-gavel-council-adopts-ouster-charges",
-"published": "2026-12-14T03:28:15Z"
-},
-{
 "feed": "sub-free-press",
 "title": "What the Milwaukee Mosque Shooter Believed",
 "link": "https://www.thefp.com/p/the-obsessions-of-the-milwaukee-mosque-shooter-white-supremacists",
@@ -1453,12 +1621,6 @@
 "title": "How the American Bar Association Lost Its Way",
 "link": "https://www.thefp.com/p/how-the-american-bar-association-lawyer-law-trump",
 "published": "2026-12-14T03:10:03Z"
-},
-{
-"feed": "fox-politics",
-"title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
-"link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
-"published": "2026-12-14T03:09:24Z"
 },
 {
 "feed": "sub-free-press",
@@ -1477,12 +1639,6 @@
 "title": "Mike Johnson’s Endgame and Pelosi Says Goodbye",
 "link": "https://www.politicspoliticspolitics.com/p/mike-johnsons-endgame-and-pelosi",
 "published": "2026-12-14T02:23:59Z"
-},
-{
-"feed": "fox-politics",
-"title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
-"link": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
-"published": "2026-12-14T02:18:10Z"
 },
 {
 "feed": "cbs-politics",
@@ -1519,12 +1675,6 @@
 "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
 "link": "https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520",
 "published": "2026-12-14T01:03:36Z"
-},
-{
-"feed": "fox-politics",
-"title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
-"link": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
-"published": "2026-12-14T00:58:26Z"
 },
 {
 "feed": "cbs-politics",
@@ -1611,40 +1761,10 @@
 "published": "2026-12-13T20:45:18Z"
 },
 {
-"feed": "cbs-politics",
-"title": "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-"link": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/",
-"published": "2026-12-13T20:26:52Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Transcript: Rep. Dan Crenshaw on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-"link": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
-"published": "2026-12-13T20:26:34Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Transcript: Sen. Tammy Duckworth on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-"link": "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/",
-"published": "2026-12-13T20:26:13Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Transcript: Rep. Jim Himes on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-"link": "https://www.cbsnews.com/news/jim-himes-connecticut-democrat-face-the-nation-transcript-12-13-2026/",
-"published": "2026-12-13T20:25:53Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Ernst praises Rubio, Huckabee Sanders, Vance amid 2028 speculation",
 "link": "https://www.newsnationnow.com/the-hill/the-hill-sunday/ernst-rubio-huckabee-sanders-vance-presidential-run-2028/",
 "published": "2026-12-13T19:37:57Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Ernst praises Rubio, Sarah Huckabee Sanders, Vance amid 2028 speculation",
-"link": "https://thehill.com/homenews/campaign/6277543-ernst-names-2028-gop-contenders/",
-"published": "2026-12-13T19:11:29Z"
 },
 {
 "feed": "cbs-politics",
@@ -1657,102 +1777,6 @@
 "title": "Chaos in the White House (w/ Sarah Matthews) | Bulwark on Sunday",
 "link": "https://www.thebulwark.com/p/chaos-in-the-white-house-w-sarah",
 "published": "2026-12-13T18:05:08Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Newsom's death row commutations spark clash over governor's power",
-"link": "https://www.newsnationnow.com/crime/california-supreme-court-gavin-newsom-death-penalty-commute/",
-"published": "2026-12-13T16:34:28Z"
-},
-{
-"feed": "sub-cillizza",
-"title": "Worst Week in Washington 🫠",
-"link": "https://chriscillizza.substack.com/p/worst-week-in-washington-02d",
-"published": "2026-12-13T16:25:47Z"
-},
-{
-"feed": "cbs-politics",
-"title": "12/13: Face The Nation",
-"link": "https://www.cbsnews.com/video/121326-face-the-nation/",
-"published": "2026-12-13T15:30:00Z"
-},
-{
-"feed": "sub-zeteo",
-"title": "Paul Krugman on the Bad Economics of Trump and AI",
-"link": "https://zeteo.com/p/paul-krugman-on-the-bad-economics",
-"published": "2026-12-13T15:02:19Z"
-},
-{
-"feed": "sub-almanac",
-"title": "Our final list of every incoming House freshman in 2027",
-"link": "https://almanacofamericanpolitics.substack.com/p/our-final-list-of-every-incoming",
-"published": "2026-12-13T15:01:10Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Republicans win last 2 House seats in midterms",
-"link": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
-"published": "2026-12-13T14:50:00Z"
-},
-{
-"feed": "sub-strength-in-numbers",
-"title": "Explore a year and a half of our original polling data",
-"link": "https://www.gelliottmorris.com/p/2026-12-13-weekly-roundup",
-"published": "2026-12-13T14:42:12Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Sen. John Kennedy says more Trump officials may be asked to testify about Nvidia",
-"link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
-"published": "2026-12-13T14:30:09Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Mamdani says there’s been ‘no evidence’ to suggest NYC subway attack was a hate crime",
-"link": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
-"published": "2026-12-13T14:15:09Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Poll: Americans split on top priorities for the next Congress after big Democratic wins",
-"link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281",
-"published": "2026-12-13T14:00:40Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask",
-"link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-"published": "2026-12-13T14:00:40Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-"link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
-"published": "2026-12-13T14:00:06Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Republicans Are Making the Case for Medicare for All",
-"link": "https://www.thebulwark.com/p/republicans-medicare-for-all-obamacare",
-"published": "2026-12-13T13:01:52Z"
-},
-{
-"feed": "sub-tangle",
-"title": "The Sunday — December 13",
-"link": "https://www.readtangle.com/the-sunday-december-13-2026/",
-"published": "2026-12-13T12:52:00Z"
-},
-{
-"feed": "npr-politics",
-"title": "How midterm losses are emboldening Republicans to push back against Trump",
-"link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
-"published": "2026-12-13T12:15:52Z"
-},
-{
-"feed": "npr-politics",
-"title": "All eyes are on Trump and Xi at the Miami G20 summit",
-"link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-"published": "2026-12-13T12:15:36Z"
 }
 ]
 }
