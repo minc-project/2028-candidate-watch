@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-16T16:54:16Z",
+"asOf": "2026-12-16T17:43:07Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 19,
+"items": 18,
 "newest": "2026-12-16T16:19:41Z"
 },
 {
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 29,
-"newest": "2026-12-16T16:10:31Z"
+"items": 30,
+"newest": "2026-12-16T17:24:03Z"
 },
 {
 "id": "cnn-politics",
@@ -40,7 +40,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-16T16:29:28Z"
+"newest": "2026-12-16T17:21:41Z"
 },
 {
 "id": "free-beacon",
@@ -59,8 +59,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 14,
-"newest": "2026-12-16T11:00:00Z"
+"items": 15,
+"newest": "2026-12-16T17:30:34Z"
 },
 {
 "id": "nbc-politics",
@@ -79,7 +79,7 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 35,
+"items": 34,
 "newest": "2026-12-16T14:47:55Z"
 },
 {
@@ -150,7 +150,7 @@
 "ok": true,
 "status": 200,
 "items": 6,
-"newest": "2026-12-16T16:20:14Z"
+"newest": "2026-12-16T17:19:16Z"
 },
 {
 "id": "sub-josh-barro",
@@ -229,7 +229,7 @@
 "url": "https://www.patrickruffini.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
+"items": 0,
 "newest": "2026-12-14T17:33:42Z"
 },
 {
@@ -299,8 +299,8 @@
 "url": "https://zeteo.com/feed",
 "ok": true,
 "status": 200,
-"items": 6,
-"newest": "2026-12-16T12:08:28Z"
+"items": 7,
+"newest": "2026-12-16T17:24:58Z"
 },
 {
 "id": "the-bulwark",
@@ -309,8 +309,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 19,
-"newest": "2026-12-16T14:26:10Z"
+"items": 20,
+"newest": "2026-12-16T17:05:53Z"
 },
 {
 "id": "the-dispatch",
@@ -340,10 +340,106 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-16T16:51:41Z"
+"newest": "2026-12-16T17:39:36Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "Five major banks debanked Trump, conservatives and Christian groups, Pirro says",
+"link": "https://www.washingtonexaminer.com/news/justice/4836083/five-banks-trump-conservatives-christian-pirro/",
+"published": "2026-12-16T17:39:36Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Over $200 million in stolen Nvidia chips recovered from trailers in California",
+"link": "https://www.washingtonexaminer.com/news/crime/4835992/200-million-stolen-nvidia-chips-recovered-trailer-california-technology-hub-near-los-angeles/",
+"published": "2026-12-16T17:32:27Z"
+},
+{
+"feed": "national-review",
+"title": "What Would Cuba’s Transition Look Like?",
+"link": "https://www.nationalreview.com/article/what-would-cuba-s-transition-look-like",
+"published": "2026-12-16T17:30:34Z"
+},
+{
+"feed": "sub-zeteo",
+"title": "A Neo-Nazi Terrorized a Mosque. MAGA Media Responded By Calling Islam a ‘Cancer’",
+"link": "https://zeteo.com/p/a-neo-nazi-terrorized-a-mosque-maga",
+"published": "2026-12-16T17:24:58Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
+"link": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
+"published": "2026-12-16T17:24:03Z"
+},
+{
+"feed": "fox-politics",
+"title": "Left-wing mayor ousted in historic New England city recently flooded with Somali migrants",
+"link": "https://www.foxnews.com/politics/left-wing-mayor-ousted-historic-new-england-city-recently-flooded-somali-migrants",
+"published": "2026-12-16T17:21:41Z"
+},
+{
+"feed": "sub-jim-acosta",
+"title": "Daily Update: Trump Wraps Up Sleepy G20, Marco and JD Vance Hang With Putin Goon, Alex Pretti Murder Charges, And More",
+"link": "https://www.jimacosta.com/p/daily-update-trump-wraps-up-sleepy",
+"published": "2026-12-16T17:19:16Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Cantor Fitzgerald distances itself from Lutnick ahead of Senate hearing",
+"link": "https://www.washingtonexaminer.com/news/business/4835999/cantor-fitzgerald-distance-from-lutnick-senate-hearing/",
+"published": "2026-12-16T17:18:39Z"
+},
+{
+"feed": "the-bulwark",
+"title": "‘Avengers: Doomsday’ Review",
+"link": "https://www.thebulwark.com/p/avengers-doomsday-review",
+"published": "2026-12-16T17:05:53Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Supreme Court tosses finding that Alabama map was discriminatory",
+"link": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
+"published": "2026-12-16T17:05:29Z"
+},
+{
+"feed": "the-bulwark",
+"title": "The Surprising—Well, Honestly, Shocking—Reason Rubio Is Ascendant",
+"link": "https://www.thebulwark.com/p/surprising-well-honestly-shocking-reason-rubio-is-ascendant-vance-2028",
+"published": "2026-12-16T17:02:25Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Inside Scoop: Blue-state endgame for Electoral College, tax-the-rich scheme, Christmas books",
+"link": "https://www.washingtonexaminer.com/videos/4834824/inside-scoop-jim-antle-electoral-college-tax-the-rich-christmas-books/",
+"published": "2026-12-16T17:02:20Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Utah is the canary in the coal mine on gambling",
+"link": "https://www.washingtonexaminer.com/restoring-america/fairness-justice/4834891/kalshi-sports-betting-utah-gambling-ban/",
+"published": "2026-12-16T17:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Democrats care more about casinos than consumers",
+"link": "https://www.washingtonexaminer.com/restoring-america/fairness-justice/4835024/prediction-markets-regulation-protects-casinos/",
+"published": "2026-12-16T17:00:00Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Adm. William McRaven on America’s Military Predicament in Iran | Command Post",
+"link": "https://www.thebulwark.com/p/adm-william-mcraven-on-americas-military",
+"published": "2026-12-16T16:59:58Z"
+},
+{
+"feed": "fox-politics",
+"title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
+"link": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
+"published": "2026-12-16T16:51:51Z"
+},
 {
 "feed": "washington-examiner",
 "title": "Jeffries won’t endorse in 2028 Democratic presidential primary",
@@ -387,12 +483,6 @@
 "published": "2026-12-16T16:30:50Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump’s youth army has family business to settle as Vance headlines Turning Point jamboree",
-"link": "https://www.washingtonexaminer.com/news/washington-secrets/4832985/turning-point-usa-family-business-settle-vance-headlines-amfest/",
-"published": "2026-12-16T16:30:34Z"
-},
-{
 "feed": "fox-politics",
 "title": "DHS to end temporary protected status for Sudan after 29 years",
 "link": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
@@ -417,28 +507,10 @@
 "published": "2026-12-16T16:19:09Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Russia and Ukraine conduct their biggest prisoner swap as Witkoff and Kushner look on",
-"link": "https://www.washingtonexaminer.com/news/world/4835972/russia-ukraine-prisoner-swap-witkoff-kushner/",
-"published": "2026-12-16T16:11:17Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
 "link": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
 "published": "2026-12-16T16:10:31Z"
-},
-{
-"feed": "washington-examiner",
-"title": "US to send hundreds more troops to Guantanamo Bay for military exercises",
-"link": "https://www.washingtonexaminer.com/policy/foreign-policy/4835803/us-troops-guantanamo-bay-military-exercise/",
-"published": "2026-12-16T16:04:41Z"
-},
-{
-"feed": "washington-examiner",
-"title": "The Ten Commandments: Why not?",
-"link": "https://www.washingtonexaminer.com/op-eds/4834856/ten-commandments-public-schools-constitutional/",
-"published": "2026-12-16T16:00:00Z"
 },
 {
 "feed": "fox-politics",
@@ -465,22 +537,10 @@
 "published": "2026-12-16T15:44:19Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Four-state coalition sues to stop training of frontier AI models",
-"link": "https://www.washingtonexaminer.com/policy/technology/4835848/four-states-sue-stop-training-frontier-ai-models/",
-"published": "2026-12-16T15:41:43Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Soldier who made $400,000 on Maduro bet takes the stand",
 "link": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
 "published": "2026-12-16T15:41:34Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Energy Department backs world’s largest enhanced geothermal project with $4 billion loan",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4835830/energy-department-largest-geothermal-project-utah/",
-"published": "2026-12-16T15:35:51Z"
 },
 {
 "feed": "fox-politics",
@@ -1239,22 +1299,10 @@
 "published": "2026-12-15T18:07:45Z"
 },
 {
-"feed": "fox-politics",
-"title": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
-"link": "https://www.foxnews.com/politics/mamdani-blames-ny-law-shielding-12-year-old-subway-beating-suspect-law-fellow-dems-could-change",
-"published": "2026-12-15T17:56:28Z"
-},
-{
 "feed": "the-bulwark",
 "title": "The Weasel and the Wolf",
 "link": "https://www.thebulwark.com/p/the-weasel-and-the-wolf-vance-rubio-2028",
 "published": "2026-12-15T17:40:56Z"
-},
-{
-"feed": "fox-politics",
-"title": "Hochul signs law allowing prosecutors and judges to get around mandatory minimum sentences in some cases",
-"link": "https://www.foxnews.com/politics/hochul-signs-law-allowing-prosecutors-judges-get-around-mandatory-minimum-sentences-some-cases",
-"published": "2026-12-15T17:36:31Z"
 },
 {
 "feed": "cbs-politics",
@@ -1707,12 +1755,6 @@
 "published": "2026-12-15T00:52:33Z"
 },
 {
-"feed": "cbs-politics",
-"title": "Ukraine dominates G20 discussions as Putin virtually joined in, Zelenskyy not invited",
-"link": "https://www.cbsnews.com/video/ukraine-dominates-g20-discussions-putin-virtually-joined-zelenskyy-not-invited/",
-"published": "2026-12-15T00:31:39Z"
-},
-{
 "feed": "sub-klippenstein",
 "title": "LEAK: Trump’s Secret Army Mobilizes",
 "link": "https://www.kenklippenstein.com/p/leak-trumps-secret-army-mobilizes",
@@ -1867,42 +1909,6 @@
 "title": "Stay Furious About ‘Pride and Prejudice’",
 "link": "https://www.thefp.com/p/new-adaptation-pride-and-prejudice-backlash",
 "published": "2026-12-14T18:39:14Z"
-},
-{
-"feed": "sub-ruffini",
-"title": "The Autopsy: Iowa",
-"link": "https://www.patrickruffini.com/p/the-autopsy-iowa",
-"published": "2026-12-14T17:33:42Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Arrest ICE",
-"link": "https://www.thebulwark.com/p/tired-abolish-ice-wired-arrest-ice",
-"published": "2026-12-14T17:31:37Z"
-},
-{
-"feed": "sub-jim-acosta",
-"title": "Daily Update: Trump’s G20 Grift Gets Underway And More",
-"link": "https://www.jimacosta.com/p/daily-update-trumps-g20-grift-gets",
-"published": "2026-12-14T17:26:11Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Tucker Carlson on potential Rubio White House bid: 'Are you kidding?'",
-"link": "https://www.newsnationnow.com/politics/tucker-carlson-marco-rubio-2028-rumors/",
-"published": "2026-12-14T17:19:33Z"
-},
-{
-"feed": "abc-politics",
-"title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
-"link": "https://abcnews.com/Politics/wireStory/raffensperger-stood-trump-after-2020-election-work-recruit-138910803",
-"published": "2026-12-14T17:14:23Z"
-},
-{
-"feed": "the-bulwark",
-"title": "JD Vance Makes Yet Another Weird, Unfunny Joke | MAGA Mondays",
-"link": "https://www.thebulwark.com/p/jd-vance-makes-yet-another-weird",
-"published": "2026-12-14T16:55:50Z"
 }
 ]
 }
