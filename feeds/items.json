@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-16T10:30:54Z",
+"asOf": "2026-12-16T11:29:39Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 21,
+"items": 20,
 "newest": "2026-12-16T08:42:20Z"
 },
 {
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 27,
-"newest": "2026-12-16T01:47:23Z"
+"items": 28,
+"newest": "2026-12-16T11:00:02Z"
 },
 {
 "id": "cnn-politics",
@@ -40,7 +40,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-16T10:00:46Z"
+"newest": "2026-12-16T11:00:00Z"
 },
 {
 "id": "free-beacon",
@@ -59,8 +59,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 14,
-"newest": "2026-12-15T20:34:05Z"
+"items": 15,
+"newest": "2026-12-16T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -69,7 +69,7 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 17,
+"items": 16,
 "newest": "2026-12-16T00:26:28Z"
 },
 {
@@ -79,8 +79,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 31,
-"newest": "2026-12-16T05:25:05Z"
+"items": 32,
+"newest": "2026-12-16T10:50:26Z"
 },
 {
 "id": "npr-politics",
@@ -140,7 +140,7 @@
 "ok": true,
 "status": 200,
 "items": 14,
-"newest": "2026-12-16T02:08:25Z"
+"newest": "2026-12-16T11:02:10Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -159,7 +159,7 @@
 "url": "https://www.joshbarro.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
+"items": 0,
 "newest": "2026-12-14T10:30:55Z"
 },
 {
@@ -309,8 +309,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 18,
-"newest": "2026-12-16T04:23:48Z"
+"items": 19,
+"newest": "2026-12-16T10:38:36Z"
 },
 {
 "id": "the-dispatch",
@@ -320,7 +320,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-16T08:00:00Z"
+"newest": "2026-12-16T11:29:12Z"
 },
 {
 "id": "thehill-campaign",
@@ -340,10 +340,112 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-16T10:00:00Z"
+"newest": "2026-12-16T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "the-dispatch",
+"title": "Is Cuba Trump’s Next Venezuela?",
+"link": "https://thedispatch.com/newsletter/morning/is-cuba-trumps-next-venezuela/",
+"published": "2026-12-16T11:29:12Z"
+},
+{
+"feed": "sub-free-press",
+"title": "The Blue-Collar New Yorkers Who’ve Had Enough. Plus. . .",
+"link": "https://www.thefp.com/p/the-blue-collar-new-yorkers-whove",
+"published": "2026-12-16T11:02:10Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Senate panel seeks years' worth of intel on tech diversion to China",
+"link": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+"published": "2026-12-16T11:00:02Z"
+},
+{
+"feed": "fox-politics",
+"title": "DEI agenda at city transit meeting in wake of fatal subway beating sparks fury",
+"link": "https://www.foxnews.com/politics/dei-agenda-city-transit-meeting-wake-fatal-subway-beating-sparks-fury",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Trump’s Trade Deals",
+"link": "https://www.nationalreview.com/article/trump-s-trade-deals",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Why Would Rubio Stay?",
+"link": "https://www.nationalreview.com/article/why-would-rubio-stay",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Brokeback History of <i>La Bola Negra</i>",
+"link": "https://www.nationalreview.com/article/the-brokeback-history-of-la-bola-negra",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Pediatric Gender-Medicine Bans Work — Despite Industry Hostility",
+"link": "https://www.nationalreview.com/article/pediatric-gender-medicine-bans-work-despite-industry-hostility",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Don’t Let the DSA Turn America into Illinois",
+"link": "https://www.nationalreview.com/article/don-t-let-the-dsa-turn-america-into-illinois",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The ‘Lunar Economy’ Should Be Built on Value, Not Spending",
+"link": "https://www.nationalreview.com/article/the-lunar-economy-should-be-built-on-value-not-spending",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Second round of December Social Security payments goes out today",
+"link": "https://www.washingtonexaminer.com/news/4811318/second-round-december-social-security-payments/",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "As Ukraine freezes, US drags its feet on Patriot missiles",
+"link": "https://www.washingtonexaminer.com/op-eds/4835236/us-drags-feet-patriot-missiles-ukraine-freezing/",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "President Donald Trump and Pastor Paula White, Ukraine needs you",
+"link": "https://www.washingtonexaminer.com/opinion/4835265/donald-trump-paula-white-ukraine-needs-you/",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Rand Paul has no ‘yearning love’ to run for president. He’s considering it anyway",
+"link": "https://www.washingtonexaminer.com/news/4835291/rand-paul-considering-presidential-run/",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "With Nithya Raman in charge, LA is going to need all the angels it can get",
+"link": "https://www.washingtonexaminer.com/in_focus/4835458/nithya-raman-la-going-to-need-angels/",
+"published": "2026-12-16T11:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Alex Pretti shooting case could end up at Supreme Court, legal expert says",
+"link": "https://www.newsnationnow.com/us-news/immigration/alex-pretti-shooting-case-supreme-court/",
+"published": "2026-12-16T10:50:26Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Israel’s New Leader Is a Military Man. Here’s Why That Matters.",
+"link": "https://www.thebulwark.com/p/israels-new-leader-is-a-military-man-eiseknot-netanyahu",
+"published": "2026-12-16T10:38:36Z"
+},
 {
 "feed": "sub-national-press",
 "title": "Is AI Keeping Your Gas Prices High?",
@@ -555,12 +657,6 @@
 "published": "2026-12-16T01:25:31Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Alito slams Supreme Court for waiting months to deny girl’s emergency petition in transgender sports case: ‘Hard to defend’",
-"link": "https://www.washingtonexaminer.com/news/supreme-court/4835618/alito-supreme-court-emergency-petition-transgender-sports/",
-"published": "2026-12-16T01:24:22Z"
-},
-{
 "feed": "sub-free-press",
 "title": "Supersonic Air Travel Is So Back",
 "link": "https://www.thefp.com/p/supersonic-air-travel-is-so-back",
@@ -585,12 +681,6 @@
 "published": "2026-12-16T00:40:34Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Zelensky offers to step down if it secures peace with Russia: ‘I’m ready yesterday’",
-"link": "https://www.washingtonexaminer.com/news/world/4835600/zelensky-offers-step-down-russia-peace-deal/",
-"published": "2026-12-16T00:39:23Z"
-},
-{
 "feed": "fox-politics",
 "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
 "link": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
@@ -607,12 +697,6 @@
 "title": "2026 ELWAY NFL projections: Week 14",
 "link": "https://www.natesilver.net/p/2026-elway-nfl-ratings-projections-playoff-odds",
 "published": "2026-12-16T00:35:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
-"link": "https://www.washingtonexaminer.com/news/white-house/4835528/trump-jensen-huang-china/",
-"published": "2026-12-16T00:30:00Z"
 },
 {
 "feed": "nbc-politics",
@@ -649,18 +733,6 @@
 "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
 "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
 "published": "2026-12-15T23:45:58Z"
-},
-{
-"feed": "washington-examiner",
-"title": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
-"link": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/",
-"published": "2026-12-15T23:39:34Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Who are the four Republicans who joined Democrats in blocking the NDAA?",
-"link": "https://www.washingtonexaminer.com/news/house/4835512/four-rebel-republicans-block-ndaa/",
-"published": "2026-12-15T23:37:27Z"
 },
 {
 "feed": "cbs-politics",
@@ -1239,12 +1311,6 @@
 "published": "2026-12-15T12:31:01Z"
 },
 {
-"feed": "fox-politics",
-"title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
-"link": "https://www.foxnews.com/politics/former-president-george-w-bush-credits-pelosi-patriotism-faith-compassion",
-"published": "2026-12-15T12:20:12Z"
-},
-{
 "feed": "sub-politics-war-room",
 "title": "ROLE OF TRUMP PRESS SECRETARY: SYCOPHANCY",
 "link": "https://www.politicswarroom.com/p/role-of-trump-press-secretary-sycophancy",
@@ -1381,12 +1447,6 @@
 "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
 "link": "https://abcnews.com/Politics/wireStory/judge-orders-trump-administration-remove-immigration-enforcement-rules-138918762",
 "published": "2026-12-15T07:11:40Z"
-},
-{
-"feed": "the-dispatch",
-"title": "The Future of Warfare Is Already Here",
-"link": "https://thedispatch.com/article/future-warfare-drones-sensors-ukraine-iran/",
-"published": "2026-12-15T06:02:00Z"
 },
 {
 "feed": "cbs-politics",
@@ -1827,64 +1887,10 @@
 "published": "2026-12-14T12:20:45Z"
 },
 {
-"feed": "abc-politics",
-"title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
-"link": "https://abcnews.com/Politics/wireStory/despite-trumps-move-law-schools-predict-american-bar-138897611",
-"published": "2026-12-14T11:38:22Z"
-},
-{
 "feed": "sub-popular-information",
 "title": "Trump mocked “all men are created equal.” Most media ignored it.",
 "link": "https://popular.info/p/trump-mocked-all-men-are-created",
 "published": "2026-12-14T11:31:19Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
-"link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
-"published": "2026-12-14T11:23:53Z"
-},
-{
-"feed": "sub-free-press",
-"title": "What the Milwaukee Mosque Shooter Believed. Plus. . .",
-"link": "https://www.thefp.com/p/what-the-milwaukee-mosque-shooter",
-"published": "2026-12-14T11:02:47Z"
-},
-{
-"feed": "national-review",
-"title": "There Is No Jesus Without the Jewish People",
-"link": "https://www.nationalreview.com/article/there-is-no-jesus-without-the-jewish-people",
-"published": "2026-12-14T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Good Riddance to the ABA’s Monopoly over Legal Education",
-"link": "https://www.nationalreview.com/article/good-riddance-to-the-aba-s-monopoly-over-legal-education",
-"published": "2026-12-14T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "How to Stop Pushing Labor’s Share Down",
-"link": "https://www.nationalreview.com/article/how-to-stop-pushing-labor-s-share-down",
-"published": "2026-12-14T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Three Lessons from America’s First 250 Years",
-"link": "https://www.nationalreview.com/article/three-lessons-from-america-s-first-250-years",
-"published": "2026-12-14T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Disorder Makes a Comeback in Mamdani’s New York",
-"link": "https://www.nationalreview.com/article/disorder-makes-a-comeback-in-mamdani-s-new-york",
-"published": "2026-12-14T11:00:00Z"
-},
-{
-"feed": "sub-josh-barro",
-"title": "We Can Just Ban Sports Betting",
-"link": "https://www.joshbarro.com/p/we-can-just-ban-sports-betting",
-"published": "2026-12-14T10:30:55Z"
 }
 ]
 }
