@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-17T16:55:31Z",
+"asOf": "2026-12-17T17:43:21Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 15,
+"items": 14,
 "newest": "2026-12-17T13:38:22Z"
 },
 {
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 28,
-"newest": "2026-12-17T16:33:09Z"
+"items": 26,
+"newest": "2026-12-17T17:33:10Z"
 },
 {
 "id": "fox-politics",
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-17T16:17:20Z"
+"newest": "2026-12-17T17:07:32Z"
 },
 {
 "id": "free-beacon",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 42,
-"newest": "2026-12-17T16:37:15Z"
+"items": 44,
+"newest": "2026-12-17T17:14:47Z"
 },
 {
 "id": "npr-politics",
@@ -110,7 +110,7 @@
 "ok": true,
 "status": 200,
 "items": 6,
-"newest": "2026-12-17T13:36:28Z"
+"newest": "2026-12-17T17:27:44Z"
 },
 {
 "id": "sub-josh-barro",
@@ -159,8 +159,8 @@
 "url": "https://www.politicswarroom.com/feed",
 "ok": true,
 "status": 200,
-"items": 0,
-"newest": "2026-12-15T12:06:07Z"
+"items": 1,
+"newest": "2026-12-17T17:15:18Z"
 },
 {
 "id": "sub-politics-x3",
@@ -200,7 +200,7 @@
 "ok": true,
 "status": 200,
 "items": 6,
-"newest": "2026-12-17T14:59:00Z"
+"newest": "2026-12-17T17:22:00Z"
 },
 {
 "id": "sub-strength-in-numbers",
@@ -250,7 +250,7 @@
 "ok": true,
 "status": 200,
 "items": 19,
-"newest": "2026-12-17T15:57:35Z"
+"newest": "2026-12-17T17:08:54Z"
 },
 {
 "id": "the-dispatch",
@@ -270,7 +270,7 @@
 "ok": true,
 "status": 200,
 "items": 15,
-"newest": "2026-12-17T15:40:36Z"
+"newest": "2026-12-17T17:00:36Z"
 },
 {
 "id": "washington-examiner",
@@ -280,15 +280,129 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-17T16:52:55Z"
+"newest": "2026-12-17T17:42:36Z"
 }
 ],
 "items": [
 {
 "feed": "washington-examiner",
-"title": "US military carried out a nearly 600-mile autonomous evacuation flight demonstration in Morocco",
-"link": "https://www.washingtonexaminer.com/policy/defense/4835919/military-autonomous-evacuation-flight-demonstration-africa/",
-"published": "2026-12-17T16:52:55Z"
+"title": "Lutnick suggests Jensen Huang should be investigated over alleged Nvidia chip smuggling",
+"link": "https://www.washingtonexaminer.com/news/senate/4838055/howard-lutnick-jensen-huang-should-be-investigated/",
+"published": "2026-12-17T17:42:36Z"
+},
+{
+"feed": "washington-examiner",
+"title": "DeSantis calls override of Trump’s Epstein veto ‘appropriate’",
+"link": "https://www.washingtonexaminer.com/news/justice/4838056/desantis-trump-epstein-veto-appropriate/",
+"published": "2026-12-17T17:41:18Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+"link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+"published": "2026-12-17T17:33:10Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The Epstein case and the law of diminishing returns",
+"link": "https://www.washingtonexaminer.com/daily-memo/4838124/epstein-case-law-of-diminishing-returns/",
+"published": "2026-12-17T17:32:53Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Lutnick says he would only change how he communicated export-control decisions",
+"link": "https://www.washingtonexaminer.com/news/senate/4838010/howard-lutnick-would-only-change-communication-export-control/",
+"published": "2026-12-17T17:32:28Z"
+},
+{
+"feed": "sub-jim-acosta",
+"title": "ICYMI: Our Live Coverage of Commerce Sec. Howard Lutnick’s Testimony before Senate Banking Committee plus Trump Epstein Bill Veto Override",
+"link": "https://www.jimacosta.com/p/icymi-our-live-coverage-of-commerce",
+"published": "2026-12-17T17:27:44Z"
+},
+{
+"feed": "sub-silver-bulletin",
+"title": "How popular is the Iran War?",
+"link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
+"published": "2026-12-17T17:22:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Why the Delivery Protection Act should scare every New Yorker",
+"link": "https://www.washingtonexaminer.com/restoring-america/faith-freedom-self-reliance/4837879/why-delivery-protection-act-should-scare-new-yorkers/",
+"published": "2026-12-17T17:16:22Z"
+},
+{
+"feed": "sub-politics-war-room",
+"title": "The End Of The Old Guard with Will Van Nuys, Jim Gerstein, & Mark McKinnon",
+"link": "https://www.politicswarroom.com/p/the-end-of-the-old-guard-with-will",
+"published": "2026-12-17T17:15:18Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Tillis asks 'whose throat should I choke;' Lutnick says Bessent and Greer",
+"link": "https://www.newsnationnow.com/politics/tillis-lutnick-trade-blacklist-nvidia/",
+"published": "2026-12-17T17:14:47Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Mike Lee vows to delay FISA renewal over lack of warrant requirement",
+"link": "https://www.washingtonexaminer.com/news/senate/4837868/mike-lee-vows-delay-spy-power-renewal-warrant-requirement/",
+"published": "2026-12-17T17:12:49Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump's veto of Epstein files bill 'deeply disheartening': Survivors",
+"link": "https://www.newsnationnow.com/politics/trump-epstein-veto-deeply-disheartening-survivors/",
+"published": "2026-12-17T17:11:27Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Lutnick says he doesn’t believe Jensen Huang thought Megaspeed was smuggling chips",
+"link": "https://www.washingtonexaminer.com/news/senate/4837862/lutnick-doesnt-believe-jensen-huang-thought-megaspeed-smuggling-chips/",
+"published": "2026-12-17T17:10:46Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Lutnick suicide bombs the Trump administration and Nvidia in last-ditch attempt to save his job",
+"link": "https://www.washingtonexaminer.com/opinion/4837831/howard-lutnick-trump-administration-nvidia-defense/",
+"published": "2026-12-17T17:09:40Z"
+},
+{
+"feed": "the-bulwark",
+"title": "BREAKING: House Overrides Trump’s Epstein Files Veto",
+"link": "https://www.thebulwark.com/p/breaking-house-overrides-trumps-epstein",
+"published": "2026-12-17T17:08:54Z"
+},
+{
+"feed": "fox-politics",
+"title": "Senate Democrats block Dalilah Law aimed at revoking illegal immigrant CDLs",
+"link": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls",
+"published": "2026-12-17T17:07:32Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Air Force reveals new ICBM program has ballooned to over three times its original 2020 estimate",
+"link": "https://www.washingtonexaminer.com/policy/defense/4837740/air-force-reveals-icbm-program-ballooned-estimate/",
+"published": "2026-12-17T17:06:39Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Rubio gains support for possible 2028 presidential bid in old Senate stomping grounds",
+"link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4837888/marco-rubio-support-2028-presidential-bid-senate/",
+"published": "2026-12-17T17:04:51Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "When did a GOP Congress last override a Republican president’s veto?",
+"link": "https://www.newsnationnow.com/politics/when-did-a-gop-congress-last-override-a-republican-presidents-veto/",
+"published": "2026-12-17T17:00:38Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "El-Sayed 'waiting to see' how 2028 field evolves",
+"link": "https://thehill.com/homenews/campaign/6288063-el-sayed-waiting-2028-field/",
+"published": "2026-12-17T17:00:36Z"
 },
 {
 "feed": "sub-tangle",
@@ -297,34 +411,10 @@
 "published": "2026-12-17T16:51:36Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Netanyahu condemns violent protests while calling for more demonstrations",
-"link": "https://www.washingtonexaminer.com/news/world/4837699/benjamin-netanyahu-condemns-violent-protests-new-israel-government/",
-"published": "2026-12-17T16:50:07Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Rob Bonta declines to investigate shooting of San Francisco teacher by off-duty customs officer",
-"link": "https://www.washingtonexaminer.com/news/justice/4837560/rob-bonta-olivia-kim-quinn-shooting/",
-"published": "2026-12-17T16:48:37Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump should fight the absurd Epstein transparency bill",
-"link": "https://www.washingtonexaminer.com/opinion/columnists/4837901/trump-should-fight-epstein-transparency-bill/",
-"published": "2026-12-17T16:43:25Z"
-},
-{
 "feed": "the-dispatch",
 "title": "Bootleggers, Baptists, and Chilean Salmon",
 "link": "https://thedispatch.com/newsletter/dispatch-markets/bootleggers-baptists-and-chilean-salmon/",
 "published": "2026-12-17T16:41:23Z"
-},
-{
-"feed": "washington-examiner",
-"title": "White House and Blanche urge Thune and Johnson to replace Epstein bill: ‘Bad law’",
-"link": "https://www.washingtonexaminer.com/news/justice/4837823/white-house-blanche-thune-johnson-epstein/",
-"published": "2026-12-17T16:39:44Z"
 },
 {
 "feed": "newsnation-politics",
@@ -333,28 +423,10 @@
 "published": "2026-12-17T16:37:15Z"
 },
 {
-"feed": "washington-examiner",
-"title": "John Kennedy rejects Howard Lutnick’s defense of China obtaining Nvidia chips: ‘President Biden ate your homework?’",
-"link": "https://www.washingtonexaminer.com/news/senate/4837719/john-kennedy-rejects-howard-lutnick-defense-china-obtaining-nvidia-chips/",
-"published": "2026-12-17T16:36:47Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Drug overdose deaths fall to lowest rate since 2017",
-"link": "https://www.washingtonexaminer.com/policy/healthcare/4837782/drug-overdose-deaths-lowest-rate-since-2017/",
-"published": "2026-12-17T16:36:05Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
 "link": "https://www.newsnationnow.com/crime/ap-ex-venezuelan-president-nicolas-maduro-returns-to-court-to-press-sovereign-immunity-claims/",
 "published": "2026-12-17T16:34:54Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
-"link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-"published": "2026-12-17T16:33:09Z"
 },
 {
 "feed": "sub-national-press",
@@ -369,12 +441,6 @@
 "published": "2026-12-17T16:26:21Z"
 },
 {
-"feed": "washington-examiner",
-"title": "White House says Trump’s border crackdown is saving lives as migrant deaths plummet 75% since Biden",
-"link": "https://www.washingtonexaminer.com/news/white-house/4837528/white-house-says-border-crackdown-saving-lives/",
-"published": "2026-12-17T16:21:16Z"
-},
-{
 "feed": "fox-politics",
 "title": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
 "link": "https://www.foxnews.com/politics/new-asheville-mayor-skips-pledge-allegiance-continuing-her-longstanding-practice",
@@ -387,22 +453,10 @@
 "published": "2026-12-17T16:15:39Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Tillis threatens to withhold votes until GOP overrides Trump’s Epstein veto",
-"link": "https://www.washingtonexaminer.com/news/senate/4837695/thom-tillis-threatens-override-trump-veto-epstein-bill/",
-"published": "2026-12-17T16:10:57Z"
-},
-{
 "feed": "npr-politics",
 "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
 "link": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
 "published": "2026-12-17T16:08:21Z"
-},
-{
-"feed": "washington-examiner",
-"title": "EU slaps TikTok with $2 billion fine for allegedly breaking law with ‘addictive’ features",
-"link": "https://www.washingtonexaminer.com/news/world/4837681/eu-slap-tiktok-2-billion-fine-addictive-features/",
-"published": "2026-12-17T16:07:02Z"
 },
 {
 "feed": "nbc-politics",
@@ -448,7 +502,7 @@
 },
 {
 "feed": "nbc-politics",
-"title": "House votes to override Trump’s veto of the Epstein files enforcement bill",
+"title": "House votes to override Trump’s veto of the Epstein files enforcement bill by a historic margin",
 "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
 "published": "2026-12-17T15:48:07Z"
 },
@@ -700,7 +754,7 @@
 },
 {
 "feed": "newsnation-politics",
-"title": "Watch live: Lutnick open to DOJ investigation of Nvidia CEO",
+"title": "Lutnick open to DOJ investigation of Nvidia CEO",
 "link": "https://www.newsnationnow.com/politics/howard-lutnick-nvidia-senate-hearing/",
 "published": "2026-12-17T11:00:00Z"
 },
@@ -1239,12 +1293,6 @@
 "published": "2026-12-16T19:32:57Z"
 },
 {
-"feed": "fox-politics",
-"title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
-"link": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation",
-"published": "2026-12-16T19:32:17Z"
-},
-{
 "feed": "national-review",
 "title": "Continuity MAGA Won’t Work",
 "link": "https://www.nationalreview.com/article/continuity-maga-won-t-work",
@@ -1377,12 +1425,6 @@
 "published": "2026-12-16T16:43:23Z"
 },
 {
-"feed": "sub-silver-bulletin",
-"title": "How popular is the Iran War?",
-"link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
-"published": "2026-12-16T16:32:00Z"
-},
-{
 "feed": "sub-jim-acosta",
 "title": "JAMM: World Leaders Laugh at Trump Edition",
 "link": "https://www.jimacosta.com/p/jamm-world-leaders-laugh-at-trump",
@@ -1411,12 +1453,6 @@
 "title": "Supreme Court formally ends bitter Alabama redistricting fight",
 "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
 "published": "2026-12-16T14:56:53Z"
-},
-{
-"feed": "cbs-politics",
-"title": "FDA approves blood test that can look for cancer in healthy people",
-"link": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
-"published": "2026-12-16T14:48:14Z"
 },
 {
 "feed": "newsnation-politics",
@@ -1587,12 +1623,6 @@
 "published": "2026-12-16T09:55:28Z"
 },
 {
-"feed": "abc-politics",
-"title": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
-"link": "https://abcnews.com/Politics/wireStory/false-testimony-fabricated-records-us-judges-call-ice-138964927",
-"published": "2026-12-16T08:42:20Z"
-},
-{
 "feed": "the-dispatch",
 "title": "AI, Small Business, and the Future of Work | Interview: Neil Bradley",
 "link": "https://thedispatch.com/podcast/remnant/ai-small-business-and-the-future-of-work-interview-neil-bradley/",
@@ -1675,12 +1705,6 @@
 "title": "Dems ‘Sure as Hell Better’ Vote to End Iran War, Says Chris Van Hollen",
 "link": "https://zeteo.com/p/van-hollen-iran-war-schumer",
 "published": "2026-12-16T02:00:56Z"
-},
-{
-"feed": "cbs-politics",
-"title": "House passes sweeping college sports overhaul on 2nd try",
-"link": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
-"published": "2026-12-16T01:47:23Z"
 },
 {
 "feed": "sub-free-press",
@@ -1839,12 +1863,6 @@
 "published": "2026-12-15T19:27:00Z"
 },
 {
-"feed": "thehill-campaign",
-"title": "Democratic socialists 'campaign one way and then they lurch to the left': Meadows",
-"link": "https://thehill.com/homenews/administration/6282412-mark-meadows-democrats-learch-left-affordabiity/",
-"published": "2026-12-15T19:13:49Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Massachusetts Supreme Court blocks Kalshi sports betting",
 "link": "https://www.newsnationnow.com/politics/massachusetts-supreme-court-kalshi-sports-betting/",
@@ -1891,24 +1909,6 @@
 "title": "Coleman Hughes: What It Would Take for Me to Believe in God",
 "link": "https://www.thefp.com/p/coleman-hughes-god-belief-religion",
 "published": "2026-12-15T18:07:45Z"
-},
-{
-"feed": "the-bulwark",
-"title": "The Weasel and the Wolf",
-"link": "https://www.thebulwark.com/p/the-weasel-and-the-wolf-vance-rubio-2028",
-"published": "2026-12-15T17:40:56Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump administration cut off disaster aid to Minnesota, Walz says",
-"link": "https://www.newsnationnow.com/politics/trump-administration-cut-off-disaster-aid-to-minnesota-walz-says/",
-"published": "2026-12-15T17:25:23Z"
-},
-{
-"feed": "sub-jim-acosta",
-"title": "Daily Update: G20 ‘Disaster’ Caught on Hot Mic, Trump Sucks Up To Putin, Judge Smacks Down Revenge Case, and More",
-"link": "https://www.jimacosta.com/p/daily-update-g20-disaster-caught",
-"published": "2026-12-15T17:08:04Z"
 }
 ]
 }
