@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-17T10:25:31Z",
+"asOf": "2026-12-17T11:21:08Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 17,
+"items": 16,
 "newest": "2026-12-17T08:02:17Z"
 },
 {
@@ -20,7 +20,7 @@
 "ok": true,
 "status": 200,
 "items": 28,
-"newest": "2026-12-17T05:52:57Z"
+"newest": "2026-12-17T11:00:03Z"
 },
 {
 "id": "fox-politics",
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-17T05:25:34Z"
+"newest": "2026-12-17T11:02:08Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 16,
-"newest": "2026-12-16T21:18:17Z"
+"items": 18,
+"newest": "2026-12-17T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -70,7 +70,7 @@
 "ok": true,
 "status": 200,
 "items": 44,
-"newest": "2026-12-17T08:00:00Z"
+"newest": "2026-12-17T11:00:00Z"
 },
 {
 "id": "npr-politics",
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 12,
-"newest": "2026-12-17T03:48:13Z"
+"newest": "2026-12-17T11:01:25Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -280,10 +280,100 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-17T10:00:00Z"
+"newest": "2026-12-17T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "fox-politics",
+"title": "Former Texas congresswoman offers candid take on immigration after video of singing detainees goes viral",
+"link": "https://www.foxnews.com/politics/former-texas-congresswoman-candid-take-immigration-video-singing-detainees-goes-viral",
+"published": "2026-12-17T11:02:08Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Is It Over for Nvidia? Plus. . .",
+"link": "https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more",
+"published": "2026-12-17T11:01:25Z"
+},
+{
+"feed": "fox-politics",
+"title": "Lutnick faces Senate grilling over Nvidia chip exports: 'A full basket of excuses'",
+"link": "https://www.foxnews.com/politics/lutnick-faces-senate-grilling-over-nvidia-chip-exports-a-full-basket-excuses",
+"published": "2026-12-17T11:00:27Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Howard Lutnick to testify at Senate hearing on Nvidia chip scandal",
+"link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+"published": "2026-12-17T11:00:03Z"
+},
+{
+"feed": "national-review",
+"title": "President Trump’s Flamboyant G20 Summit",
+"link": "https://www.nationalreview.com/article/president-trump-s-flamboyant-g20-summit",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Rhetorical Broken Windows at 1600 Pennsylvania Avenue",
+"link": "https://www.nationalreview.com/article/rhetorical-broken-windows-at-1600-pennsylvania-avenue",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The University of Nebraska’s Sheldon Museum of Art: As Perfect as Can Be",
+"link": "https://www.nationalreview.com/article/the-university-of-nebraska-s-sheldon-museum-of-art-as-perfect-as-can-be",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Pope Francis’s Spinmeisters Continue to Misrepresent Catholic Reality",
+"link": "https://www.nationalreview.com/article/pope-francis-s-spinmeisters-continue-to-misrepresent-catholic-reality",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Anthropic’s Model for Information Control",
+"link": "https://www.nationalreview.com/article/anthropic-s-model-for-information-control",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Eisenkot’s Revealing Blueprint for Israel’s Security",
+"link": "https://www.nationalreview.com/article/eisenkot-s-revealing-blueprint-for-israel-s-security",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Howard Lutnick faces Senate questions over Nvidia chip exports to China",
+"link": "https://www.newsnationnow.com/politics/howard-lutnick-nvidia-senate-hearing/",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Democrats bet that Trump won’t be ‘Mr. Veto’ on healthcare",
+"link": "https://www.washingtonexaminer.com/policy/healthcare/4837210/democrats-bet-trump-mr-veto-healthcare/",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Social justice is not a major",
+"link": "https://www.washingtonexaminer.com/in_focus/4836897/social-justice-not-a-major/",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Can Democrats overturn Citizens United in the new Congress? It would be a ‘heavy lift’",
+"link": "https://www.washingtonexaminer.com/news/4836319/can-democrats-overturn-citizens-united-new-congress/",
+"published": "2026-12-17T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Iran debacle provides an opportunity to reclaim ‘America First’ foreign policy",
+"link": "https://www.washingtonexaminer.com/op-eds/4836178/america-first-foreign-policy-iran-war-end-of-unipolar-moment/",
+"published": "2026-12-17T11:00:00Z"
+},
 {
 "feed": "free-beacon",
 "title": "Owner of DC Restaurant Chain Tied to Senate Dems Met With Cuban Spy Sanctioned Over 'Efforts To Destabilize the United States'",
@@ -322,14 +412,14 @@
 },
 {
 "feed": "washington-examiner",
-"title": "Trump’s G20 triumph for Russia",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4833563/trump-g20-triumph-russia/",
+"title": "GOP group pressures Trump to stop Medicare Advantage cuts with six-figure spend",
+"link": "https://www.washingtonexaminer.com/policy/finance/4836044/gop-group-trump-medicare-advantage-cuts-ad/",
 "published": "2026-12-17T10:00:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "GOP group pressures Trump to stop Medicare Advantage cuts with six-figure spend",
-"link": "https://www.washingtonexaminer.com/policy/finance/4836044/gop-group-trump-medicare-advantage-cuts-ad/",
+"title": "Trump’s G20 triumph for Russia",
+"link": "https://www.washingtonexaminer.com/opinion/editorials/4833563/trump-g20-triumph-russia/",
 "published": "2026-12-17T10:00:00Z"
 },
 {
@@ -483,12 +573,6 @@
 "published": "2026-12-17T03:49:38Z"
 },
 {
-"feed": "washington-examiner",
-"title": "GOP revolt sinks annual defense bill for third time despite Johnson’s last-ditch effort",
-"link": "https://www.washingtonexaminer.com/news/house/4837167/gop-revolt-sinks-ndaa-annual-defense-bill/",
-"published": "2026-12-17T03:48:24Z"
-},
-{
 "feed": "sub-free-press",
 "title": "Is It Over for Nvidia?",
 "link": "https://www.thefp.com/p/is-it-over-for-nvidia-jensen-huang-scandal-china",
@@ -499,12 +583,6 @@
 "title": "House passes aviation safety bill nearly 2 years after midair crash",
 "link": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
 "published": "2026-12-17T03:47:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "House passes shorter extension of government spy program after last-minute bipartisan deal",
-"link": "https://www.washingtonexaminer.com/news/house/4837181/house-passes-fisa-spy-program-extension/",
-"published": "2026-12-17T03:43:42Z"
 },
 {
 "feed": "sub-free-press",
@@ -523,12 +601,6 @@
 "title": "Greg Bovino’s Unhinged Media Tour Is Giving the Game Away",
 "link": "https://www.thebulwark.com/p/greg-bovinos-unhinged-media-tour",
 "published": "2026-12-17T03:20:16Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Senate advances Chinese car ban, sending bill back to House",
-"link": "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/",
-"published": "2026-12-17T02:57:57Z"
 },
 {
 "feed": "sub-free-press",
@@ -559,12 +631,6 @@
 "title": "US journalist visits Russia, finds disconnect over Ukraine war",
 "link": "https://www.newsnationnow.com/world/vice-journalist-russia-ukraine-war/",
 "published": "2026-12-17T02:15:48Z"
-},
-{
-"feed": "washington-examiner",
-"title": "HHS child agency cut more than a third of all regulations in 2026",
-"link": "https://www.washingtonexaminer.com/policy/healthcare/4837224/hhs-child-agency-acf-regulations-cut/",
-"published": "2026-12-17T02:04:20Z"
 },
 {
 "feed": "fox-politics",
@@ -1167,12 +1233,6 @@
 "published": "2026-12-16T14:56:53Z"
 },
 {
-"feed": "fox-politics",
-"title": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
-"link": "https://www.foxnews.com/politics/ill-served-dems-push-1t-spending-hike-amid-inflation-rising-rates-warn-against-debate-over-how-pay",
-"published": "2026-12-16T14:54:27Z"
-},
-{
 "feed": "cbs-politics",
 "title": "FDA approves blood test that can look for cancer in healthy people",
 "link": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
@@ -1219,12 +1279,6 @@
 "title": "Senators expected to press Lutnick on Cantor ties to AI firm in Asia",
 "link": "https://www.cbsnews.com/news/congress-lutnick-cantor-fitzgerald-bitdeer-singapore/",
 "published": "2026-12-16T13:48:00Z"
-},
-{
-"feed": "fox-politics",
-"title": "Think tank's drug smuggling report derailed by critics over what its own chart proves on illegal immigration",
-"link": "https://www.foxnews.com/politics/think-tanks-drug-smuggling-report-derailed-critics-over-what-its-own-chart-proves-illegal-immigration",
-"published": "2026-12-16T13:41:18Z"
 },
 {
 "feed": "nbc-politics",
@@ -1531,12 +1585,6 @@
 "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days",
 "link": "https://www.newsnationnow.com/politics/ap-politics/ap-ohio-democrat-sherrod-brown-is-being-sworn-into-office-cutting-gops-senate-majority-in-final-days/",
 "published": "2026-12-15T23:14:51Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Grand jury rejects latest James Comey indictment",
-"link": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/",
-"published": "2026-12-15T22:57:00Z"
 },
 {
 "feed": "sub-politics-x3",
@@ -1879,48 +1927,6 @@
 "title": "Two shootings motivated by hate. Two different responses from Congress.",
 "link": "https://popular.info/p/two-shootings-motivated-by-hate-two",
 "published": "2026-12-15T11:31:23Z"
-},
-{
-"feed": "abc-politics",
-"title": "Midterm wins for Democrats raise prospects of fewer book bans in red states",
-"link": "https://abcnews.com/Politics/wireStory/midterm-wins-democrats-raise-prospects-fewer-book-bans-138934630",
-"published": "2026-12-15T11:12:16Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Does China Still Control TikTok’s Algorithm? Plus. . .",
-"link": "https://www.thefp.com/p/does-china-still-control-tiktoks-algorithm-plus",
-"published": "2026-12-15T11:01:06Z"
-},
-{
-"feed": "national-review",
-"title": "Pass the Defense Funding Bill",
-"link": "https://www.nationalreview.com/article/pass-the-defense-funding-bill",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Slower Population Growth Is Nothing to Panic About",
-"link": "https://www.nationalreview.com/article/slower-population-growth-is-nothing-to-panic-about",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Canada’s Cautionary MAID Tale",
-"link": "https://www.nationalreview.com/article/canada-s-cautionary-maid-tale",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "No Excuses for Delay on Kids’ Online Safety",
-"link": "https://www.nationalreview.com/article/no-excuses-for-delay-on-kids-online-safety",
-"published": "2026-12-15T11:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "House panel ponders MK-Ultra ties to RFK assassination",
-"link": "https://www.newsnationnow.com/politics/oversight-committee-robert-f-kennedy-assassination/",
-"published": "2026-12-15T11:00:00Z"
 }
 ]
 }
