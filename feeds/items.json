@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-18T10:25:15Z",
+"asOf": "2026-12-18T11:21:36Z",
 "hours": 48,
 "feeds": [
 {
@@ -50,7 +50,7 @@
 "ok": true,
 "status": 200,
 "items": 17,
-"newest": "2026-12-17T16:00:10Z"
+"newest": "2026-12-18T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -69,7 +69,7 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 39,
+"items": 38,
 "newest": "2026-12-17T23:32:25Z"
 },
 {
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 13,
-"newest": "2026-12-18T10:01:57Z"
+"newest": "2026-12-18T11:02:37Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 17,
-"newest": "2026-12-18T00:01:20Z"
+"items": 18,
+"newest": "2026-12-18T11:02:03Z"
 },
 {
 "id": "the-dispatch",
@@ -269,8 +269,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 13,
-"newest": "2026-12-17T22:00:42Z"
+"items": 14,
+"newest": "2026-12-18T11:00:00Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,124 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-18T10:13:08Z"
+"newest": "2026-12-18T11:05:00Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "House of Lords? PM Andy Burnham wants to burn ’em",
+"link": "https://www.washingtonexaminer.com/premium/4838518/pm-andy-burnham-abolish-house-of-lords/",
+"published": "2026-12-18T11:05:00Z"
+},
+{
+"feed": "sub-free-press",
+"title": "TGIF: The Birds and the Buildings",
+"link": "https://www.thefp.com/p/tgif-the-birds-and-the-buildings",
+"published": "2026-12-18T11:02:37Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Bob Iger’s Tumultuous Disney Reign",
+"link": "https://www.thebulwark.com/p/bob-igers-tumultuous-disney-reign-robbie-whelan-house-of-mouse",
+"published": "2026-12-18T11:02:03Z"
+},
+{
+"feed": "national-review",
+"title": "The Week: The Nvidia Scandal Comes for Howard Lutnick",
+"link": "https://www.nationalreview.com/article/the-week-the-nvidia-scandal-comes-for-howard-lutnick",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Created Equal in the Age of AI",
+"link": "https://www.nationalreview.com/article/created-equal-in-the-age-of-ai",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "<i>Avengers: Doomsday </i>— An Oligarchs’ Convention",
+"link": "https://www.nationalreview.com/article/avengers-doomsday-an-oligarchs-convention",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "A Calvin Coolidge Christmas",
+"link": "https://www.nationalreview.com/article/a-calvin-coolidge-christmas",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "On the Kennedy Center Honors",
+"link": "https://www.nationalreview.com/article/on-the-kennedy-center-honors",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "An Independent Federal Reserve Still Needs Accountability",
+"link": "https://www.nationalreview.com/article/an-independent-federal-reserve-still-needs-accountability",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "How Republicans can win back Gen Z",
+"link": "https://thehill.com/homenews/campaign/6288826-republicans-win-back-gen-z/",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Talarico and Vance both flunk immigration politics",
+"link": "https://www.washingtonexaminer.com/in_focus/4838805/talarico-vance-flunk-immigration-politics/",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Rick Scott says GOP needs ‘restart’ after midterm elections but ‘government solutions’ in the economy not the answer",
+"link": "https://www.washingtonexaminer.com/news/senate/4838589/rick-scott-gop-restart-government-not-the-answer/",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump’s Miami G20 shows who has leverage — and who’s running out of time",
+"link": "https://www.washingtonexaminer.com/op-eds/4836719/g20-miami-2026-us-economic-statecraft/",
+"published": "2026-12-18T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Playboy has a lot to learn about marriage",
+"link": "https://www.washingtonexaminer.com/premium/4836518/playboy-lot-to-learn-marriage/",
+"published": "2026-12-18T10:47:46Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Gavin Newsom, California’s deadbeat governor",
+"link": "https://www.washingtonexaminer.com/premium/4836357/gavin-newsom-california-deadbeat-governor/",
+"published": "2026-12-18T10:42:36Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Good-government groups push for directed, piecemeal bills by House Democrats",
+"link": "https://www.washingtonexaminer.com/premium/4833807/good-government-groups-piecemeal-bills-house-democrats/",
+"published": "2026-12-18T10:37:26Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Minnesota’s sanctuary state blame game",
+"link": "https://www.washingtonexaminer.com/premium/4834490/minnesota-sanctuary-state-blame-game/",
+"published": "2026-12-18T10:30:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Four lawmakers have plausible shots at breaking congressional longevity record",
+"link": "https://www.washingtonexaminer.com/premium/4830584/four-lawmakers-could-set-congress-longevity-record/",
+"published": "2026-12-18T10:28:54Z"
+},
+{
+"feed": "the-bulwark",
+"title": "God Bless Us, Every One. (Even This Jerk?)",
+"link": "https://www.thebulwark.com/p/god-bless-us-every-one-george-saunders-vigil-review",
+"published": "2026-12-18T10:26:37Z"
+},
 {
 "feed": "washington-examiner",
 "title": "Housing is too expensive due to high prices, not because salaries are too low",
@@ -339,46 +453,16 @@
 "published": "2026-12-18T10:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Medicaid dollars should be spent on healthcare, not welfare",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4836309/medicaid-dollars-healthcare-not-welfare/",
-"published": "2026-12-18T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Jack Smith may have misled Congress about seeking lawmakers’ texts, Grassley report suggests",
-"link": "https://www.washingtonexaminer.com/news/justice/4838940/jack-smith-may-have-misled-congress-grassley-report/",
-"published": "2026-12-18T10:00:00Z"
-},
-{
 "feed": "free-beacon",
 "title": "Oct 7 Victims Have Plausible Case Against AP for Buying Photos of Massacre From Hamas-Linked Photographer, AP Attorney Admits to Court",
 "link": "https://freebeacon.com/israel/oct-7-victims-have-plausible-case-against-ap-for-buying-photos-of-massacre-from-hamas-linked-photographer-ap-attorney-admits-to-court/",
 "published": "2026-12-18T09:59:02Z"
 },
 {
-"feed": "washington-examiner",
-"title": "The year’s film stars included Melania, Wile E. Coyote, and an alien named Rocky",
-"link": "https://www.washingtonexaminer.com/premium/4836901/the-year-stars-included-melania-wile-e-coyote-and-an-alien-named-rocky/",
-"published": "2026-12-18T09:57:43Z"
-},
-{
 "feed": "sub-national-press",
 "title": "AI Is Changing the Face of Fraud. Can America Keep Up?",
 "link": "https://www.thenationalpress.com/p/ai-is-changing-the-face-of-fraud",
 "published": "2026-12-18T09:55:30Z"
-},
-{
-"feed": "washington-examiner",
-"title": "The year’s best in television",
-"link": "https://www.washingtonexaminer.com/premium/4834328/best-television-shows-2026/",
-"published": "2026-12-18T09:54:14Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Warren Buffett, 1930–2026",
-"link": "https://www.washingtonexaminer.com/magazine/4837395/investor-warren-buffett-obituary/",
-"published": "2026-12-18T09:42:04Z"
 },
 {
 "feed": "npr-politics",
@@ -423,28 +507,10 @@
 "published": "2026-12-18T04:38:45Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Booker balks at repeating overnight Senate speech",
-"link": "https://www.washingtonexaminer.com/news/senate/4838999/booker-balks-overnight-senate-speech/",
-"published": "2026-12-18T04:35:35Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
 "link": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
 "published": "2026-12-18T03:40:07Z"
-},
-{
-"feed": "washington-examiner",
-"title": "US records first net migration loss since 1954",
-"link": "https://www.washingtonexaminer.com/policy/immigration/4838958/us-first-net-migration-loss-1954/",
-"published": "2026-12-18T03:33:13Z"
-},
-{
-"feed": "washington-examiner",
-"title": "National Somali American Council accused of running $1.8 million child nutrition fraud operation",
-"link": "https://www.washingtonexaminer.com/news/investigations/4838673/national-somali-american-council-child-nutrition-fraud-operation/",
-"published": "2026-12-18T03:06:50Z"
 },
 {
 "feed": "sub-zeteo",
@@ -463,12 +529,6 @@
 "title": "USS George H.W. Bush's deployment extended amid Iran war",
 "link": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/",
 "published": "2026-12-18T02:44:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "NYC Council passes Mamdani-backed bill regulating Amazon deliveries",
-"link": "https://www.washingtonexaminer.com/news/business/4838912/nyc-passes-mamdani-bill-amazon-deliveries/",
-"published": "2026-12-18T02:43:06Z"
 },
 {
 "feed": "fox-politics",
@@ -1837,60 +1897,6 @@
 "title": "The media blackout of Trump’s naps",
 "link": "https://popular.info/p/the-media-blackout-of-trumps-naps",
 "published": "2026-12-16T11:31:10Z"
-},
-{
-"feed": "sub-free-press",
-"title": "The Blue-Collar New Yorkers Who’ve Had Enough. Plus. . .",
-"link": "https://www.thefp.com/p/the-blue-collar-new-yorkers-whove",
-"published": "2026-12-16T11:02:10Z"
-},
-{
-"feed": "national-review",
-"title": "Trump’s One-Sided Trade Deals",
-"link": "https://www.nationalreview.com/article/trump-s-trade-deals",
-"published": "2026-12-16T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Why Would Rubio Stay?",
-"link": "https://www.nationalreview.com/article/why-would-rubio-stay",
-"published": "2026-12-16T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Brokeback History of <i>La Bola Negra</i>",
-"link": "https://www.nationalreview.com/article/the-brokeback-history-of-la-bola-negra",
-"published": "2026-12-16T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Pediatric Gender-Medicine Bans Work — Despite Industry Hostility",
-"link": "https://www.nationalreview.com/article/pediatric-gender-medicine-bans-work-despite-industry-hostility",
-"published": "2026-12-16T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Don’t Let the DSA Turn America into Illinois",
-"link": "https://www.nationalreview.com/article/don-t-let-the-dsa-turn-america-into-illinois",
-"published": "2026-12-16T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The ‘Lunar Economy’ Should Be Built on Value, Not Spending",
-"link": "https://www.nationalreview.com/article/the-lunar-economy-should-be-built-on-value-not-spending",
-"published": "2026-12-16T11:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Alex Pretti shooting case could end up at Supreme Court, legal expert says",
-"link": "https://www.newsnationnow.com/us-news/immigration/alex-pretti-shooting-case-supreme-court/",
-"published": "2026-12-16T10:50:26Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Israel’s New Leader Is a Military Man. Here’s Why That Matters.",
-"link": "https://www.thebulwark.com/p/israels-new-leader-is-a-military-man-eiseknot-netanyahu",
-"published": "2026-12-16T10:38:36Z"
 }
 ]
 }
