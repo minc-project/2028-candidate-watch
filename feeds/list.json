@@ -215,13 +215,7 @@
    "id": "yt-newsnation",
    "name": "NewsNation — YouTube",
    "kind": "outlet",
-   "url": "https://www.youtube.com/feeds/videos.xml?user=NewsNation"
-  },
-  {
-   "id": "yt-cspan-id",
-   "name": "C-SPAN — YouTube (by channel id)",
-   "kind": "outlet",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb--64Gl51jIEVE-GLDAVTg"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCjG8NtOig0USdrT5D1FpxQ"
   }
  ]
 }
