@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-19T16:48:45Z",
+"asOf": "2026-12-19T17:37:29Z",
 "hours": 48,
 "feeds": [
 {
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-19T16:00:22Z"
+"newest": "2026-12-19T16:42:21Z"
 },
 {
 "id": "free-beacon",
@@ -70,7 +70,7 @@
 "ok": true,
 "status": 200,
 "items": 29,
-"newest": "2026-12-19T15:02:29Z"
+"newest": "2026-12-19T17:22:33Z"
 },
 {
 "id": "npr-politics",
@@ -109,7 +109,7 @@
 "url": "https://www.jimacosta.com/feed",
 "ok": true,
 "status": 200,
-"items": 7,
+"items": 6,
 "newest": "2026-12-19T13:47:27Z"
 },
 {
@@ -159,7 +159,7 @@
 "url": "https://www.politicswarroom.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
+"items": 0,
 "newest": "2026-12-17T17:15:18Z"
 },
 {
@@ -219,7 +219,7 @@
 "url": "https://www.readtangle.com/feed",
 "ok": true,
 "status": 200,
-"items": 7,
+"items": 6,
 "newest": "2026-12-19T16:15:28Z"
 },
 {
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 16,
+"items": 15,
 "newest": "2026-12-19T11:00:34Z"
 },
 {
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 10,
+"items": 9,
 "newest": "2026-12-18T22:17:12Z"
 },
 {
@@ -280,10 +280,40 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-19T16:18:22Z"
+"newest": "2026-12-19T17:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "newsnation-politics",
+"title": "'One of the most disastrous Congresses ever': Democrat slams GOP leadership",
+"link": "https://www.newsnationnow.com/morninginamerica/one-of-the-most-disastrous-congresses-ever-democrat-slams-gop-leadership/",
+"published": "2026-12-19T17:22:33Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Republican Don Bacon says Trump's Epstein veto makes him 'look guilty'",
+"link": "https://www.newsnationnow.com/politics/republican-don-bacon-says-trumps-epstein-veto-makes-him-look-guilty/",
+"published": "2026-12-19T17:16:46Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Election forecaster Allan Lichtman backs Jon Ossoff as potential 2028 contender",
+"link": "https://www.newsnationnow.com/politics/2028-election/election-forecaster-allan-lichtman-backs-jon-ossoff-as-potential-2028-contender/",
+"published": "2026-12-19T17:08:52Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Putin’s empty threats still work",
+"link": "https://www.washingtonexaminer.com/op-eds/4838281/putin-nuclear-threats-west-should-seek-russia-defeat/",
+"published": "2026-12-19T17:00:00Z"
+},
+{
+"feed": "fox-politics",
+"title": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
+"link": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
+"published": "2026-12-19T16:42:21Z"
+},
 {
 "feed": "abc-politics",
 "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
@@ -498,12 +528,6 @@
 "feed": "nbc-politics",
 "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
 "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168",
-"published": "2026-12-19T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Third round of December Social Security payments goes out in four days",
-"link": "https://www.washingtonexaminer.com/news/4811323/third-round-december-2026-social-security-payments-four-days/",
 "published": "2026-12-19T11:00:00Z"
 },
 {
@@ -1335,12 +1359,6 @@
 "published": "2026-12-18T10:00:13Z"
 },
 {
-"feed": "fox-politics",
-"title": "Congress sends massive farm package to Trump without ban on Chinese farmland purchases",
-"link": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
-"published": "2026-12-18T10:00:07Z"
-},
-{
 "feed": "npr-politics",
 "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
 "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
@@ -1645,54 +1663,6 @@
 "title": "Epstein Will Haunt Trump Until the End of Time",
 "link": "https://www.thebulwark.com/p/jeffrey-epstein-will-haunt-trump-until-the-end-of-time-past-present-future",
 "published": "2026-12-17T17:59:15Z"
-},
-{
-"feed": "sub-jim-acosta",
-"title": "ICYMI: Our Live Coverage of Commerce Sec. Howard Lutnick’s Testimony before Senate Banking Committee plus Trump Epstein Bill Veto Override",
-"link": "https://www.jimacosta.com/p/icymi-our-live-coverage-of-commerce",
-"published": "2026-12-17T17:27:44Z"
-},
-{
-"feed": "sub-politics-war-room",
-"title": "The End Of The Old Guard with Will Van Nuys, Jim Gerstein, & Mark McKinnon",
-"link": "https://www.politicswarroom.com/p/the-end-of-the-old-guard-with-will",
-"published": "2026-12-17T17:15:18Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Tillis asks 'whose throat should I choke;' Lutnick says Bessent and Greer",
-"link": "https://www.newsnationnow.com/politics/tillis-lutnick-trade-blacklist-nvidia/",
-"published": "2026-12-17T17:14:47Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump's veto of Epstein files bill 'deeply disheartening': Survivors",
-"link": "https://www.newsnationnow.com/politics/trump-epstein-veto-deeply-disheartening-survivors/",
-"published": "2026-12-17T17:11:27Z"
-},
-{
-"feed": "the-bulwark",
-"title": "BREAKING: House Overrides Trump’s Epstein Files Veto",
-"link": "https://www.thebulwark.com/p/breaking-house-overrides-trumps-epstein",
-"published": "2026-12-17T17:08:54Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "When did a GOP Congress last override a Republican president’s veto?",
-"link": "https://www.newsnationnow.com/politics/when-did-a-gop-congress-last-override-a-republican-presidents-veto/",
-"published": "2026-12-17T17:00:38Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "El-Sayed 'waiting to see' how 2028 field evolves",
-"link": "https://thehill.com/homenews/campaign/6288063-el-sayed-waiting-2028-field/",
-"published": "2026-12-17T17:00:36Z"
-},
-{
-"feed": "sub-tangle",
-"title": "The G20 Summit.",
-"link": "https://www.readtangle.com/g20-summit-2026/",
-"published": "2026-12-17T16:51:36Z"
 }
 ]
 }
