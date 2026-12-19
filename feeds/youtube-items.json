@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-19T20:01:49Z",
+"asOf": "2026-12-19T20:36:28Z",
 "hours": 48,
 "channels": [
 {
@@ -7,7 +7,7 @@
 "name": "C-SPAN",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
+"lastOk": "2026-12-19T20:36:28Z",
 "newest": "2026-12-19T19:41:52Z"
 },
 {
@@ -15,30 +15,31 @@
 "name": "PBS NewsHour",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
-"newest": "2026-12-19T19:00:15Z"
+"lastOk": "2026-12-19T20:36:28Z",
+"newest": "2026-12-19T20:30:01Z"
 },
 {
 "id": "yt-foxnews",
 "name": "Fox News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
-"newest": "2026-12-19T19:30:37Z"
+"lastOk": "2026-12-19T20:36:28Z",
+"newest": "2026-12-19T20:00:33Z"
 },
 {
 "id": "yt-cnn",
 "name": "CNN",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
-"newest": "2026-12-19T18:54:51Z"
+"lastOk": "2026-12-19T20:36:28Z",
+"newest": "2026-12-19T20:15:45Z"
 },
 {
 "id": "yt-nbcnews",
 "name": "NBC News",
-"ok": true,
-"fails": 0,
+"ok": false,
+"error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+"fails": 1,
 "lastOk": "2026-12-19T20:01:49Z",
 "newest": "2026-12-19T13:38:50Z"
 },
@@ -47,15 +48,15 @@
 "name": "ABC News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
-"newest": "2026-12-19T19:26:35Z"
+"lastOk": "2026-12-19T20:36:28Z",
+"newest": "2026-12-19T20:03:07Z"
 },
 {
 "id": "yt-cbsnews",
 "name": "CBS News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
+"lastOk": "2026-12-19T20:36:28Z",
 "newest": "2026-12-19T17:07:12Z"
 },
 {
@@ -63,11 +64,53 @@
 "name": "NewsNation",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T20:01:49Z",
-"newest": "2026-12-19T19:41:56Z"
+"lastOk": "2026-12-19T20:36:28Z",
+"newest": "2026-12-19T20:00:09Z"
 }
 ],
 "items": [
+{
+"channel": "yt-pbsnewshour",
+"title": "Mourners gather for funeral of Chinese chef beaten in NYC",
+"link": "https://www.youtube.com/shorts/HGEd4iOvxFw",
+"published": "2026-12-19T20:30:01Z",
+"description": "Mourners gathered for a funeral in New York on Friday to honor Jacky Liang, the Chinese chef who died after being attacked by a group of youths on the subway last month.\n\nLiang’s family, friends and supporters paid their respects at a Brooklyn funeral home. City and state officials were also in attendance, including Mayor Zohran Mamdani, who spoke to the press after the service, as did members of Liang’s family.\n\n“Jacky deserved so much better,” Mamdani said. “And I am heartbroken that so many of our Asian American neighbors saw themselves, their families and their deepest fears reflected in t"
+},
+{
+"channel": "yt-cnn",
+"title": "Lightning round: Speaker Johnson’s exit interview",
+"link": "https://www.youtube.com/shorts/uLyjKnEjJRI",
+"published": "2026-12-19T20:15:45Z",
+"description": "CNN’s Jake Tapper sits down with outgoing House Speaker Mike Johnson for a lightning round of questions about his day-to-day over the course of his tenure as Speaker."
+},
+{
+"channel": "yt-cnn",
+"title": "Inside London’s darkest market",
+"link": "https://www.youtube.com/shorts/qIL4YIC4HXA",
+"published": "2026-12-19T20:03:55Z",
+"description": "From creepy dolls to skulls, London’s “Satanic Flea Market” offers an alternative to traditional Christmas shopping. Founded 11 years ago by Jason Atomic and James Elphick, the quarterly market hosts more than 160 independent sellers and has become a gathering place for people who embrace alternative culture."
+},
+{
+"channel": "yt-abcnews",
+"title": "Questions raised over alleged Arkansas bar exam grade tampering",
+"link": "https://www.youtube.com/shorts/8qIdAghrte8",
+"published": "2026-12-19T20:03:07Z",
+"description": "Questions are being raised about whether the son of a top judge may have benefited from alleged grade tampering on bar exams. ABC News' Jaclyn Lee reports."
+},
+{
+"channel": "yt-foxnews",
+"title": "Trump vows to 'FINISH THE JOB' in Iran",
+"link": "https://www.youtube.com/watch?v=q-5b41ycHLE",
+"published": "2026-12-19T20:00:33Z",
+"description": "Former EU Ambassador Gordon Sondland discusses President Donald Trump's call on Congress to pass a defense bill to 'finish the job' in Iran.\n\n#foxnews #fox\n\nDon’t just watch Fox News—be part of it. Become a Fox News Patriot today. https://youtube.com/foxnews/join\n\nSubscribe to Fox News! https://bit.ly/2vBUvAS\nWatch more Fox News Video: http://video.foxnews.com\nWatch Fox News Channel Live: http://www.foxnewsgo.com/\n\nDownload the Fox News app: https://foxnews.onelink.me/xLDS/cd5yhg3o\n\nFOX News Channel (FNC) is a 24-hour all-encompassing news service delivering breaking news as well as political "
+},
+{
+"channel": "yt-newsnation",
+"title": "‘Fans are your customers’: Bruce Feldman says fans have changed the game | BIFF",
+"link": "https://www.youtube.com/shorts/GB-EjWkMRZA",
+"published": "2026-12-19T20:00:09Z",
+"description": "Shorter tenures and more money are two things that have become common in college sports. Bruce Feldman of The Athletic joins NewsNation’s Biff Poggi to discuss how social media has impacted sports.\n\nWatch this full episode of \"BIFF\": https://youtu.be/_kQ5F4hPHl8\n\n#collegesports #collegefootball #BruceFeldman"
+},
 {
 "channel": "yt-newsnation",
 "title": "Hallmark named this Illinois town the merriest Christmas town | Morning in America",
