@@ -1,14 +1,13 @@
-OK  yt-cspan         title='C-SPAN' channelId=UCb--64Gl51jIEVE-GLDAVTg entries=15
-OK  yt-pbsnewshour   title='PBS NewsHour' channelId=UC6ZFN9Tx6xh-skXCuRHCDpQ entries=15
-OK  yt-foxnews       title='Fox News' channelId=UCXIJgqnII2ZOINSWNOGFThA entries=15
-OK  yt-cnn           title='CNN' channelId=UCupvZG-5ko_eiXAupbDfxWw entries=15
-OK  yt-nbcnews       title='NBC News' channelId=UCeY0bbntWzzVIaj2z3QigXg entries=15
-OK  yt-abcnews       title='ABC News' channelId=UCBi2mrWuNuyYy4gbM6fU18Q entries=15
-OK  yt-cbsnews       title='CBS News' channelId=UC8p1vwvWtl6T73JiExfWs1g entries=15
-ERR yt-newsnation    HTTPError: HTTP Error 404: Not Found
-OK  yt-cspan-id      title='C-SPAN' channelId=UCb--64Gl51jIEVE-GLDAVTg entries=15
+OK  yt-cspan        title='C-SPAN' id=UCb--64Gl51jIEVE-GLDAVTg n=15 oldest=12-18 17:24Z newest=12-19 13:22Z span=20.0h per_hour=0.8
+OK  yt-pbsnewshour  title='PBS NewsHour' id=UC6ZFN9Tx6xh-skXCuRHCDpQ n=15 oldest=12-18 23:29Z newest=12-19 17:00Z span=17.5h per_hour=0.9
+OK  yt-foxnews      title='Fox News' id=UCXIJgqnII2ZOINSWNOGFThA n=15 oldest=12-19 08:30Z newest=12-19 17:00Z span=8.5h per_hour=1.8
+OK  yt-cnn          title='CNN' id=UCupvZG-5ko_eiXAupbDfxWw n=15 oldest=12-19 02:16Z newest=12-19 17:05Z span=14.8h per_hour=1.0
+OK  yt-nbcnews      title='NBC News' id=UCeY0bbntWzzVIaj2z3QigXg n=15 oldest=12-19 00:46Z newest=12-19 13:38Z span=12.9h per_hour=1.2
+OK  yt-abcnews      title='ABC News' id=UCBi2mrWuNuyYy4gbM6fU18Q n=15 oldest=12-13 03:32Z newest=12-19 17:22Z span=157.8h per_hour=0.1
+OK  yt-cbsnews      title='CBS News' id=UC8p1vwvWtl6T73JiExfWs1g n=15 oldest=12-18 23:37Z newest=12-19 17:07Z span=17.5h per_hour=0.9
+OK  yt-newsnation   title='NewsNation' id=UCCjG8NtOig0USdrT5D1FpxQ n=15 oldest=12-19 12:00Z newest=12-19 16:00Z span=4.0h per_hour=3.7
 ---
-36/37 feeds loaded, 349 items in the last 48 hours
+35/36 feeds loaded, 334 items in the last 48 hours
 OK  abc-politics                 7 items  newest 2026-12-19T16:20:21Z  
 OK  cbs-politics                30 items  newest 2026-12-19T13:18:24Z  
 OK  fox-politics                25 items  newest 2026-12-19T16:42:21Z  
@@ -41,8 +40,7 @@ OK  yt-abcnews                  14 items  newest 2026-12-19T17:22:37Z
 OK  yt-cbsnews                  15 items  newest 2026-12-19T17:07:12Z  
 OK  yt-cnn                      15 items  newest 2026-12-19T17:05:40Z  
 OK  yt-cspan                    15 items  newest 2026-12-19T13:22:46Z  
-OK  yt-cspan-id                 15 items  newest 2026-12-19T13:22:46Z  
 OK  yt-foxnews                  15 items  newest 2026-12-19T17:00:35Z  
 OK  yt-nbcnews                  15 items  newest 2026-12-19T13:38:50Z  
-ERR yt-newsnation                0 items  newest -                     HTTPError: HTTP Error 404: Not Found
-OK  yt-pbsnewshour              15 items  newest 2026-12-19T17:00:13Z  
+OK  yt-newsnation               15 items  newest 2026-12-19T16:00:06Z  
+ERR yt-pbsnewshour               0 items  newest -                     URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>
