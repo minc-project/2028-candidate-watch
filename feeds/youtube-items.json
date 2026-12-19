@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-19T19:36:38Z",
+"asOf": "2026-12-19T20:01:49Z",
 "hours": 48,
 "channels": [
 {
@@ -7,15 +7,15 @@
 "name": "C-SPAN",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
-"newest": "2026-12-19T13:22:46Z"
+"lastOk": "2026-12-19T20:01:49Z",
+"newest": "2026-12-19T19:41:52Z"
 },
 {
 "id": "yt-pbsnewshour",
 "name": "PBS NewsHour",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
+"lastOk": "2026-12-19T20:01:49Z",
 "newest": "2026-12-19T19:00:15Z"
 },
 {
@@ -23,15 +23,15 @@
 "name": "Fox News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
-"newest": "2026-12-19T19:00:24Z"
+"lastOk": "2026-12-19T20:01:49Z",
+"newest": "2026-12-19T19:30:37Z"
 },
 {
 "id": "yt-cnn",
 "name": "CNN",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
+"lastOk": "2026-12-19T20:01:49Z",
 "newest": "2026-12-19T18:54:51Z"
 },
 {
@@ -39,7 +39,7 @@
 "name": "NBC News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
+"lastOk": "2026-12-19T20:01:49Z",
 "newest": "2026-12-19T13:38:50Z"
 },
 {
@@ -47,7 +47,7 @@
 "name": "ABC News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
+"lastOk": "2026-12-19T20:01:49Z",
 "newest": "2026-12-19T19:26:35Z"
 },
 {
@@ -55,7 +55,7 @@
 "name": "CBS News",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
+"lastOk": "2026-12-19T20:01:49Z",
 "newest": "2026-12-19T17:07:12Z"
 },
 {
@@ -63,11 +63,46 @@
 "name": "NewsNation",
 "ok": true,
 "fails": 0,
-"lastOk": "2026-12-19T19:36:38Z",
-"newest": "2026-12-19T18:00:08Z"
+"lastOk": "2026-12-19T20:01:49Z",
+"newest": "2026-12-19T19:41:56Z"
 }
 ],
 "items": [
+{
+"channel": "yt-newsnation",
+"title": "Hallmark named this Illinois town the merriest Christmas town | Morning in America",
+"link": "https://www.youtube.com/watch?v=iX3ArfOyK0w",
+"published": "2026-12-19T19:41:56Z",
+"description": "Hallmark has named Carlinville, Illinois, the merriest Christmas town, making it the setting for the next Hallmark Christmas movie. Carlinville Mayor Doug Downey joins \"Morning in America\" to discuss how the recognition has put a spotlight on the town and what it has to offer.\n\nStart your day with \"Morning in America,\" NewsNation's live three-hour national morning newscast hosted by Markie Martin. Weekdays starting at 6a/5C. #MorningInAmerica\n\nNewsNation is your source for fact-based, unbiased news for all Americans. \n\nMore from NewsNation: https://www.newsnationnow.com/\nGet our app: https://t"
+},
+{
+"channel": "yt-cspan",
+"title": "Border Czar Calls for Prayers for ICE Agent Charged with Killing Alex Pretti",
+"link": "https://www.youtube.com/watch?v=wsWW3OcgQ-0",
+"published": "2026-12-19T19:41:52Z",
+"description": "Border Czar Tom Homan calls for audience to pray for ICE agent charged with killing Alex Pretti: \"It's nothing but a political attack on the Trump administration.\" https://www.c-span.org/event/public-affairs-event/vice-president-vance-others-speak-at-turning-point-usa-conference-day-3/450570\n\nDownload the FREE C-SPAN Now App. https://www.c-span.org/c-spanNow/\n\nDiscover the C-SPAN Video Library at https://www.c-span.org/quickguide/\n\nExplore C-SPAN's Free Educational Resources at https://www.c-span.org/classroom/\n\nC-SPAN: Created by Cable in 1979. Offered as a public service.\n\nSupport C-SPAN by "
+},
+{
+"channel": "yt-newsnation",
+"title": "Hakeem Jeffries outlines Democrats' 2027 agenda | Morning in America",
+"link": "https://www.youtube.com/watch?v=GgNMlXglX_c",
+"published": "2026-12-19T19:41:49Z",
+"description": "As 2027 approaches, Hakeem Jeffries is set to become the next speaker of the House. In a call with House Democrats, Jeffries outlined the party's priorities for its first 100 hours, including reversing Medicaid cuts, ending the war in Iran and repealing President Donald Trump's tariffs. NewsNation's Tom Dempsey reports.\n\nStart your day with \"Morning in America,\" NewsNation's live three-hour national morning newscast hosted by Markie Martin. Weekdays starting at 6a/5C. #MorningInAmerica\n\nNewsNation is your source for fact-based, unbiased news for all Americans. \n\nMore from NewsNation: https://w"
+},
+{
+"channel": "yt-newsnation",
+"title": "NYC passes delivery restrictions as Amazon warns of higher costs, job losses | NewsNation Live",
+"link": "https://www.youtube.com/watch?v=yxGYfWONSYY",
+"published": "2026-12-19T19:41:45Z",
+"description": "New York City lawmakers approved legislation requiring companies such as Amazon to obtain city licenses, provide safety training and change how they use subcontracted drivers to deliver packages across the city. Amazon warns the new restrictions could lead to higher costs and job losses. NewsNation's Zinnia Maldonado reports.\n\nGet a fast-paced look at the latest from the border to Main Street to the White House on \"NewsNation Live.\" Weekends starting at 10a/9C Saturdays and 11a/10C Sundays. #NewsNationLive\n\nNewsNation is your source for fact-based, unbiased news for all Americans. \n\nMore from "
+},
+{
+"channel": "yt-foxnews",
+"title": "Barefoot 'VAMPIRE' takes BITE out of Frosty",
+"link": "https://www.youtube.com/shorts/Pt0bCcUwDPQ",
+"published": "2026-12-19T19:30:37Z",
+"description": "Surveillance video captures a barefoot man in pajamas walking up to an inflatable snowman around 4 a.m., biting into its arm and walking away as Frosty slowly deflates. #foxnews #news #us #fox\n\nDon’t just watch Fox News—be part of it. Become a Fox News Patriot today. https://youtube.com/foxnews/join\n\nSubscribe to Fox News: https://bit.ly/2vBUvAS\nWatch more Fox News Video: http://video.foxnews.com\nWatch Fox News Channel Live: http://www.foxnewsgo.com/\nDownload the Fox News app: https://foxnews.onelink.me/xLDS/cd5yhg3o\n\nFOX News Channel (FNC) is a 24-hour all-encompassing news service delivering"
+},
 {
 "channel": "yt-abcnews",
 "title": "Laura Marano and AFSHEEN launch their holiday music duo Purple and Red",
