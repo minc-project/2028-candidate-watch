@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-19T10:14:24Z",
+"asOf": "2026-12-19T11:13:24Z",
 "hours": 48,
 "feeds": [
 {
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 18,
-"newest": "2026-12-18T16:17:20Z"
+"items": 16,
+"newest": "2026-12-19T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -69,7 +69,7 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 32,
+"items": 31,
 "newest": "2026-12-19T04:46:15Z"
 },
 {
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 16,
-"newest": "2026-12-19T00:42:35Z"
+"newest": "2026-12-19T11:01:56Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 17,
-"newest": "2026-12-19T02:22:01Z"
+"items": 18,
+"newest": "2026-12-19T11:00:34Z"
 },
 {
 "id": "the-dispatch",
@@ -280,10 +280,100 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-19T10:07:55Z"
+"newest": "2026-12-19T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "sub-free-press",
+"title": "Why You Should Read to Your Children. Plus . . .",
+"link": "https://www.thefp.com/p/why-i-read-to-my-daughter-plus",
+"published": "2026-12-19T11:01:56Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Even MAGA Voters Think Trump Is Dead Weight (w/ Alex Isenstadt)",
+"link": "https://www.thebulwark.com/p/even-maga-voters-think-trump-is-dead",
+"published": "2026-12-19T11:00:34Z"
+},
+{
+"feed": "national-review",
+"title": "The GOP’s Looming Trump Problem in 2028",
+"link": "https://www.nationalreview.com/article/the-gop-s-looming-trump-problem-in-2028",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Frederic Church, America’s Panoramist",
+"link": "https://www.nationalreview.com/article/frederic-church-america-s-panoramist",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Why Did the Supremes Agree to Wade into Trump’s E. Jean Carroll Saga?",
+"link": "https://www.nationalreview.com/article/why-did-the-supremes-agree-to-wade-into-trump-s-e-jean-carroll-saga",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Medicare for All’s Trans-Surgery Mandate Shows the Left’s True Colors",
+"link": "https://www.nationalreview.com/article/medicare-for-all-s-trans-surgery-mandate-shows-the-left-s-true-colors",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Third round of December Social Security payments goes out in four days",
+"link": "https://www.washingtonexaminer.com/news/4811323/third-round-december-2026-social-security-payments-four-days/",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Ask Lutnick what the Commerce Department is for",
+"link": "https://www.washingtonexaminer.com/op-eds/4839442/ai-chip-export-controls-who-decides/",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The five most stunning moments of 2026",
+"link": "https://www.washingtonexaminer.com/in_focus/4840025/five-stunning-moments-2026/",
+"published": "2026-12-19T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Ohio senators, bitter rivals just two years ago, now have to work together",
+"link": "https://www.washingtonexaminer.com/premium/4833655/ohio-senators-bitter-rivals-two-years-ago-now-have-to-work-together/",
+"published": "2026-12-19T10:36:31Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Rubio plays coy on 2028 presidential bid",
+"link": "https://www.washingtonexaminer.com/premium/4833870/rubio-plays-coy-2028-presidential-bid/",
+"published": "2026-12-19T10:33:31Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Are you being duped by pro-China communists? Follow the money",
+"link": "https://www.washingtonexaminer.com/premium/4837582/china-funding-anti-data-center-iran-war-protests/",
+"published": "2026-12-19T10:26:43Z"
+},
+{
+"feed": "washington-examiner",
+"title": "AI my brother’s keeper?",
+"link": "https://www.washingtonexaminer.com/premium/4835968/ai-my-brothers-keeper/",
+"published": "2026-12-19T10:23:52Z"
+},
+{
+"feed": "washington-examiner",
+"title": "How Eisenkot successfully assembled a coalition and vanquished Netanyahu",
+"link": "https://www.washingtonexaminer.com/opinion/4837250/how-eisenkot-successfully-assembled-a-coalition-and-vanquished-netanyahu/",
+"published": "2026-12-19T10:19:07Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Top of the slops: Words of the year",
+"link": "https://www.washingtonexaminer.com/premium/4837357/2026-words-of-the-year/",
+"published": "2026-12-19T10:14:42Z"
+},
 {
 "feed": "washington-examiner",
 "title": "The Daily Wire’s movie ‘Confession’ spotlights the evil of communism",
@@ -307,24 +397,6 @@
 "title": "Divide and Conquer: Putin's Plans To Defeat the West",
 "link": "https://freebeacon.com/columns/divide-and-conquer-putins-plans-to-defeat-the-west/",
 "published": "2026-12-19T10:00:37Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Democrats go for broke against AI",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4838434/democrats-go-for-broke-against-ai/",
-"published": "2026-12-19T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Watching Bing Crosby’s ‘White Christmas’ is a can’t-miss Christmas tradition",
-"link": "https://www.washingtonexaminer.com/premium/4834205/bing-crosby-white-christmas-cant-miss-tradition/",
-"published": "2026-12-19T09:56:46Z"
-},
-{
-"feed": "washington-examiner",
-"title": "What happens at an eggnog-only Christmas party",
-"link": "https://www.washingtonexaminer.com/premium/4834195/eggnog-only-christmas-party/",
-"published": "2026-12-19T09:51:35Z"
 },
 {
 "feed": "fox-politics",
@@ -369,22 +441,10 @@
 "published": "2026-12-19T04:46:15Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Oklahoma’s GOP attorney general sues DOJ over Epstein files",
-"link": "https://www.washingtonexaminer.com/news/justice/4840441/oklahoma-gop-attorney-general-sues-doj-epstein-files/",
-"published": "2026-12-19T04:31:10Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Rubio says Somalis without permanent residence can be deported",
 "link": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
 "published": "2026-12-19T04:29:38Z"
-},
-{
-"feed": "washington-examiner",
-"title": "State Department sidesteps congressional approval with $7 billion weapons sale to Israel: Report",
-"link": "https://www.washingtonexaminer.com/policy/foreign-policy/4840422/state-department-sidesteps-congress-approval-weapons-sale-israel/",
-"published": "2026-12-19T04:21:08Z"
 },
 {
 "feed": "cbs-politics",
@@ -393,22 +453,10 @@
 "published": "2026-12-19T03:32:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
-"link": "https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/",
-"published": "2026-12-19T02:33:36Z"
-},
-{
 "feed": "the-bulwark",
 "title": "The HR-ification of Evil at America’s Child Prison Camps",
 "link": "https://www.thebulwark.com/p/the-hr-ification-of-evil-at-americas",
 "published": "2026-12-19T02:22:01Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Schumer backs incoming Senate deputy Brian Schatz following corruption allegations",
-"link": "https://www.washingtonexaminer.com/news/senate/4840301/schumer-backs-brian-schatz-corruption-allegations/",
-"published": "2026-12-19T02:03:14Z"
 },
 {
 "feed": "cbs-politics",
@@ -424,7 +472,7 @@
 },
 {
 "feed": "nbc-politics",
-"title": "Judge orders Trump administration to reinstate grants targeting blue state",
+"title": "Judge orders Trump administration to reinstate grants in blue state",
 "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
 "published": "2026-12-19T01:09:41Z"
 },
@@ -471,12 +519,6 @@
 "published": "2026-12-19T00:42:06Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
-"link": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/",
-"published": "2026-12-19T00:38:05Z"
-},
-{
 "feed": "fox-politics",
 "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
 "link": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
@@ -499,12 +541,6 @@
 "title": "NASA Just Gave Us a Reason to Believe in Christmas",
 "link": "https://www.thefp.com/p/nasa-just-gave-us-a-reason-to-believe",
 "published": "2026-12-18T23:51:58Z"
-},
-{
-"feed": "washington-examiner",
-"title": "DOJ demands Jack Smith submit draft manuscript of book for prepublication review",
-"link": "https://www.washingtonexaminer.com/news/justice/4840194/doj-jack-smith-submit-draft-manuscript-book-review/",
-"published": "2026-12-18T23:49:00Z"
 },
 {
 "feed": "npr-politics",
@@ -1747,54 +1783,6 @@
 "title": "Did Russia invade Ukraine? Jared Kushner won’t say.",
 "link": "https://popular.info/p/did-russia-invade-ukraine-jared-kushner",
 "published": "2026-12-17T11:31:09Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Is It Over for Nvidia? Plus. . .",
-"link": "https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more",
-"published": "2026-12-17T11:01:25Z"
-},
-{
-"feed": "national-review",
-"title": "President Trump’s Flamboyant G20 Summit",
-"link": "https://www.nationalreview.com/article/president-trump-s-flamboyant-g20-summit",
-"published": "2026-12-17T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Rhetorical Broken Windows at 1600 Pennsylvania Avenue",
-"link": "https://www.nationalreview.com/article/rhetorical-broken-windows-at-1600-pennsylvania-avenue",
-"published": "2026-12-17T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The University of Nebraska’s Sheldon Museum of Art: As Perfect as Can Be",
-"link": "https://www.nationalreview.com/article/the-university-of-nebraska-s-sheldon-museum-of-art-as-perfect-as-can-be",
-"published": "2026-12-17T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Pope Francis’s Spinmeisters Continue to Misrepresent Catholic Reality",
-"link": "https://www.nationalreview.com/article/pope-francis-s-spinmeisters-continue-to-misrepresent-catholic-reality",
-"published": "2026-12-17T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Anthropic’s Model for Information Control",
-"link": "https://www.nationalreview.com/article/anthropic-s-model-for-information-control",
-"published": "2026-12-17T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Eisenkot’s Revealing Blueprint for Israel’s Security",
-"link": "https://www.nationalreview.com/article/eisenkot-s-revealing-blueprint-for-israel-s-security",
-"published": "2026-12-17T11:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Lutnick open to DOJ investigation of Nvidia CEO",
-"link": "https://www.newsnationnow.com/politics/howard-lutnick-nvidia-senate-hearing/",
-"published": "2026-12-17T11:00:00Z"
 }
 ]
 }
