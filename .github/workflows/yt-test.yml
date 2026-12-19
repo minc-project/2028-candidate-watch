@@ -1,0 +1,17 @@
+name: yt-test
+on:
+  push:
+    branches: [yt-feed-test]
+permissions:
+  contents: write
+jobs:
+  t:
+    if: github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, 'yt-test report')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          { python3 tools/yt_test.py; echo ---; python3 tools/fetch_feeds.py --dry-run; } > feeds/yt-test-report.txt 2>&1 || true
+          git config user.name "feeds bot"; git config user.email "noreply@github.com"
+          git add feeds/yt-test-report.txt && git commit -q -m "yt-test report" && git push -q origin HEAD:yt-feed-test
