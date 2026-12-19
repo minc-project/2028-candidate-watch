@@ -1,0 +1,48 @@
+OK  yt-cspan         title='C-SPAN' channelId=UCb--64Gl51jIEVE-GLDAVTg entries=15
+OK  yt-pbsnewshour   title='PBS NewsHour' channelId=UC6ZFN9Tx6xh-skXCuRHCDpQ entries=15
+OK  yt-foxnews       title='Fox News' channelId=UCXIJgqnII2ZOINSWNOGFThA entries=15
+OK  yt-cnn           title='CNN' channelId=UCupvZG-5ko_eiXAupbDfxWw entries=15
+OK  yt-nbcnews       title='NBC News' channelId=UCeY0bbntWzzVIaj2z3QigXg entries=15
+OK  yt-abcnews       title='ABC News' channelId=UCBi2mrWuNuyYy4gbM6fU18Q entries=15
+OK  yt-cbsnews       title='CBS News' channelId=UC8p1vwvWtl6T73JiExfWs1g entries=15
+ERR yt-newsnation    HTTPError: HTTP Error 404: Not Found
+OK  yt-cspan-id      title='C-SPAN' channelId=UCb--64Gl51jIEVE-GLDAVTg entries=15
+---
+36/37 feeds loaded, 349 items in the last 48 hours
+OK  abc-politics                 7 items  newest 2026-12-19T16:20:21Z  
+OK  cbs-politics                30 items  newest 2026-12-19T13:18:24Z  
+OK  fox-politics                25 items  newest 2026-12-19T16:42:21Z  
+OK  free-beacon                  4 items  newest 2026-12-19T10:00:37Z  
+OK  national-review             14 items  newest 2026-12-19T11:00:00Z  
+OK  nbc-politics                17 items  newest 2026-12-19T11:00:00Z  
+OK  newsnation-politics         29 items  newest 2026-12-19T17:22:33Z  
+OK  npr-politics                10 items  newest 2026-12-19T12:37:34Z  
+OK  sub-downballot               2 items  newest 2026-12-18T23:05:24Z  
+OK  sub-free-press              15 items  newest 2026-12-19T11:01:56Z  
+OK  sub-jim-acosta               6 items  newest 2026-12-19T13:47:27Z  
+OK  sub-josh-barro               0 items  newest 2026-12-14T10:30:55Z  
+OK  sub-klippenstein             0 items  newest 2026-12-16T02:26:06Z  
+OK  sub-national-press           3 items  newest 2026-12-19T10:01:48Z  
+OK  sub-off-message              1 items  newest 2026-12-18T13:29:43Z  
+OK  sub-politics-war-room        0 items  newest 2026-12-17T17:15:18Z  
+OK  sub-politics-x3              0 items  newest 2026-12-17T00:52:15Z  
+OK  sub-popular-information      1 items  newest 2026-12-19T15:01:07Z  
+OK  sub-ruffini                  1 items  newest 2026-12-18T15:37:51Z  
+OK  sub-silver-bulletin          4 items  newest 2026-12-18T18:31:00Z  
+OK  sub-strength-in-numbers      2 items  newest 2026-12-18T12:02:32Z  
+OK  sub-tangle                   6 items  newest 2026-12-19T16:15:28Z  
+OK  sub-tara-palmeri             1 items  newest 2026-12-17T19:44:31Z  
+OK  sub-zeteo                    8 items  newest 2026-12-19T14:02:16Z  
+OK  the-bulwark                 15 items  newest 2026-12-19T11:00:34Z  
+OK  the-dispatch                10 items  newest 2026-12-19T11:29:00Z  
+OK  thehill-campaign             9 items  newest 2026-12-18T22:17:12Z  
+OK  washington-examiner         10 items  newest 2026-12-19T17:00:00Z  
+OK  yt-abcnews                  14 items  newest 2026-12-19T17:22:37Z  
+OK  yt-cbsnews                  15 items  newest 2026-12-19T17:07:12Z  
+OK  yt-cnn                      15 items  newest 2026-12-19T17:05:40Z  
+OK  yt-cspan                    15 items  newest 2026-12-19T13:22:46Z  
+OK  yt-cspan-id                 15 items  newest 2026-12-19T13:22:46Z  
+OK  yt-foxnews                  15 items  newest 2026-12-19T17:00:35Z  
+OK  yt-nbcnews                  15 items  newest 2026-12-19T13:38:50Z  
+ERR yt-newsnation                0 items  newest -                     HTTPError: HTTP Error 404: Not Found
+OK  yt-pbsnewshour              15 items  newest 2026-12-19T17:00:13Z  
