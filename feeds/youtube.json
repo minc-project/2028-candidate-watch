@@ -1,0 +1,45 @@
+{
+ "note": "YouTube channels read every 30 minutes by tools/fetch_youtube.py. Channel ids confirmed on GitHub Dec 19 2026 (feed title matched the channel name).",
+ "channels": [
+  {
+   "id": "yt-cspan",
+   "name": "C-SPAN",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb--64Gl51jIEVE-GLDAVTg"
+  },
+  {
+   "id": "yt-pbsnewshour",
+   "name": "PBS NewsHour",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6ZFN9Tx6xh-skXCuRHCDpQ"
+  },
+  {
+   "id": "yt-foxnews",
+   "name": "Fox News",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXIJgqnII2ZOINSWNOGFThA"
+  },
+  {
+   "id": "yt-cnn",
+   "name": "CNN",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCupvZG-5ko_eiXAupbDfxWw"
+  },
+  {
+   "id": "yt-nbcnews",
+   "name": "NBC News",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeY0bbntWzzVIaj2z3QigXg"
+  },
+  {
+   "id": "yt-abcnews",
+   "name": "ABC News",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBi2mrWuNuyYy4gbM6fU18Q"
+  },
+  {
+   "id": "yt-cbsnews",
+   "name": "CBS News",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8p1vwvWtl6T73JiExfWs1g"
+  },
+  {
+   "id": "yt-newsnation",
+   "name": "NewsNation",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCjG8NtOig0USdrT5D1FpxQ"
+  }
+ ]
+}
