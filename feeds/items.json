@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-20T10:14:18Z",
+"asOf": "2026-12-20T11:13:34Z",
 "hours": 48,
 "feeds": [
 {
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 14,
-"newest": "2026-12-19T11:00:00Z"
+"items": 13,
+"newest": "2026-12-20T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 23,
-"newest": "2026-12-20T01:33:41Z"
+"items": 25,
+"newest": "2026-12-20T10:30:02Z"
 },
 {
 "id": "npr-politics",
@@ -99,7 +99,7 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 10,
+"items": 9,
 "newest": "2026-12-20T00:09:38Z"
 },
 {
@@ -209,8 +209,8 @@
 "url": "https://www.gelliottmorris.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
-"newest": "2026-12-18T12:02:32Z"
+"items": 2,
+"newest": "2026-12-20T11:02:27Z"
 },
 {
 "id": "sub-tangle",
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 16,
+"items": 14,
 "newest": "2026-12-20T04:30:51Z"
 },
 {
@@ -270,7 +270,7 @@
 "ok": true,
 "status": 200,
 "items": 8,
-"newest": "2026-12-19T21:25:37Z"
+"newest": "2026-12-20T11:00:00Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,118 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-20T10:00:00Z"
+"newest": "2026-12-20T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "sub-strength-in-numbers",
+"title": "Thank you for powering Strength In Numbers in 2026!",
+"link": "https://www.gelliottmorris.com/p/what-you-made-possible-this-year",
+"published": "2026-12-20T11:02:27Z"
+},
+{
+"feed": "national-review",
+"title": "Before the Charges Against Cosby, His Show Was Great for NBC — and American Culture",
+"link": "https://www.nationalreview.com/article/before-the-charges-against-cosby-his-show-was-great-for-nbc-and-american-culture",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Tiresome Jesus-as-Refugee Christmas Story",
+"link": "https://www.nationalreview.com/article/the-tiresome-jesus-as-refugee-christmas-story",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Movies Are Stuck in a Rut",
+"link": "https://www.nationalreview.com/article/movies-are-stuck-in-a-rut",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Dangers of Britain’s Coming Social Media Ban",
+"link": "https://www.nationalreview.com/article/the-dangers-of-britain-s-coming-social-media-ban",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Democratic State Victories Will Kickstart the Curriculum Wars",
+"link": "https://www.nationalreview.com/article/democratic-state-victories-will-kickstart-the-curriculum-wars",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Harris faces uphill battle as she weighs 2028 comeback",
+"link": "https://thehill.com/homenews/campaign/6292091-harris-2028-comeback-polling-doubts/",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Third round of December Social Security payments goes out in three days",
+"link": "https://www.washingtonexaminer.com/news/4811329/third-round-december-2026-social-security-three-days/",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Inside Project 2029: Democrats craft an agenda for the next president",
+"link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4839422/democrats-president-project-2029-affordability-blueprint/",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Are Social Security benefits too generous or too stingy?",
+"link": "https://www.washingtonexaminer.com/in_focus/4840068/social-security-generous-or-stingy/",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The road to a pro-life nation runs through Iowa",
+"link": "https://www.washingtonexaminer.com/restoring-america/4840657/road-to-pro-life-nation-iowa/",
+"published": "2026-12-20T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Congressional war powers and the lessons of November",
+"link": "https://www.washingtonexaminer.com/premium/4837268/congressional-war-powers-lessons-midterm-elections/",
+"published": "2026-12-20T10:45:40Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump-Warsh relationship faces 2027 tests",
+"link": "https://www.washingtonexaminer.com/premium/4836096/trump-warsh-relationship-2027-tests/",
+"published": "2026-12-20T10:41:08Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Lindy Li’s unvarnished Biden-Harris tell-all",
+"link": "https://www.washingtonexaminer.com/premium/4836685/lindy-li-biden-harris-tell-all/",
+"published": "2026-12-20T10:34:36Z"
+},
+{
+"feed": "washington-examiner",
+"title": "‘Burning Money’ makes the case against government union collective bargaining",
+"link": "https://www.washingtonexaminer.com/premium/4835705/review-philip-k-howard-burning-money-government-unions/",
+"published": "2026-12-20T10:30:35Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump, DOJ eye constitutional battle over Epstein law",
+"link": "https://www.newsnationnow.com/politics/trump-doj-eye-constitutional-battle-over-epstein-law/",
+"published": "2026-12-20T10:30:02Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Senate makes last-ditch effort to pass chip bills",
+"link": "https://www.newsnationnow.com/politics/senate-pushes-chip-export-bills/",
+"published": "2026-12-20T10:28:18Z"
+},
+{
+"feed": "washington-examiner",
+"title": "A legacy in peanuts rekindles memories of a beloved brand",
+"link": "https://www.washingtonexaminer.com/premium/4834375/legacy-in-peanuts-books-toms-haisten-willis/",
+"published": "2026-12-20T10:25:36Z"
+},
 {
 "feed": "free-beacon",
 "title": "A Ringing Endorsement for Tolkien",
@@ -333,12 +441,6 @@
 "published": "2026-12-20T10:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump and the NYPD take on subway crime",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4839123/trump-nypd-take-on-subway-crime/",
-"published": "2026-12-20T10:00:00Z"
-},
-{
 "feed": "free-beacon",
 "title": "Tales of Hoffman",
 "link": "https://freebeacon.com/culture/tales-of-hoffman/",
@@ -349,12 +451,6 @@
 "title": "Congress approves sweeping overhaul of college sports",
 "link": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
 "published": "2026-12-20T09:22:04Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Do our children still know the Christmas story?",
-"link": "https://www.washingtonexaminer.com/op-eds/4838393/christmas-story-bible-tyndale/",
-"published": "2026-12-20T09:00:00Z"
 },
 {
 "feed": "npr-politics",
@@ -381,12 +477,6 @@
 "published": "2026-12-20T04:30:51Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Thune predicts socialists will harm Democrats in 2028",
-"link": "https://www.washingtonexaminer.com/news/senate/4840817/thune-predicts-socialists-harm-democrats-2028/",
-"published": "2026-12-20T03:54:04Z"
-},
-{
 "feed": "fox-politics",
 "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
 "link": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
@@ -397,12 +487,6 @@
 "title": "Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'",
 "link": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics",
 "published": "2026-12-20T02:56:48Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth",
-"link": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/",
-"published": "2026-12-20T02:50:57Z"
 },
 {
 "feed": "sub-tangle",
@@ -429,22 +513,10 @@
 "published": "2026-12-20T01:06:20Z"
 },
 {
-"feed": "washington-examiner",
-"title": "The battle for ‘Project 2029’: Heritage Foundation and Democrats plan for a post-Trump era",
-"link": "https://www.washingtonexaminer.com/policy/4840731/project-2029-heritage-democrats-plan-post-trump-era/",
-"published": "2026-12-20T00:49:58Z"
-},
-{
 "feed": "npr-politics",
 "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
 "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
 "published": "2026-12-20T00:38:41Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
-"link": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
-"published": "2026-12-20T00:27:17Z"
 },
 {
 "feed": "sub-free-press",
@@ -513,12 +585,6 @@
 "published": "2026-12-19T22:05:18Z"
 },
 {
-"feed": "washington-examiner",
-"title": "China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer",
-"link": "https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/",
-"published": "2026-12-19T21:58:26Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
 "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
@@ -537,22 +603,10 @@
 "published": "2026-12-19T21:24:53Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
-"link": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
-"published": "2026-12-19T21:08:30Z"
-},
-{
 "feed": "npr-politics",
 "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
 "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
 "published": "2026-12-19T21:00:36Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
-"link": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
-"published": "2026-12-19T20:43:30Z"
 },
 {
 "feed": "thehill-campaign",
@@ -1435,66 +1489,6 @@
 "title": "Will the Pretti Murder Charges Stick?",
 "link": "https://thedispatch.com/newsletter/morning/will-the-pretti-murder-charges-stick/",
 "published": "2026-12-18T11:55:42Z"
-},
-{
-"feed": "sub-free-press",
-"title": "TGIF: The Birds and the Buildings",
-"link": "https://www.thefp.com/p/tgif-the-birds-and-the-buildings",
-"published": "2026-12-18T11:02:37Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Bob Iger’s Tumultuous Disney Reign",
-"link": "https://www.thebulwark.com/p/bob-igers-tumultuous-disney-reign-robbie-whelan-house-of-mouse",
-"published": "2026-12-18T11:02:03Z"
-},
-{
-"feed": "national-review",
-"title": "The Week: The Nvidia Scandal Comes for Howard Lutnick",
-"link": "https://www.nationalreview.com/article/the-week-the-nvidia-scandal-comes-for-howard-lutnick",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Created Equal in the Age of AI",
-"link": "https://www.nationalreview.com/article/created-equal-in-the-age-of-ai",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "<i>Avengers: Doomsday </i>— An Oligarchs’ Convention",
-"link": "https://www.nationalreview.com/article/avengers-doomsday-an-oligarchs-convention",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "A Calvin Coolidge Christmas",
-"link": "https://www.nationalreview.com/article/a-calvin-coolidge-christmas",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "On the Kennedy Center Honors",
-"link": "https://www.nationalreview.com/article/on-the-kennedy-center-honors",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "An Independent Federal Reserve Still Needs Accountability",
-"link": "https://www.nationalreview.com/article/an-independent-federal-reserve-still-needs-accountability",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Republicans face uphill battle to win back Gen Z",
-"link": "https://thehill.com/homenews/campaign/6288826-republicans-win-back-gen-z/",
-"published": "2026-12-18T11:00:00Z"
-},
-{
-"feed": "the-bulwark",
-"title": "God Bless Us, Every One. (Even This Jerk?)",
-"link": "https://www.thebulwark.com/p/god-bless-us-every-one-george-saunders-vigil-review",
-"published": "2026-12-18T10:26:37Z"
 }
 ]
 }
