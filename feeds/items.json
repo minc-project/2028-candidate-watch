@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-21T10:33:18Z",
+"asOf": "2026-12-21T11:30:45Z",
 "hours": 48,
 "feeds": [
 {
@@ -50,7 +50,7 @@
 "ok": true,
 "status": 200,
 "items": 9,
-"newest": "2026-12-20T11:00:00Z"
+"newest": "2026-12-21T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -99,8 +99,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 9,
-"newest": "2026-12-21T10:01:55Z"
+"items": 10,
+"newest": "2026-12-21T11:02:08Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 11,
+"items": 10,
 "newest": "2026-12-21T01:27:23Z"
 },
 {
@@ -259,7 +259,7 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 5,
+"items": 4,
 "newest": "2026-12-21T08:00:00Z"
 },
 {
@@ -280,10 +280,76 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-21T10:00:00Z"
+"newest": "2026-12-21T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "sub-free-press",
+"title": "Is Donald Trump Planning a Holiday Surprise? Plus. . .",
+"link": "https://www.thefp.com/p/is-donald-trump-planning-a-holiday",
+"published": "2026-12-21T11:02:08Z"
+},
+{
+"feed": "national-review",
+"title": "Trump Was Right on Epstein Veto",
+"link": "https://www.nationalreview.com/article/trump-was-right-on-epstein-veto",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "California Wants Dead Babies",
+"link": "https://www.nationalreview.com/article/california-wants-dead-babies",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Roots of the AI Backlash",
+"link": "https://www.nationalreview.com/article/the-roots-of-the-ai-backlash",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Credit Card Cap: A Horseshoe to the Face",
+"link": "https://www.nationalreview.com/article/the-credit-card-cap-a-horseshoe-to-the-face",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Air traffic controller’s suicide raises questions about FAA’s approach to mental health",
+"link": "https://www.washingtonexaminer.com/news/investigations/4833461/air-traffic-controller-suicide-faa-mental-health/",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The fate of MAHA hinges on RFK Jr.’s plans for 2028",
+"link": "https://www.washingtonexaminer.com/in_focus/4837407/rfk-jr-plans-2028-maha-fate/",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "A federal court just stopped Biden’s OSHA from rewriting the law",
+"link": "https://www.washingtonexaminer.com/op-eds/4839931/osha-walkaround-rule-struck-down/",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Giving back to America’s heroes",
+"link": "https://www.washingtonexaminer.com/op-eds/4840196/support-veterans-holidays-reduce-food-waste/",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump’s sale of F-35s to Turkey will add to risks for airline passengers",
+"link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4840693/trump-f-35-turkey-risks-airline-passengers/",
+"published": "2026-12-21T11:00:00Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Will Mike Waltz Be the Most Powerful Press Secretary in History?",
+"link": "https://www.thefp.com/p/will-mike-waltz-be-the-most-powerful-press-secretary-trump-admin",
+"published": "2026-12-21T10:32:47Z"
+},
 {
 "feed": "newsnation-politics",
 "title": "Alan Dershowitz says Melania Trump is 'another victim' of Epstein claims",
@@ -328,14 +394,14 @@
 },
 {
 "feed": "npr-politics",
-"title": "A new generation of conservatives face an uncertain future after Trump",
-"link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+"title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+"link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
 "published": "2026-12-21T10:00:00Z"
 },
 {
 "feed": "npr-politics",
-"title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-"link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+"title": "A new generation of conservatives face an uncertain future after Trump",
+"link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
 "published": "2026-12-21T10:00:00Z"
 },
 {
@@ -621,12 +687,6 @@
 "published": "2026-12-20T22:47:16Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Minnesota senator says Border Patrol agent charges ‘not about politics’",
-"link": "https://www.washingtonexaminer.com/policy/immigration/4841008/minnesota-senator-agent-charges-not-about-politics/",
-"published": "2026-12-20T22:37:10Z"
-},
-{
 "feed": "thehill-campaign",
 "title": "Dingell criticizes Newsom over understanding of politics",
 "link": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
@@ -649,18 +709,6 @@
 "title": "How the Hell Did Darren Beattie Get Top Secret Clearance?",
 "link": "https://www.thebulwark.com/p/how-the-hell-did-darren-beattie-get",
 "published": "2026-12-20T21:33:22Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
-"link": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/",
-"published": "2026-12-20T21:13:42Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
-"link": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
-"published": "2026-12-20T20:33:55Z"
 },
 {
 "feed": "abc-politics",
@@ -691,12 +739,6 @@
 "title": "Questions about the Eagles' future arise after getting eliminated from playoff contention",
 "link": "https://abcnews.com/Politics/wireStory/questions-eagles-future-arise-after-eliminated-playoff-contention-139076732",
 "published": "2026-12-20T19:38:55Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
-"link": "https://www.washingtonexaminer.com/news/senate/4840965/pentagon-reluctant-meet-democrats-defense-bill-kennedy/",
-"published": "2026-12-20T19:26:18Z"
 },
 {
 "feed": "cbs-politics",
@@ -733,12 +775,6 @@
 "title": "The Free Press Etiquette Guide",
 "link": "https://www.thefp.com/p/the-free-press-etiquette-guide",
 "published": "2026-12-20T19:01:49Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Conservatives we lost in 2026",
-"link": "https://www.washingtonexaminer.com/premium/4836629/conservatives-we-lost-2026/",
-"published": "2026-12-20T19:00:00Z"
 },
 {
 "feed": "newsnation-politics",
@@ -1357,48 +1393,6 @@
 "title": "Blanche says DOJ will challenge new Epstein files law in court",
 "link": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
 "published": "2026-12-19T13:16:00Z"
-},
-{
-"feed": "the-dispatch",
-"title": "Spider-Man, Sportsbooks, and GTA VI: The Business of Culture in 2026",
-"link": "https://thedispatch.com/newsletter/morning/spider-man-sportsbooks-and-gta-vi-the-business-of-culture-in-2026/",
-"published": "2026-12-19T11:29:00Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Why You Should Read to Your Children. Plus . . .",
-"link": "https://www.thefp.com/p/why-i-read-to-my-daughter-plus",
-"published": "2026-12-19T11:01:56Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Even MAGA Voters Think Trump Is Dead Weight (w/ Alex Isenstadt)",
-"link": "https://www.thebulwark.com/p/even-maga-voters-think-trump-is-dead",
-"published": "2026-12-19T11:00:34Z"
-},
-{
-"feed": "national-review",
-"title": "The GOP’s Looming Trump Problem in 2028",
-"link": "https://www.nationalreview.com/article/the-gop-s-looming-trump-problem-in-2028",
-"published": "2026-12-19T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Frederic Church, America’s Panoramist",
-"link": "https://www.nationalreview.com/article/frederic-church-america-s-panoramist",
-"published": "2026-12-19T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Why Did the Supremes Agree to Wade into Trump’s E. Jean Carroll Saga?",
-"link": "https://www.nationalreview.com/article/why-did-the-supremes-agree-to-wade-into-trump-s-e-jean-carroll-saga",
-"published": "2026-12-19T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Medicare for All’s Trans-Surgery Mandate Shows the Left’s True Colors",
-"link": "https://www.nationalreview.com/article/medicare-for-all-s-trans-surgery-mandate-shows-the-left-s-true-colors",
-"published": "2026-12-19T11:00:00Z"
 }
 ]
 }
