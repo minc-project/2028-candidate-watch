@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-21T16:58:19Z",
+"asOf": "2026-12-21T17:49:05Z",
 "hours": 48,
 "feeds": [
 {
@@ -20,7 +20,7 @@
 "ok": true,
 "status": 200,
 "items": 28,
-"newest": "2026-12-21T16:25:00Z"
+"newest": "2026-12-21T17:30:21Z"
 },
 {
 "id": "fox-politics",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 38,
-"newest": "2026-12-21T13:00:58Z"
+"items": 36,
+"newest": "2026-12-21T17:40:17Z"
 },
 {
 "id": "npr-politics",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-21T16:37:48Z"
+"items": 13,
+"newest": "2026-12-21T17:44:35Z"
 },
 {
 "id": "the-dispatch",
@@ -280,10 +280,76 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-21T16:30:00Z"
+"newest": "2026-12-21T17:43:39Z"
 }
 ],
 "items": [
+{
+"feed": "the-bulwark",
+"title": "JD Vance Gets Brutally Mogged",
+"link": "https://www.thebulwark.com/p/jd-vance-gets-brutally-mogged-tpusa-amfest-mcentee",
+"published": "2026-12-21T17:44:35Z"
+},
+{
+"feed": "washington-examiner",
+"title": "A simple fix for the US-ICC standoff",
+"link": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4841290/simple-fix-us-icc-standoff/",
+"published": "2026-12-21T17:43:39Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump administration launches online tool to change name after marriage",
+"link": "https://www.newsnationnow.com/us-news/trump-administration-marriage-legal-name-change/",
+"published": "2026-12-21T17:40:17Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Senate confirmed some, but not all military nominees in final batch",
+"link": "https://www.washingtonexaminer.com/policy/defense/4841270/senate-confirmed-some-not-all-military-nominees/",
+"published": "2026-12-21T17:36:56Z"
+},
+{
+"feed": "cbs-politics",
+"title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+"link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+"published": "2026-12-21T17:30:21Z"
+},
+{
+"feed": "washington-examiner",
+"title": "DOJ charges former Fulton County election technician with citizenship fraud",
+"link": "https://www.washingtonexaminer.com/news/justice/4841335/doj-charges-former-fulton-county-election-technician-citizenship-fraud/",
+"published": "2026-12-21T17:21:25Z"
+},
+{
+"feed": "washington-examiner",
+"title": "China reports three cases of MERS coronavirus and one death in puzzling outbreak",
+"link": "https://www.washingtonexaminer.com/news/world/4841257/china-mers-coronavirus-outbreak/",
+"published": "2026-12-21T17:21:24Z"
+},
+{
+"feed": "washington-examiner",
+"title": "OpenAI terminates internal ‘experiment’ after warning AI agents autonomously prioritized ‘self-selected goals’",
+"link": "https://www.washingtonexaminer.com/policy/technology/4841372/openai-terminates-internal-experiment-warning-ai-agents-autonomously-prioritized-self-selected-goals/",
+"published": "2026-12-21T17:18:56Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Italian American groups lead the way against left-wing censorship and cultural suppression",
+"link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4841060/italian-american-groups-lead-the-way-against-left-wing-censorship-cultural-suppression/",
+"published": "2026-12-21T17:16:48Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Kathy Hochul endorses Alexandria Ocasio-Cortez for Senate",
+"link": "https://www.washingtonexaminer.com/news/campaigns/congressional/4841334/kathy-hochul-endorses-aoc-senate/",
+"published": "2026-12-21T17:11:35Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Here are three times Anthony Constantino made headlines. And he hasn’t even started in Congress yet",
+"link": "https://www.washingtonexaminer.com/news/campaigns/congressional/4841168/three-times-anthony-constantino-headlines-asked-trump-to-free-diddy-kicking-journalists-out/",
+"published": "2026-12-21T17:01:27Z"
+},
 {
 "feed": "fox-politics",
 "title": "Reporter's Notebook: How Republican rebellions defined Mike Johnson’s speakership",
@@ -333,12 +399,6 @@
 "published": "2026-12-21T16:19:20Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Amy Klobuchar appoints Rep. Kelly Morrison to replace her in the Senate",
-"link": "https://www.washingtonexaminer.com/news/campaigns/congressional/4841188/amy-klobuchar-appoints-rep-kelly-morrison-to-replace-her-in-the-senate/",
-"published": "2026-12-21T16:15:55Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
 "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
@@ -349,12 +409,6 @@
 "title": "Treasury whistleblower payouts for busting fraudsters expected to begin this June",
 "link": "https://www.foxnews.com/politics/treasury-whistleblower-payouts-busting-fraudsters-expected-begin-june",
 "published": "2026-12-21T16:13:31Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump administration to implement stay-at-home parent subsidy plan that splits GOP",
-"link": "https://www.washingtonexaminer.com/policy/healthcare/4841278/trump-administration-stay-home-parent-subsidy-plan-splits-gop/",
-"published": "2026-12-21T16:12:49Z"
 },
 {
 "feed": "cbs-politics",
@@ -387,18 +441,6 @@
 "published": "2026-12-21T16:00:54Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Main Street’s Christmas wish list",
-"link": "https://www.washingtonexaminer.com/op-eds/4838683/small-business-christmas-wishes-washington/",
-"published": "2026-12-21T16:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "What Israel’s record-breaking female Cabinet tells us about the changing Middle East",
-"link": "https://www.washingtonexaminer.com/op-eds/4840212/israel-women-cabinet-abraham-accords/",
-"published": "2026-12-21T16:00:00Z"
-},
-{
 "feed": "national-review",
 "title": "The Chaos in Phoenix",
 "link": "https://www.nationalreview.com/article/the-chaos-in-phoenix",
@@ -415,12 +457,6 @@
 "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
 "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
 "published": "2026-12-21T15:38:27Z"
-},
-{
-"feed": "washington-examiner",
-"title": "From Thomas Massie, one last Epstein slander",
-"link": "https://www.washingtonexaminer.com/daily-memo/4841236/thomas-massie-one-last-epstein-slander/",
-"published": "2026-12-21T15:35:14Z"
 },
 {
 "feed": "cbs-politics",
@@ -441,12 +477,6 @@
 "published": "2026-12-21T15:00:13Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Iran’s gallows cannot extinguish the spirit of resistance",
-"link": "https://www.washingtonexaminer.com/op-eds/4839402/iran-political-executions-2026/",
-"published": "2026-12-21T15:00:00Z"
-},
-{
 "feed": "the-bulwark",
 "title": "Trump Built a Graveyard, Then Buried Himself In It",
 "link": "https://www.thebulwark.com/p/trump-built-a-graveyard-then-buried-himself-in-it-senate-republicans-nominations",
@@ -465,21 +495,9 @@
 "published": "2026-12-21T14:20:05Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Brains behind Trump’s 2024 podcast strategy joins White House",
-"link": "https://www.washingtonexaminer.com/news/white-house/4841108/brains-behind-trump-2024-podcast-strategy-joins-white-house/",
-"published": "2026-12-21T14:06:15Z"
-},
-{
 "feed": "the-dispatch",
 "title": "Jeffrey Epstein Is Trump’s Perfect (and Perfectly Inevitable) Nemesis",
 "link": "https://thedispatch.com/newsletter/wanderland/trump-epstein-qanon-nemesis/",
-"published": "2026-12-21T14:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump saved taxpayers twice as much as Obama wasted on Medicare",
-"link": "https://www.washingtonexaminer.com/op-eds/4838466/medicare-fraud-crackdown-end-cmmi/",
 "published": "2026-12-21T14:00:00Z"
 },
 {
@@ -1125,12 +1143,6 @@
 "published": "2026-12-20T15:02:15Z"
 },
 {
-"feed": "cbs-politics",
-"title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-"link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-"published": "2026-12-20T14:01:31Z"
-},
-{
 "feed": "fox-politics",
 "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
 "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
@@ -1447,24 +1459,6 @@
 "title": "Israel Kills More Children, as Far-Right Protesters Chant ‘Death to Arabs’",
 "link": "https://zeteo.com/p/israel-kills-more-children-as-far",
 "published": "2026-12-19T18:05:32Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "'One of the most disastrous Congresses ever': Democrat slams GOP leadership",
-"link": "https://www.newsnationnow.com/morninginamerica/one-of-the-most-disastrous-congresses-ever-democrat-slams-gop-leadership/",
-"published": "2026-12-19T17:22:33Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Republican Don Bacon says Trump's Epstein veto makes him 'look guilty'",
-"link": "https://www.newsnationnow.com/politics/republican-don-bacon-says-trumps-epstein-veto-makes-him-look-guilty/",
-"published": "2026-12-19T17:16:46Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Election forecaster Allan Lichtman backs Jon Ossoff as potential 2028 contender",
-"link": "https://www.newsnationnow.com/politics/2028-election/election-forecaster-allan-lichtman-backs-jon-ossoff-as-potential-2028-contender/",
-"published": "2026-12-19T17:08:52Z"
 }
 ]
 }
