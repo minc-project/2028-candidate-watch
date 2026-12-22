@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-22T10:29:21Z",
+"asOf": "2026-12-22T11:25:35Z",
 "hours": 48,
 "feeds": [
 {
@@ -20,7 +20,7 @@
 "ok": true,
 "status": 200,
 "items": 29,
-"newest": "2026-12-22T08:14:16Z"
+"newest": "2026-12-22T10:35:54Z"
 },
 {
 "id": "fox-politics",
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-22T10:00:47Z"
+"newest": "2026-12-22T11:00:28Z"
 },
 {
 "id": "free-beacon",
@@ -50,7 +50,7 @@
 "ok": true,
 "status": 200,
 "items": 12,
-"newest": "2026-12-21T23:42:22Z"
+"newest": "2026-12-22T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -59,8 +59,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 15,
-"newest": "2026-12-22T10:00:00Z"
+"items": 14,
+"newest": "2026-12-22T00:23:46Z"
 },
 {
 "id": "newsnation-politics",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 46,
-"newest": "2026-12-22T08:46:39Z"
+"items": 45,
+"newest": "2026-12-22T10:37:17Z"
 },
 {
 "id": "npr-politics",
@@ -80,7 +80,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-22T10:00:00Z"
+"newest": "2026-12-22T11:00:00Z"
 },
 {
 "id": "sub-downballot",
@@ -99,8 +99,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 15,
-"newest": "2026-12-22T04:09:51Z"
+"items": 16,
+"newest": "2026-12-22T11:02:15Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -209,7 +209,7 @@
 "url": "https://www.gelliottmorris.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
+"items": 0,
 "newest": "2026-12-20T11:02:27Z"
 },
 {
@@ -269,8 +269,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 9,
-"newest": "2026-12-22T04:03:14Z"
+"items": 11,
+"newest": "2026-12-22T11:00:00Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,118 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-22T10:00:00Z"
+"newest": "2026-12-22T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "sub-free-press",
+"title": "Malcolm Gladwell’s Bad History. Plus. . .",
+"link": "https://www.thefp.com/p/malcolm-gladwells-bad-history-plus",
+"published": "2026-12-22T11:02:15Z"
+},
+{
+"feed": "fox-politics",
+"title": "Pledge of Allegiance controversy raises one big assimilation question: Is a citizenship test enough?",
+"link": "https://www.foxnews.com/politics/pledge-allegiance-controversy-raises-assimilation-question-citizenship-test-enough",
+"published": "2026-12-22T11:00:28Z"
+},
+{
+"feed": "national-review",
+"title": "In Defense of Standards",
+"link": "https://www.nationalreview.com/article/in-defense-of-standards",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "AI Is Disrupting the Female Workforce. It’s Time for Reinvention",
+"link": "https://www.nationalreview.com/article/ai-is-disrupting-the-female-workforce-it-s-time-for-reinvention",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Black Conservative Pitch Works for Everyone",
+"link": "https://www.nationalreview.com/article/the-black-conservative-pitch-works-for-everyone",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Five Chunks of Coal for Your Christmas Stocking",
+"link": "https://www.nationalreview.com/article/five-chunks-of-coal-for-your-christmas-stocking",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "We Need to Fix America’s Radar Blind Spots",
+"link": "https://www.nationalreview.com/article/we-need-to-fix-america-s-radar-blind-spots",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "npr-politics",
+"title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+"link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Vance's rocky TPUSA reception signals 2028 challenges",
+"link": "https://thehill.com/homenews/administration/6295713-vance-tpusa-reception-gop-primary/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Republicans eye Johnson, Scalise seats in Louisiana amid speculation over next moves",
+"link": "https://thehill.com/homenews/campaign/6292211-louisiana-republicans-johnson-scalise-seats/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
+"link": "https://thehill.com/homenews/campaign/6295768-formertrumpaidejohnmcenteeatfest/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Will Democrats fight to get DOGE-cut federal worker jobs back in their new majority?",
+"link": "https://www.washingtonexaminer.com/news/house/4839387/will-democrats-fight-doge-cuts-federal-workers/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Why Disney stock is making Mickey proud",
+"link": "https://www.washingtonexaminer.com/opinion/4841542/disney-stock-prices-avengers-doomsday/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Is Rubio passing on 2028?",
+"link": "https://www.washingtonexaminer.com/in_focus/4841683/is-rubio-passing-on-2028/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump needs an exit test for his Iran blockade",
+"link": "https://www.washingtonexaminer.com/op-eds/4841740/us-blockade-iran-exit-criteria/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Massive valuation discrepancy in Ilhan Omar’s financial disclosures, explained",
+"link": "https://www.washingtonexaminer.com/news/investigations/4842094/valuation-discrepancy-ilhan-omar-financial-disclosures-explained/",
+"published": "2026-12-22T11:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
+"link": "https://www.newsnationnow.com/politics/ap-trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
+"published": "2026-12-22T10:37:17Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Congress passes package aimed at tightening AI chip exports",
+"link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+"published": "2026-12-22T10:35:54Z"
+},
 {
 "feed": "sub-national-press",
 "title": "Why Is Congress Breaking With Trump Now?",
@@ -313,12 +421,6 @@
 "title": "Singham-linked groups plot day-one Capitol Hill protests as DSA-backed flank enters Democratic Congress",
 "link": "https://www.foxnews.com/politics/singham-linked-groups-plot-day-one-capitol-hill-protests-dsa-backed-flank-enters-democratic-congress",
 "published": "2026-12-22T10:00:09Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Voters outline their hopes and fears about AI in new focus groups",
-"link": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
-"published": "2026-12-22T10:00:00Z"
 },
 {
 "feed": "npr-politics",
@@ -382,14 +484,14 @@
 },
 {
 "feed": "newsnation-politics",
-"title": "L.A. home invasions raise questions as crime statistics decline",
-"link": "https://www.newsnationnow.com/crime/la-home-invasions-crime-statistics-decline/",
+"title": "Bill O'Reilly sorts out the early GOP presidential contenders for 2028",
+"link": "https://www.newsnationnow.com/politics/bill-oreilly-gop-candidates/",
 "published": "2026-12-22T08:00:00Z"
 },
 {
 "feed": "newsnation-politics",
-"title": "Bill O'Reilly sorts out the early GOP presidential contenders for 2028",
-"link": "https://www.newsnationnow.com/politics/bill-oreilly-gop-candidates/",
+"title": "L.A. home invasions raise questions as crime statistics decline",
+"link": "https://www.newsnationnow.com/crime/la-home-invasions-crime-statistics-decline/",
 "published": "2026-12-22T08:00:00Z"
 },
 {
@@ -403,12 +505,6 @@
 "title": "J.D. Vance vs. The Groypers",
 "link": "https://thedispatch.com/podcast/dispatch-podcast/j-d-vance-vs-the-groypers/",
 "published": "2026-12-22T08:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Israel's new prime minister Eisenkot to meet Trump in Florida, discuss Iran",
-"link": "https://www.newsnationnow.com/politics/ap-trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
-"published": "2026-12-22T07:57:55Z"
 },
 {
 "feed": "newsnation-politics",
@@ -531,12 +627,6 @@
 "published": "2026-12-22T02:48:56Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Rubio announces nine visa revocations over alleged Chinese influence",
-"link": "https://www.washingtonexaminer.com/policy/national-security/4842272/rubio-nine-visas-revoked-chinese-influence/",
-"published": "2026-12-22T02:44:54Z"
-},
-{
 "feed": "fox-politics",
 "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
 "link": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
@@ -573,18 +663,6 @@
 "published": "2026-12-22T01:01:04Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump administration cuts funding for New York’s adult daycare program, alleging ‘rampant’ healthcare fraud",
-"link": "https://www.washingtonexaminer.com/policy/healthcare/4842196/trump-administration-cuts-funding-new-york-adult-daycare-program/",
-"published": "2026-12-22T00:59:24Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Burgum orders restructuring of National Park Service and other Interior agencies",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4842229/burgum-restructuring-national-park-service-interior-agencies/",
-"published": "2026-12-22T00:49:32Z"
-},
-{
 "feed": "the-bulwark",
 "title": "The Incredible Story Behind the Epstein Files Museum (w/ David Garrett)",
 "link": "https://www.thebulwark.com/p/the-incredible-story-behind-the-epstein",
@@ -595,12 +673,6 @@
 "title": "EXCLUSIVE: Alan Dershowitz Says the Feds Never Called Him. Neither Did Weinstein or Dubin.",
 "link": "https://www.tarapalmeri.com/p/exclusive-alan-dershowitz-says-the",
 "published": "2026-12-22T00:45:45Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Ninth Circuit dismisses DOJ appeal in Alaska Senate election case as moot",
-"link": "https://www.washingtonexaminer.com/news/justice/4842225/alaska-senate-dan-sullivan-election-doj-appeal/",
-"published": "2026-12-22T00:44:08Z"
 },
 {
 "feed": "cbs-politics",
@@ -631,12 +703,6 @@
 "title": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
 "link": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/",
 "published": "2026-12-22T00:14:47Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Feds in SPLC case investigated KKK’s free speech lawyer",
-"link": "https://www.washingtonexaminer.com/news/investigations/4841174/fbi-splc-case-kkk-free-speech-lawyer/",
-"published": "2026-12-22T00:11:20Z"
 },
 {
 "feed": "nbc-politics",
@@ -781,12 +847,6 @@
 "title": "Coleman Hughes: Malcolm Gladwell’s Bad History",
 "link": "https://www.thefp.com/p/coleman-hughes-malcolm-gladwell-second-amendment-slavery",
 "published": "2026-12-21T21:44:22Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Congress passes package aimed at tightening AI chip exports",
-"link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-"published": "2026-12-21T21:41:00Z"
 },
 {
 "feed": "fox-politics",
@@ -1099,12 +1159,6 @@
 "title": "Trump faces pushback from his own party on major issues",
 "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
 "published": "2026-12-21T12:10:20Z"
-},
-{
-"feed": "npr-politics",
-"title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
-"link": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
-"published": "2026-12-21T12:10:08Z"
 },
 {
 "feed": "fox-politics",
@@ -1431,12 +1485,6 @@
 "published": "2026-12-20T22:26:11Z"
 },
 {
-"feed": "fox-politics",
-"title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
-"link": "https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center",
-"published": "2026-12-20T21:55:45Z"
-},
-{
 "feed": "the-bulwark",
 "title": "How the Hell Did Darren Beattie Get Top Secret Clearance?",
 "link": "https://www.thebulwark.com/p/how-the-hell-did-darren-beattie-get",
@@ -1603,54 +1651,6 @@
 "title": "Senate passes college sports bill, surveillance law as defense bill fails",
 "link": "https://www.newsnationnow.com/politics/senate-passes-bill-and-authorizes-fisa/",
 "published": "2026-12-20T12:46:56Z"
-},
-{
-"feed": "sub-strength-in-numbers",
-"title": "Thank you for powering Strength In Numbers in 2026!",
-"link": "https://www.gelliottmorris.com/p/what-you-made-possible-this-year",
-"published": "2026-12-20T11:02:27Z"
-},
-{
-"feed": "national-review",
-"title": "Before the Charges Against Cosby, His Show Was Great for NBC — and American Culture",
-"link": "https://www.nationalreview.com/article/before-the-charges-against-cosby-his-show-was-great-for-nbc-and-american-culture",
-"published": "2026-12-20T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Tiresome Jesus-as-Refugee Christmas Story",
-"link": "https://www.nationalreview.com/article/the-tiresome-jesus-as-refugee-christmas-story",
-"published": "2026-12-20T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Movies Are Stuck in a Rut",
-"link": "https://www.nationalreview.com/article/movies-are-stuck-in-a-rut",
-"published": "2026-12-20T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Dangers of Britain’s Coming Social Media Ban",
-"link": "https://www.nationalreview.com/article/the-dangers-of-britain-s-coming-social-media-ban",
-"published": "2026-12-20T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Democratic State Victories Will Kickstart the Curriculum Wars",
-"link": "https://www.nationalreview.com/article/democratic-state-victories-will-kickstart-the-curriculum-wars",
-"published": "2026-12-20T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Harris faces uphill battle as she weighs 2028 comeback",
-"link": "https://thehill.com/homenews/campaign/6292091-harris-2028-comeback-polling-doubts/",
-"published": "2026-12-20T11:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump, DOJ eye constitutional battle over Epstein law",
-"link": "https://www.newsnationnow.com/politics/trump-doj-eye-constitutional-battle-over-epstein-law/",
-"published": "2026-12-20T10:30:02Z"
 }
 ]
 }
