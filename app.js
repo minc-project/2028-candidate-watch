@@ -279,6 +279,7 @@
     if (!S.people[s]) {
       try { const r = await fetch('data/people/' + s + '.json', { cache: 'no-cache' }); S.people[s] = r.ok ? await r.json() : { highlights: [], coverage: [] }; }
       catch (e) { S.people[s] = { highlights: [], coverage: [] }; }
+      S.people[s].staff = S.people[s].staff || [];
     }
     return S.people[s];
   }
@@ -333,6 +334,7 @@
     const sched = upcoming().filter(mine); const clips = newestClips().filter(mine);
     const h2h = S.site.polls_general.filter((p) => p.dem && p.rep && [p.dem, p.rep].some((v) => x.name === v || x.name.endsWith(' ' + v))).sort((a, b) => String(b.endDate).localeCompare(String(a.endDate)));
     const side = (title, items, emptyText, make, cls) => { const sec = el('section'); const h = el('div', 'sh'); h.appendChild(el('h2', null, title)); sec.appendChild(h); const ul = el('ul', cls || 'list'); if (!items.length) empty(ul, emptyText, 'li'); items.forEach((i) => ul.appendChild(make(i))); sec.appendChild(ul); rail.appendChild(sec); return ul; };
+    const teamUl = side('Campaign team', [], 'Loading…', () => null);
     side('On the schedule', sched, 'Nothing on the schedule yet.', (r) => event(r, false));
     side('Watch', clips.slice(0, 6), 'No video logged yet.', (v) => clipItem(v, false));
     const covUl = side('Interviews, speeches and statements', [], 'Loading…', () => null);
@@ -348,6 +350,21 @@
       list.forEach((r) => { const li = el('li'); li.appendChild(pill(kindOf(r))); li.appendChild(el('h4', null, r.headline || '')); if (r.text) li.appendChild(el('p', null, r.text)); li.appendChild(link(r.source, r.url)); ul.appendChild(li); });
       g.appendChild(ul); st.appendChild(g);
     });
+    teamUl.replaceChildren(); if (!data.staff.length) empty(teamUl, 'No staff or firms reported yet.', 'li');
+    const staffItem = (r) => {
+      const li = el('li'); const top = el('div');
+      top.appendChild(el('b', null, r.name || r.firm || ''));
+      if (r.status && r.status !== 'Confirmed') { top.appendChild(document.createTextNode(' ')); top.appendChild(el('span', 'tag', r.status)); }
+      li.appendChild(top);
+      const what = [r.title, r.name ? r.firm : ''].filter(Boolean).join(', ');
+      if (what) li.appendChild(el('p', null, what));
+      const src = el('div', 'src');
+      if (r.left) src.appendChild(document.createTextNode('Left ' + day(r.left) + ' · ')); else if (r.date) src.appendChild(document.createTextNode('Reported ' + day(r.date) + ' · '));
+      src.appendChild(link(r.source, r.url)); li.appendChild(src); return li;
+    };
+    const cur = data.staff.filter((r) => !r.left), former = data.staff.filter((r) => r.left);
+    cur.forEach((r) => teamUl.appendChild(staffItem(r)));
+    if (former.length) { teamUl.appendChild(el('li', 'tag', 'Former')); former.forEach((r) => teamUl.appendChild(staffItem(r))); }
     covUl.replaceChildren(); if (!data.coverage.length) empty(covUl, 'No coverage logged yet.', 'li');
     data.coverage.slice(0, 12).forEach((r) => covUl.appendChild(covItem(r, false)));
   }
