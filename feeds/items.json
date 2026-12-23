@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-23T10:29:58Z",
+"asOf": "2026-12-23T11:26:24Z",
 "hours": 48,
 "feeds": [
 {
@@ -20,7 +20,7 @@
 "ok": true,
 "status": 200,
 "items": 28,
-"newest": "2026-12-23T09:46:16Z"
+"newest": "2026-12-23T11:00:10Z"
 },
 {
 "id": "fox-politics",
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-23T10:08:24Z"
+"newest": "2026-12-23T11:12:20Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-22T16:12:59Z"
+"items": 14,
+"newest": "2026-12-23T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -99,8 +99,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 15,
-"newest": "2026-12-23T05:32:45Z"
+"items": 14,
+"newest": "2026-12-23T11:02:03Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -250,7 +250,7 @@
 "ok": true,
 "status": 200,
 "items": 20,
-"newest": "2026-12-23T05:21:41Z"
+"newest": "2026-12-23T11:02:09Z"
 },
 {
 "id": "the-dispatch",
@@ -260,7 +260,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-23T08:00:00Z"
+"newest": "2026-12-23T11:23:16Z"
 },
 {
 "id": "thehill-campaign",
@@ -280,10 +280,124 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-23T10:00:00Z"
+"newest": "2026-12-23T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "the-dispatch",
+"title": "A Dispatch Christmas",
+"link": "https://thedispatch.com/newsletter/morning/a-dispatch-christmas/",
+"published": "2026-12-23T11:23:16Z"
+},
+{
+"feed": "fox-politics",
+"title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+"link": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
+"published": "2026-12-23T11:12:20Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Santacon Wasn’t Always the Worst Day of the Year",
+"link": "https://www.thebulwark.com/p/santacon-wasnt-always-the-worst-day",
+"published": "2026-12-23T11:02:09Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Who’s Afraid of J.K. Rowling? Plus. . .",
+"link": "https://www.thefp.com/p/whos-afraid-of-jk-rowling-plus",
+"published": "2026-12-23T11:02:03Z"
+},
+{
+"feed": "fox-politics",
+"title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
+"link": "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change",
+"published": "2026-12-23T11:00:38Z"
+},
+{
+"feed": "fox-politics",
+"title": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
+"link": "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle",
+"published": "2026-12-23T11:00:18Z"
+},
+{
+"feed": "cbs-politics",
+"title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+"link": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+"published": "2026-12-23T11:00:10Z"
+},
+{
+"feed": "national-review",
+"title": "The Economic Miracle of Christmas Lights",
+"link": "https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "JD Vance’s Math Problem",
+"link": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
+"link": "https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "After the Blue Wave, Democrats Are Coming Down on the Side of School Choice",
+"link": "https://www.nationalreview.com/article/after-the-blue-wave-democrats-are-coming-down-on-the-side-of-school-choice",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Is Wes Moore Guilty of Stolen Valor?",
+"link": "https://www.nationalreview.com/article/is-wes-moore-guilty-of-stolen-valor",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Condescending Smell of <i>The Debut</i>",
+"link": "https://www.nationalreview.com/article/the-condescending-smell-of-the-debut",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Third round of December Social Security payments goes out today",
+"link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4817226/third-round-december-social-security-payments-goes-out-today/",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Three headwinds that hit the economy in 2026",
+"link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4840118/three-headwinds-hit-economy-2026/",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Outrage over Jacky Liang killing challenges deep-pocketed leftist group’s juvenile reforms",
+"link": "https://www.washingtonexaminer.com/news/investigations/4842392/jacky-liang-killing-outrage-leftist-group-juvenile-reform/",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump is ending Obama’s anti-American debanking legacy",
+"link": "https://www.washingtonexaminer.com/op-eds/4842917/end-operation-choke-point-debanking/",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "AI is the Democrats’ next COVID",
+"link": "https://www.washingtonexaminer.com/in_focus/4843124/ai-democrats-next-covid/",
+"published": "2026-12-23T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The US will suffer if Ukraine is defeated",
+"link": "https://www.washingtonexaminer.com/op-eds/4843221/the-us-will-suffer-if-ukraine-is-defeated-war-has-been-about-the-states/",
+"published": "2026-12-23T11:00:00Z"
+},
 {
 "feed": "fox-politics",
 "title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
@@ -297,9 +411,9 @@
 "published": "2026-12-23T10:01:52Z"
 },
 {
-"feed": "npr-politics",
-"title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+"feed": "cbs-politics",
+"title": "The U.S. is deporting detainees despite serious health risks",
+"link": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/",
 "published": "2026-12-23T10:00:00Z"
 },
 {
@@ -312,6 +426,12 @@
 "feed": "npr-politics",
 "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
 "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+"published": "2026-12-23T10:00:00Z"
+},
+{
+"feed": "npr-politics",
+"title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+"link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
 "published": "2026-12-23T10:00:00Z"
 },
 {
@@ -417,12 +537,6 @@
 "published": "2026-12-23T03:46:02Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump taps Jarrod Agen as next White House communications director",
-"link": "https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/",
-"published": "2026-12-23T03:35:00Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Trump: No immediate plan for new Iran strikes after Eisenkot meeting",
 "link": "https://www.newsnationnow.com/politics/ap-trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/",
@@ -447,22 +561,10 @@
 "published": "2026-12-23T02:36:36Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump on US aid to Israel: ‘They don’t need it anymore’",
-"link": "https://www.washingtonexaminer.com/news/white-house/4843297/trump-us-aid-israel-they-dont-need-it-anymore/",
-"published": "2026-12-23T02:33:32Z"
-},
-{
 "feed": "fox-politics",
 "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
 "link": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
 "published": "2026-12-23T02:31:03Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Clint Eastwood, legendary actor and Oscar-winning director, dies at 96",
-"link": "https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/",
-"published": "2026-12-23T01:59:09Z"
 },
 {
 "feed": "the-bulwark",
@@ -471,22 +573,10 @@
 "published": "2026-12-23T01:49:31Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale",
-"link": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
-"published": "2026-12-23T01:39:22Z"
-},
-{
 "feed": "cbs-politics",
 "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
 "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
 "published": "2026-12-23T01:36:07Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump and new Israeli prime minister talk Iran, Syria, and Saudi Arabia in first meeting",
-"link": "https://www.washingtonexaminer.com/policy/foreign-policy/4843134/trump-eisenkot-iran-syria-saudi-arabia-first-meeting/",
-"published": "2026-12-23T01:32:42Z"
 },
 {
 "feed": "nbc-politics",
@@ -499,12 +589,6 @@
 "title": "Tim and JVL Pour One Out for the MAGA Has-Beens of 2026",
 "link": "https://www.thebulwark.com/p/tim-and-jvl-pour-one-out-for-the",
 "published": "2026-12-23T01:26:45Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Gun rights group urges Supreme Court to strike New York ‘sensitive places’ law",
-"link": "https://www.washingtonexaminer.com/news/supreme-court/4842892/gun-rights-group-supreme-court-new-york-sensitive-places-law/",
-"published": "2026-12-23T01:22:55Z"
 },
 {
 "feed": "cbs-politics",
@@ -1083,28 +1167,10 @@
 "published": "2026-12-22T10:02:02Z"
 },
 {
-"feed": "fox-politics",
-"title": "Trump official splits lawmakers on whether scandal should send him packing",
-"link": "https://www.foxnews.com/politics/trump-official-splits-lawmakers-whether-scandal-should-send-him-packing",
-"published": "2026-12-22T10:00:47Z"
-},
-{
-"feed": "fox-politics",
-"title": "'Moderate' senator's pick to replace her in the Senate sets off wave of conservative backlash: 'Dr. Death'",
-"link": "https://www.foxnews.com/politics/moderate-senators-pick-replace-senate-sets-wave-conservative-backlash-dr-death",
-"published": "2026-12-22T10:00:43Z"
-},
-{
 "feed": "free-beacon",
 "title": "‘They Cooked The Books’: Scientific Org Behind High-Profile Climate Study Manipulated Findings To Counter Trump Energy Agenda, House Report Finds",
 "link": "https://freebeacon.com/democrats/they-cooked-the-books-scientific-org-behind-high-profile-climate-study-manipulated-findings-to-counter-trump-energy-agenda-house-report-finds/",
 "published": "2026-12-22T10:00:15Z"
-},
-{
-"feed": "fox-politics",
-"title": "Singham-linked groups plot day-one Capitol Hill protests as DSA-backed flank enters Democratic Congress",
-"link": "https://www.foxnews.com/politics/singham-linked-groups-plot-day-one-capitol-hill-protests-dsa-backed-flank-enters-democratic-congress",
-"published": "2026-12-22T10:00:09Z"
 },
 {
 "feed": "nbc-politics",
@@ -1146,12 +1212,6 @@
 "feed": "the-dispatch",
 "title": "Congress Wins on Epstein Act, but Does It Matter?",
 "link": "https://thedispatch.com/podcast/advisoryopinions/congress-wins-on-epstein-act-but-does-it-matter/",
-"published": "2026-12-22T08:00:00Z"
-},
-{
-"feed": "the-dispatch",
-"title": "J.D. Vance vs. The Groypers",
-"link": "https://thedispatch.com/podcast/dispatch-podcast/j-d-vance-vs-the-groypers/",
 "published": "2026-12-22T08:00:00Z"
 },
 {
@@ -1425,12 +1485,6 @@
 "published": "2026-12-21T20:38:40Z"
 },
 {
-"feed": "the-bulwark",
-"title": "Bill Kristol and Lauren Underwood: The Right’s Radicalization Is Accelerating",
-"link": "https://www.thebulwark.com/p/bill-kristol-and-lauren-underwood",
-"published": "2026-12-21T20:18:09Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Trump admin proposes childcare subsidies for stay-at-home parents",
 "link": "https://www.newsnationnow.com/business/your-money/trump-admin-childcare-subsidies/",
@@ -1495,18 +1549,6 @@
 "title": "Jerry Jones' next move will be the subject of rampant speculation as Cowboys miss playoffs again",
 "link": "https://abcnews.com/Politics/wireStory/jerry-jones-move-subject-rampant-speculation-cowboys-miss-139094279",
 "published": "2026-12-21T16:37:55Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
-"link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-"published": "2026-12-21T16:14:20Z"
-},
-{
-"feed": "cbs-politics",
-"title": "New York Gov. Kathy Hochul endorses AOC for Senate",
-"link": "https://www.cbsnews.com/news/kathy-hochul-endorses-ocasio-cortez-senate/",
-"published": "2026-12-21T16:11:38Z"
 },
 {
 "feed": "cbs-politics",
@@ -1585,42 +1627,6 @@
 "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
 "link": "https://www.newsnationnow.com/politics/trump-surgeon-general-nicole-saphier/",
 "published": "2026-12-21T12:12:27Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Is Donald Trump Planning a Holiday Surprise? Plus. . .",
-"link": "https://www.thefp.com/p/is-donald-trump-planning-a-holiday",
-"published": "2026-12-21T11:02:08Z"
-},
-{
-"feed": "national-review",
-"title": "Trump Was Right on Epstein Veto",
-"link": "https://www.nationalreview.com/article/trump-was-right-on-epstein-veto",
-"published": "2026-12-21T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "California Wants Dead Babies",
-"link": "https://www.nationalreview.com/article/california-wants-dead-babies",
-"published": "2026-12-21T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Roots of the AI Backlash",
-"link": "https://www.nationalreview.com/article/the-roots-of-the-ai-backlash",
-"published": "2026-12-21T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Credit Card Cap: A Horseshoe to the Face",
-"link": "https://www.nationalreview.com/article/the-credit-card-cap-a-horseshoe-to-the-face",
-"published": "2026-12-21T11:00:00Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Will Mike Waltz Be the Most Powerful Press Secretary in History?",
-"link": "https://www.thefp.com/p/will-mike-waltz-be-the-most-powerful-press-secretary-trump-admin",
-"published": "2026-12-21T10:32:47Z"
 }
 ]
 }
