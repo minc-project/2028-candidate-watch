@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-24T10:35:18Z",
+"asOf": "2026-12-24T11:29:45Z",
 "hours": 48,
 "feeds": [
 {
@@ -20,7 +20,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-24T05:37:51Z"
+"newest": "2026-12-24T11:00:04Z"
 },
 {
 "id": "fox-politics",
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-24T10:00:36Z"
+"newest": "2026-12-24T11:00:00Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 11,
-"newest": "2026-12-23T11:00:00Z"
+"items": 13,
+"newest": "2026-12-24T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 14,
-"newest": "2026-12-24T03:56:33Z"
+"newest": "2026-12-24T11:02:06Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 13,
+"items": 10,
 "newest": "2026-12-23T21:03:18Z"
 },
 {
@@ -280,10 +280,82 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-24T10:00:00Z"
+"newest": "2026-12-24T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "sub-free-press",
+"title": "Matt Taibbi on J.D. Vance vs. the Groypers. Why Christmas Is the Most American Holiday. Plus. . .",
+"link": "https://www.thefp.com/p/matt-taibbi-on-jd-vance-vs-the-groypers",
+"published": "2026-12-24T11:02:06Z"
+},
+{
+"feed": "cbs-politics",
+"title": "How Indiana's failed redistricting push may have helped Democrats",
+"link": "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/",
+"published": "2026-12-24T11:00:04Z"
+},
+{
+"feed": "fox-politics",
+"title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+"link": "https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Scrooge’s Problem Wasn’t Capitalism",
+"link": "https://www.nationalreview.com/article/scrooge-s-problem-wasn-t-capitalism",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Think Twice About Cuba",
+"link": "https://www.nationalreview.com/article/think-twice-about-cuba1",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Europe’s Regulators Threaten American Capital Markets",
+"link": "https://www.nationalreview.com/article/europe-s-regulators-threaten-american-capital-markets",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "NASA Doesn’t Need $26 Billion — It Needs a Mission",
+"link": "https://www.nationalreview.com/article/nasa-doesn-t-need-26-billion-it-needs-a-mission",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Why Young Men and Women are Answering the Call to Serve",
+"link": "https://www.nationalreview.com/article/why-young-men-and-women-are-answering-the-call-to-serve",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Christmas in Manhattan and the Art of Joy",
+"link": "https://www.nationalreview.com/article/christmas-in-manhattan-and-the-art-of-joy",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Burned by Iran, Trump still likely to attack Cuba",
+"link": "https://www.washingtonexaminer.com/in_focus/4839669/burned-by-iran-trump-still-likely-attack-cuba/",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "How Democrats plan to scrutinize Trump family’s crypto empire in next Congress",
+"link": "https://www.washingtonexaminer.com/news/senate/4840255/democrats-scrutinize-trump-family-crypto-empire-next-congress/",
+"published": "2026-12-24T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Giorgia Meloni stares down challenges from the Left and Right",
+"link": "https://www.washingtonexaminer.com/opinion/4843664/giorgia-meloni-stares-down-challenges-from-the-left-and-right/",
+"published": "2026-12-24T11:00:00Z"
+},
 {
 "feed": "fox-politics",
 "title": "Retiring GOP senator reveals the one phone call he'd take after leaving Washington",
@@ -513,34 +585,16 @@
 "published": "2026-12-23T22:54:33Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Sam Altman proposes federal agency to limit AI progress",
-"link": "https://www.washingtonexaminer.com/policy/technology/4844060/sam-altman-proposes-federal-agency-limit-progress-artificial-intelligence/",
-"published": "2026-12-23T22:48:04Z"
-},
-{
 "feed": "the-bulwark",
 "title": "JD Vance’s Working-Class Makeover Is a Giant Con",
 "link": "https://www.thebulwark.com/p/jd-vances-working-class-makeover",
 "published": "2026-12-23T22:40:24Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump signs farm bill, delaying SNAP cuts for two years",
-"link": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/",
-"published": "2026-12-23T22:38:35Z"
-},
-{
 "feed": "the-dispatch",
 "title": "The Third Man",
 "link": "https://thedispatch.com/newsletter/boilingfrogs/ron-desantis-2028-presidential-run-vance-rubio/",
 "published": "2026-12-23T22:30:05Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Legal showdown expected over Trump library foundation’s purchase of Red Cross headquarters",
-"link": "https://www.washingtonexaminer.com/news/justice/4843465/legal-showdown-expected-trump-library-foundation-purchase-red-cross-headquarters/",
-"published": "2026-12-23T22:29:57Z"
 },
 {
 "feed": "free-beacon",
@@ -940,14 +994,14 @@
 },
 {
 "feed": "npr-politics",
-"title": "Trump upended education in America. What can a new Congress do about it?",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+"title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+"link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
 "published": "2026-12-23T10:00:00Z"
 },
 {
 "feed": "npr-politics",
-"title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+"title": "Trump upended education in America. What can a new Congress do about it?",
+"link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
 "published": "2026-12-23T10:00:00Z"
 },
 {
@@ -1251,12 +1305,6 @@
 "published": "2026-12-22T20:01:43Z"
 },
 {
-"feed": "fox-politics",
-"title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
-"link": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench",
-"published": "2026-12-22T19:25:43Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
 "link": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
@@ -1405,60 +1453,6 @@
 "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
 "link": "https://www.newsnationnow.com/us-news/west/ap-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/",
 "published": "2026-12-22T11:37:41Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Malcolm Gladwell’s Bad History. Plus. . .",
-"link": "https://www.thefp.com/p/malcolm-gladwells-bad-history-plus",
-"published": "2026-12-22T11:02:15Z"
-},
-{
-"feed": "national-review",
-"title": "In Defense of Standards",
-"link": "https://www.nationalreview.com/article/in-defense-of-standards",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "AI Is Disrupting the Female Workforce. It’s Time for Reinvention",
-"link": "https://www.nationalreview.com/article/ai-is-disrupting-the-female-workforce-it-s-time-for-reinvention",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Black Conservative Pitch Works for Everyone",
-"link": "https://www.nationalreview.com/article/the-black-conservative-pitch-works-for-everyone",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "We Need to Fix America’s Radar Blind Spots",
-"link": "https://www.nationalreview.com/article/we-need-to-fix-america-s-radar-blind-spots",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Vance's rocky TPUSA reception signals 2028 challenges",
-"link": "https://thehill.com/homenews/administration/6295713-vance-tpusa-reception-gop-primary/",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Republicans eye Johnson, Scalise seats in Louisiana amid speculation over next moves",
-"link": "https://thehill.com/homenews/campaign/6292211-louisiana-republicans-johnson-scalise-seats/",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
-"link": "https://thehill.com/homenews/campaign/6295768-formertrumpaidejohnmcenteeatfest/",
-"published": "2026-12-22T11:00:00Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Congress passes package aimed at tightening AI chip exports",
-"link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-"published": "2026-12-22T10:35:54Z"
 }
 ]
 }
