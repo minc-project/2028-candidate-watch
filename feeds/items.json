@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-24T16:58:38Z",
+"asOf": "2026-12-24T17:48:29Z",
 "hours": 48,
 "feeds": [
 {
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-24T16:00:58Z"
+"newest": "2026-12-24T17:11:07Z"
 },
 {
 "id": "free-beacon",
@@ -59,8 +59,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 9,
-"newest": "2026-12-24T12:28:31Z"
+"items": 8,
+"newest": "2026-12-24T17:10:45Z"
 },
 {
 "id": "newsnation-politics",
@@ -69,7 +69,7 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 22,
+"items": 21,
 "newest": "2026-12-24T16:48:37Z"
 },
 {
@@ -159,8 +159,8 @@
 "url": "https://www.politicswarroom.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
-"newest": "2026-12-23T12:33:10Z"
+"items": 2,
+"newest": "2026-12-24T16:57:35Z"
 },
 {
 "id": "sub-politics-x3",
@@ -239,7 +239,7 @@
 "url": "https://zeteo.com/feed",
 "ok": true,
 "status": 200,
-"items": 6,
+"items": 5,
 "newest": "2026-12-24T12:43:14Z"
 },
 {
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 20,
+"items": 19,
 "newest": "2026-12-24T14:15:40Z"
 },
 {
@@ -260,7 +260,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-24T08:00:00Z"
+"newest": "2026-12-24T17:00:00Z"
 },
 {
 "id": "thehill-campaign",
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
+"items": 5,
 "newest": "2026-12-23T21:03:18Z"
 },
 {
@@ -280,13 +280,43 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-24T16:52:43Z"
+"newest": "2026-12-24T17:45:44Z"
 }
 ],
 "items": [
 {
 "feed": "washington-examiner",
-"title": "‘#NotDeadYet’: Ben Sasse fires back at mocking Trump post one year after cancer announcement",
+"title": "DSA unveils goals for DC as socialist mayor-elect prepares to take reigns",
+"link": "https://www.washingtonexaminer.com/news/campaigns/4844355/dsa-unveils-goals-dc-socialist-mayor-elect-prepares-take-reigns/",
+"published": "2026-12-24T17:45:44Z"
+},
+{
+"feed": "fox-politics",
+"title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+"link": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
+"published": "2026-12-24T17:11:07Z"
+},
+{
+"feed": "nbc-politics",
+"title": "How Medicaid cuts are impacting disabled Americans and straining state budgets",
+"link": "https://www.nbcnews.com/video/how-medicaid-cuts-are-impacting-disabled-americans-and-straining-state-budgets-275847749667",
+"published": "2026-12-24T17:10:45Z"
+},
+{
+"feed": "the-dispatch",
+"title": "The GOP Can’t Win by Pandering to the Far Right",
+"link": "https://thedispatch.com/newsletter/gfile/tucker-carlson-tpusa-vance-republicans/",
+"published": "2026-12-24T17:00:00Z"
+},
+{
+"feed": "sub-politics-war-room",
+"title": "A Cause For Celebration with Judy Woodruff",
+"link": "https://www.politicswarroom.com/p/a-cause-for-celebration-with-judy",
+"published": "2026-12-24T16:57:35Z"
+},
+{
+"feed": "washington-examiner",
+"title": "‘#NotDeadYet’: Ben Sasse fires back at Trump post one year after cancer announcement",
 "link": "https://www.washingtonexaminer.com/politics/4844319/not-dead-yet-ben-sasse-fires-back-at-trump-one-year-after-cancer-announcement/",
 "published": "2026-12-24T16:52:43Z"
 },
@@ -417,12 +447,6 @@
 "published": "2026-12-24T13:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Can Nigel Farage save Reform UK after months of scandal and Labour layups?",
-"link": "https://www.washingtonexaminer.com/news/world/4837035/nigel-farage-save-reform-uk-scandal-labour-layups/",
-"published": "2026-12-24T13:00:00Z"
-},
-{
 "feed": "fox-politics",
 "title": "House Dem says Trump luring his party into impeachment battle for ulterior motive",
 "link": "https://www.foxnews.com/politics/house-dem-says-trump-luring-party-impeachment-battle-ulterior-motive",
@@ -490,7 +514,7 @@
 },
 {
 "feed": "national-review",
-"title": "Why Young Men and Women are Answering the Call to Serve",
+"title": "Why Young Men and Women Are Answering the Call to Serve",
 "link": "https://www.nationalreview.com/article/why-young-men-and-women-are-answering-the-call-to-serve",
 "published": "2026-12-24T11:00:00Z"
 },
@@ -610,7 +634,7 @@
 },
 {
 "feed": "sub-free-press",
-"title": "A Very American Christmas",
+"title": "I’m Dreaming of an American Christmas",
 "link": "https://www.thefp.com/p/christmas-american-holiday-christianity",
 "published": "2026-12-24T00:12:07Z"
 },
@@ -676,7 +700,7 @@
 },
 {
 "feed": "the-bulwark",
-"title": "JD Vance’s Working-Class Makeover Is a Giant Con",
+"title": "There’s Something Very Telling About JD Vance’s Recent Speeches",
 "link": "https://www.thebulwark.com/p/jd-vances-working-class-makeover",
 "published": "2026-12-23T22:40:24Z"
 },
@@ -739,12 +763,6 @@
 "title": "International Rescue Committee president warns about ‘new era of forever wars’",
 "link": "https://www.nbcnews.com/meet-the-press/video/international-rescue-committee-president-warns-about-new-era-of-forever-wars-275810885623",
 "published": "2026-12-23T21:34:40Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
-"link": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
-"published": "2026-12-23T21:18:42Z"
 },
 {
 "feed": "sub-silver-bulletin",
@@ -1078,14 +1096,14 @@
 },
 {
 "feed": "npr-politics",
-"title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+"title": "Trump upended education in America. What can a new Congress do about it?",
+"link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
 "published": "2026-12-23T10:00:00Z"
 },
 {
 "feed": "npr-politics",
-"title": "Trump upended education in America. What can a new Congress do about it?",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+"title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+"link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
 "published": "2026-12-23T10:00:00Z"
 },
 {
@@ -1111,12 +1129,6 @@
 "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
 "link": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
 "published": "2026-12-23T07:39:18Z"
-},
-{
-"feed": "the-dispatch",
-"title": "Don’t Bet on Democrats Making Nice With MAHA",
-"link": "https://thedispatch.com/article/maha-rfk-jr-democrats-coalition-vaccines/",
-"published": "2026-12-23T06:02:00Z"
 },
 {
 "feed": "sub-free-press",
@@ -1225,12 +1237,6 @@
 "title": "Trump meets with Israel’s new prime minister in Florida, and other Mideast news",
 "link": "https://www.newsnationnow.com/politics/ap-trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
 "published": "2026-12-23T00:07:24Z"
-},
-{
-"feed": "fox-politics",
-"title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
-"link": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
-"published": "2026-12-22T23:58:54Z"
 },
 {
 "feed": "the-bulwark",
@@ -1387,36 +1393,6 @@
 "title": "Trump’s DOJ Got Caught Hiding Its Latest Comey Faceplant (w/ Andrew Weissmann)",
 "link": "https://www.thebulwark.com/p/trumps-doj-got-caught-hiding-its",
 "published": "2026-12-22T18:51:42Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
-"link": "https://thehill.com/homenews/campaign/6297522-democrats-run-morrison-house-seat/",
-"published": "2026-12-22T17:47:44Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Georgia judge overturns a Democrat’s state House victory, narrowing the party’s majority",
-"link": "https://www.nbcnews.com/politics/2026-election/georgia-judge-overturns-democrats-state-house-victory-narrow-majority-rcna615985",
-"published": "2026-12-22T17:36:13Z"
-},
-{
-"feed": "the-bulwark",
-"title": "The Nuclear Death Horse",
-"link": "https://www.thebulwark.com/p/the-nuclear-death-horse",
-"published": "2026-12-22T17:33:25Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "New bill could mean less paperwork, fewer taxes for Americans abroad",
-"link": "https://www.newsnationnow.com/politics/new-bill-taxes-americans-abroad/",
-"published": "2026-12-22T17:23:47Z"
-},
-{
-"feed": "sub-zeteo",
-"title": "Dr. Hussam Abu Safiya’s Son Tells Zeteo His Dad Needs Saving Before It’s Too Late",
-"link": "https://zeteo.com/p/dr-hussam-abu-safiya-needs-saving",
-"published": "2026-12-22T17:01:14Z"
 }
 ]
 }
