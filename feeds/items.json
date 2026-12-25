@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-25T11:26:09Z",
+"asOf": "2026-12-25T16:53:30Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 4,
+"items": 3,
 "newest": "2026-12-24T21:08:30Z"
 },
 {
@@ -19,7 +19,7 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 21,
+"items": 19,
 "newest": "2026-12-25T04:37:02Z"
 },
 {
@@ -29,8 +29,8 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 22,
-"newest": "2026-12-25T11:00:16Z"
+"items": 21,
+"newest": "2026-12-25T16:00:09Z"
 },
 {
 "id": "free-beacon",
@@ -60,7 +60,7 @@
 "ok": true,
 "status": 200,
 "items": 6,
-"newest": "2026-12-24T23:52:34Z"
+"newest": "2026-12-25T12:05:44Z"
 },
 {
 "id": "newsnation-politics",
@@ -70,7 +70,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-25T08:00:00Z"
+"newest": "2026-12-25T13:43:06Z"
 },
 {
 "id": "npr-politics",
@@ -79,7 +79,7 @@
 "url": "https://feeds.npr.org/1014/rss.xml",
 "ok": true,
 "status": 200,
-"items": 9,
+"items": 5,
 "newest": "2026-12-25T10:56:42Z"
 },
 {
@@ -89,8 +89,8 @@
 "url": "https://www.the-downballot.com/feed",
 "ok": true,
 "status": 200,
-"items": 0,
-"newest": "2026-12-18T23:05:24Z"
+"items": 1,
+"newest": "2026-12-25T14:02:17Z"
 },
 {
 "id": "sub-free-press",
@@ -109,8 +109,8 @@
 "url": "https://www.jimacosta.com/feed",
 "ok": true,
 "status": 200,
-"items": 3,
-"newest": "2026-12-24T20:55:07Z"
+"items": 4,
+"newest": "2026-12-25T13:34:29Z"
 },
 {
 "id": "sub-josh-barro",
@@ -159,7 +159,7 @@
 "url": "https://www.politicswarroom.com/feed",
 "ok": true,
 "status": 200,
-"items": 2,
+"items": 1,
 "newest": "2026-12-24T16:57:35Z"
 },
 {
@@ -239,7 +239,7 @@
 "url": "https://zeteo.com/feed",
 "ok": true,
 "status": 200,
-"items": 5,
+"items": 4,
 "newest": "2026-12-24T20:53:23Z"
 },
 {
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 11,
+"items": 10,
 "newest": "2026-12-25T06:16:56Z"
 },
 {
@@ -259,7 +259,7 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 9,
+"items": 7,
 "newest": "2026-12-25T08:00:00Z"
 },
 {
@@ -270,7 +270,7 @@
 "ok": true,
 "status": 200,
 "items": 8,
-"newest": "2026-12-25T11:00:00Z"
+"newest": "2026-12-25T14:00:00Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,106 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-25T11:00:00Z"
+"newest": "2026-12-25T16:04:29Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "Joe Concha has one thing he’s not thankful for this Christmas: DSA’s holiday video",
+"link": "https://www.washingtonexaminer.com/news/4844687/joe-concha-not-thankful-for-dsa-christmas-video/",
+"published": "2026-12-25T16:04:29Z"
+},
+{
+"feed": "fox-politics",
+"title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
+"link": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
+"published": "2026-12-25T16:00:09Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The hijacking of AI regulation",
+"link": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
+"published": "2026-12-25T16:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "‘Where’s the security?’ My son’s question at an NYC church should haunt Mamdani",
+"link": "https://www.washingtonexaminer.com/op-eds/4844621/synagogue-security-antisemitism-mamdani-new-york/",
+"published": "2026-12-25T16:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "China threatens to retaliate as Trump says he will sign chip restriction bill",
+"link": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+"published": "2026-12-25T15:44:47Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Federal judge orders ICE to share detainees’ locations",
+"link": "https://www.washingtonexaminer.com/policy/immigration/4844667/federal-judge-orders-ice-share-detainees-locations/",
+"published": "2026-12-25T14:57:26Z"
+},
+{
+"feed": "sub-downballot",
+"title": "Weekly open thread",
+"link": "https://www.the-downballot.com/p/weekly-open-thread-a8b",
+"published": "2026-12-25T14:02:17Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "2026 in review: Iran, Trump and the midterm elections",
+"link": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6291410-2026-review-iran-trump-administration-2026-midterms-live-discussion/",
+"published": "2026-12-25T14:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "New Jersey Democrat gets it right on Hamas and Israel",
+"link": "https://www.washingtonexaminer.com/op-eds/4844562/trump-gaza-peace-plan-hamas-disarmament/",
+"published": "2026-12-25T14:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+"link": "https://www.newsnationnow.com/politics/trump-white-collar-job-offshoring/",
+"published": "2026-12-25T13:43:06Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
+"link": "https://www.newsnationnow.com/crime/epstein-survivor-doj-secondary-crime/",
+"published": "2026-12-25T13:41:03Z"
+},
+{
+"feed": "sub-jim-acosta",
+"title": "JAMM: Boxing Day Treat Edition",
+"link": "https://www.jimacosta.com/p/jamm-boxing-day-treat-edition",
+"published": "2026-12-25T13:34:29Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The year Trump hit the limits of presidential power",
+"link": "https://www.washingtonexaminer.com/news/washington-secrets/4835529/white-house-annual-report-card-trump-limit-presidential-power/",
+"published": "2026-12-25T13:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Why America and Israel must anchor the Isaac Accords on Uruguay’s grasslands",
+"link": "https://www.washingtonexaminer.com/op-eds/4841915/isaac-accords-uruguay/",
+"published": "2026-12-25T13:00:00Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+"link": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+"published": "2026-12-25T12:05:44Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Armenia turns to faith diplomacy to win over Washington",
+"link": "https://www.washingtonexaminer.com/news/world/4840856/armenia-faith-diplomacy-win-over-washington/",
+"published": "2026-12-25T12:00:00Z"
+},
 {
 "feed": "fox-politics",
 "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
@@ -321,18 +417,6 @@
 "published": "2026-12-25T11:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Slopaganda, human, and agency: The 2026 words of the year are all about AI anxiety",
-"link": "https://www.washingtonexaminer.com/policy/technology/4840501/2026-words-of-the-year-ai-anxiety/",
-"published": "2026-12-25T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "The New Right is bending toward Bernie",
-"link": "https://www.washingtonexaminer.com/in_focus/4844328/new-right-bending-toward-bernie/",
-"published": "2026-12-25T11:00:00Z"
-},
-{
 "feed": "npr-politics",
 "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
 "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
@@ -343,18 +427,6 @@
 "title": "Ross Douthat: Have Yourself a Very Human Christmas",
 "link": "https://www.thefp.com/p/ross-douthat-have-yourself-a-very",
 "published": "2026-12-25T10:01:53Z"
-},
-{
-"feed": "washington-examiner",
-"title": "‘How do you make the king come back?’ European monarchism persists in long-democratized republics",
-"link": "https://www.washingtonexaminer.com/news/world/4839822/european-monarchism-democratized-republics/",
-"published": "2026-12-25T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Every birth is an act of hope",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4842383/every-birth-act-of-hope-jesus-christ-christmas/",
-"published": "2026-12-25T10:00:00Z"
 },
 {
 "feed": "newsnation-politics",
@@ -381,12 +453,6 @@
 "published": "2026-12-25T04:37:02Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Musk calls Democrat a ‘traitor’ over inquiry into Starlink slowdown in Ukraine",
-"link": "https://www.washingtonexaminer.com/policy/technology/4844617/elon-musk-calls-jimmy-panetta-traitor-inquiry-ukraine-starlink-disruptions/",
-"published": "2026-12-25T04:10:08Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Trump on Cuba: 'If they don't behave, they're not going to be around too long'",
 "link": "https://www.newsnationnow.com/politics/trump-cuba-not-going-to-be-around-too-long/",
@@ -399,12 +465,6 @@
 "published": "2026-12-25T02:09:17Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump signs tariff on anthracite coal imports, saying US coal mines will ‘boom’",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844594/trump-signs-tariff-anthracite-coal-imports-us-mining-boom/",
-"published": "2026-12-25T01:52:32Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Cuban ambassador on talks with U.S., potential military action",
 "link": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
@@ -415,12 +475,6 @@
 "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
 "link": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
 "published": "2026-12-25T00:56:06Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Hochul extends New York data center moratorium through end of 2027",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844544/kathy-hochul-new-york-data-center-moratorium-2027/",
-"published": "2026-12-24T23:57:26Z"
 },
 {
 "feed": "sub-klippenstein",
@@ -471,22 +525,10 @@
 "published": "2026-12-24T22:50:52Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
-"link": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
-"published": "2026-12-24T22:49:31Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
 "link": "https://www.newsnationnow.com/politics/marjorie-taylor-greene-trump-cuba-ai-china/",
 "published": "2026-12-24T22:48:33Z"
-},
-{
-"feed": "washington-examiner",
-"title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
-"link": "https://www.washingtonexaminer.com/news/justice/4844487/brooke-rollins-appeals-court-christmas-emails-usda/",
-"published": "2026-12-24T22:26:20Z"
 },
 {
 "feed": "thehill-campaign",
@@ -607,12 +649,6 @@
 "title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
 "link": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
 "published": "2026-12-24T17:11:07Z"
-},
-{
-"feed": "nbc-politics",
-"title": "How Medicaid cuts are impacting disabled Americans and straining state budgets",
-"link": "https://www.nbcnews.com/video/how-medicaid-cuts-are-impacting-disabled-americans-and-straining-state-budgets-275847749667",
-"published": "2026-12-24T17:10:45Z"
 },
 {
 "feed": "the-dispatch",
@@ -1135,108 +1171,6 @@
 "title": "Republican Party 'no longer the party of Donald Trump': Stephen A. Smith",
 "link": "https://thehill.com/homenews/administration/6299640-smith-calls-gop-mess/",
 "published": "2026-12-23T16:59:43Z"
-},
-{
-"feed": "the-dispatch",
-"title": "Vance Dances the Populist Two-Step",
-"link": "https://thedispatch.com/newsletter/dispatch-markets/vance-populism-blame-capitalism-globalism/",
-"published": "2026-12-23T16:38:06Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Vance needs to 'really break' from Trump for path to presidency: Grisham",
-"link": "https://thehill.com/homenews/campaign/6299574-stephanie-grisham-jd-vance-donald-trump-2028-ambitions/",
-"published": "2026-12-23T16:37:03Z"
-},
-{
-"feed": "the-dispatch",
-"title": "The VP Gets Boos in Phoenix, Cheers in the Vanceguard Media",
-"link": "https://thedispatch.com/newsletter/next-right/vance-media-ecosystem-turning-point-usa/",
-"published": "2026-12-23T16:17:09Z"
-},
-{
-"feed": "npr-politics",
-"title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-"published": "2026-12-23T15:15:40Z"
-},
-{
-"feed": "cbs-politics",
-"title": "How 2028 hopefuls are laying the groundwork for White House bids",
-"link": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
-"published": "2026-12-23T14:46:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump confirms communications director pick",
-"link": "https://www.newsnationnow.com/politics/trump-confirms-communications-director-pick/",
-"published": "2026-12-23T14:38:21Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Listening In On Trump",
-"link": "https://www.thebulwark.com/p/listening-in-on-trump",
-"published": "2026-12-23T14:29:15Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Fed's preferred inflation metric held steady in November",
-"link": "https://www.newsnationnow.com/business/your-money/feds-preferred-inflation-metric-held-steady-in-november/",
-"published": "2026-12-23T14:24:33Z"
-},
-{
-"feed": "fox-politics",
-"title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
-"link": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
-"published": "2026-12-23T14:00:13Z"
-},
-{
-"feed": "fox-politics",
-"title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
-"link": "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report",
-"published": "2026-12-23T13:54:34Z"
-},
-{
-"feed": "abc-politics",
-"title": "Democrats who campaigned on affordability lay out 2027 plans on wages and housing",
-"link": "https://abcnews.com/Politics/wireStory/democrats-campaigned-affordability-lay-2027-plans-wages-childcare-139143536",
-"published": "2026-12-23T12:50:23Z"
-},
-{
-"feed": "sub-politics-war-room",
-"title": "LET THE DE-TRUMPIFICATION BEGIN",
-"link": "https://www.politicswarroom.com/p/let-the-de-trumpification-begin",
-"published": "2026-12-23T12:33:10Z"
-},
-{
-"feed": "npr-politics",
-"title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-"link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-"published": "2026-12-23T12:14:37Z"
-},
-{
-"feed": "sub-zeteo",
-"title": "First Draft: Dems Plan ‘Legal Blockade’ to Stop Trump’s Red Cross Theft",
-"link": "https://zeteo.com/p/dems-plan-legal-blockade-to-stop",
-"published": "2026-12-23T12:11:53Z"
-},
-{
-"feed": "npr-politics",
-"title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-"published": "2026-12-23T11:41:50Z"
-},
-{
-"feed": "npr-politics",
-"title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-"published": "2026-12-23T11:41:43Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Trump confirms deal to sell Red Cross headquarters to his library",
-"link": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
-"published": "2026-12-23T11:32:19Z"
 }
 ]
 }
