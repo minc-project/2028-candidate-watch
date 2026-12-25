@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-25T10:27:32Z",
+"asOf": "2026-12-25T11:26:09Z",
 "hours": 48,
 "feeds": [
 {
@@ -19,7 +19,7 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 22,
+"items": 21,
 "newest": "2026-12-25T04:37:02Z"
 },
 {
@@ -29,8 +29,8 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 25,
-"newest": "2026-12-24T23:39:27Z"
+"items": 22,
+"newest": "2026-12-25T11:00:16Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-24T11:00:00Z"
+"items": 9,
+"newest": "2026-12-25T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -79,8 +79,8 @@
 "url": "https://feeds.npr.org/1014/rss.xml",
 "ok": true,
 "status": 200,
-"items": 8,
-"newest": "2026-12-24T10:00:00Z"
+"items": 9,
+"newest": "2026-12-25T10:56:42Z"
 },
 {
 "id": "sub-downballot",
@@ -99,7 +99,7 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 10,
+"items": 9,
 "newest": "2026-12-25T10:01:53Z"
 },
 {
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 12,
+"items": 11,
 "newest": "2026-12-25T06:16:56Z"
 },
 {
@@ -259,7 +259,7 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 10,
+"items": 9,
 "newest": "2026-12-25T08:00:00Z"
 },
 {
@@ -269,8 +269,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2026-12-24T22:01:17Z"
+"items": 8,
+"newest": "2026-12-25T11:00:00Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,64 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-25T10:00:00Z"
+"newest": "2026-12-25T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "fox-politics",
+"title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+"link": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+"published": "2026-12-25T11:00:16Z"
+},
+{
+"feed": "national-review",
+"title": "God with Us",
+"link": "https://www.nationalreview.com/article/god-with-us",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Light Still Shines, No Matter How Dark the World Becomes",
+"link": "https://www.nationalreview.com/article/the-light-still-shines-no-matter-how-dark-the-world-becomes",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "<i>Possible Love </i>Solves the<i> Parasite </i>Puzzle",
+"link": "https://www.nationalreview.com/article/possible-love-solves-the-parasite-puzzle",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Ranking the Top 8 potential Democratic candidates for president",
+"link": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "John Kennedy’s year in zingers: The Louisiana senator’s most viral one-liners of 2026",
+"link": "https://www.washingtonexaminer.com/news/senate/4836837/john-kennedy-year-in-zingers-2026/",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Slopaganda, human, and agency: The 2026 words of the year are all about AI anxiety",
+"link": "https://www.washingtonexaminer.com/policy/technology/4840501/2026-words-of-the-year-ai-anxiety/",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The New Right is bending toward Bernie",
+"link": "https://www.washingtonexaminer.com/in_focus/4844328/new-right-bending-toward-bernie/",
+"published": "2026-12-25T11:00:00Z"
+},
+{
+"feed": "npr-politics",
+"title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+"link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+"published": "2026-12-25T10:56:42Z"
+},
 {
 "feed": "sub-free-press",
 "title": "Ross Douthat: Have Yourself a Very Human Christmas",
@@ -447,12 +501,6 @@
 "published": "2026-12-24T21:59:06Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
-"link": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/",
-"published": "2026-12-24T21:40:22Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Trump’s White House ballroom dig exposes long-secret bunker",
 "link": "https://www.newsnationnow.com/politics/white-house-ballroom-dig-secret-bunker/",
@@ -465,12 +513,6 @@
 "published": "2026-12-24T21:18:41Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Cuba sentences four political dissidents despite Trump’s pressure to reform",
-"link": "https://www.washingtonexaminer.com/news/world/4844425/cuba-sentences-four-political-dissidents-despite-trump-reform-pressure/",
-"published": "2026-12-24T21:14:56Z"
-},
-{
 "feed": "thehill-campaign",
 "title": "McEntee says support from Fuentes is 'welcome'",
 "link": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/",
@@ -481,12 +523,6 @@
 "title": "Wildlife officials were left in the dark when Trump upended an endangered species law",
 "link": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
 "published": "2026-12-24T21:08:30Z"
-},
-{
-"feed": "washington-examiner",
-"title": "NYC records 11th subway homicide of the year after passenger dies from punch to the head",
-"link": "https://www.washingtonexaminer.com/news/crime/4844446/nyc-11th-subway-homicide-of-2026-passenger-dead-punch-to-head/",
-"published": "2026-12-24T20:56:18Z"
 },
 {
 "feed": "sub-jim-acosta",
@@ -1201,90 +1237,6 @@
 "title": "Trump confirms deal to sell Red Cross headquarters to his library",
 "link": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
 "published": "2026-12-23T11:32:19Z"
-},
-{
-"feed": "the-dispatch",
-"title": "A Dispatch Christmas",
-"link": "https://thedispatch.com/newsletter/morning/a-dispatch-christmas/",
-"published": "2026-12-23T11:23:16Z"
-},
-{
-"feed": "fox-politics",
-"title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
-"link": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
-"published": "2026-12-23T11:12:20Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Santacon Wasn’t Always the Worst Day of the Year",
-"link": "https://www.thebulwark.com/p/santacon-wasnt-always-the-worst-day",
-"published": "2026-12-23T11:02:09Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Who’s Afraid of J.K. Rowling? Plus. . .",
-"link": "https://www.thefp.com/p/whos-afraid-of-jk-rowling-plus",
-"published": "2026-12-23T11:02:03Z"
-},
-{
-"feed": "fox-politics",
-"title": "DeSantis delivers crushing blow to Dem prosecutor with just two weeks left as governor",
-"link": "https://www.foxnews.com/politics/desantis-delivers-crushing-blow-dem-prosecutor-two-weeks-left-governor",
-"published": "2026-12-23T11:00:55Z"
-},
-{
-"feed": "fox-politics",
-"title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
-"link": "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change",
-"published": "2026-12-23T11:00:38Z"
-},
-{
-"feed": "fox-politics",
-"title": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
-"link": "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle",
-"published": "2026-12-23T11:00:18Z"
-},
-{
-"feed": "cbs-politics",
-"title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
-"link": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
-"published": "2026-12-23T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Economic Miracle of Christmas Lights",
-"link": "https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
-"published": "2026-12-23T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "JD Vance’s Math Problem",
-"link": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
-"published": "2026-12-23T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
-"link": "https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
-"published": "2026-12-23T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "After the Blue Wave, Democrats Are Coming Down on the Side of School Choice",
-"link": "https://www.nationalreview.com/article/after-the-blue-wave-democrats-are-coming-down-on-the-side-of-school-choice",
-"published": "2026-12-23T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Is Wes Moore Guilty of Stolen Valor?",
-"link": "https://www.nationalreview.com/article/is-wes-moore-guilty-of-stolen-valor",
-"published": "2026-12-23T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Condescending Smell of <i>The Debut</i>",
-"link": "https://www.nationalreview.com/article/the-condescending-smell-of-the-debut",
-"published": "2026-12-23T11:00:00Z"
 }
 ]
 }
