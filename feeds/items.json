@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-26T16:48:25Z",
+"asOf": "2026-12-26T17:39:12Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,8 +9,8 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 3,
-"newest": "2026-12-24T21:08:30Z"
+"items": 5,
+"newest": "2026-12-26T17:02:33Z"
 },
 {
 "id": "cbs-politics",
@@ -29,7 +29,7 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 15,
+"items": 14,
 "newest": "2026-12-26T16:00:31Z"
 },
 {
@@ -159,7 +159,7 @@
 "url": "https://www.politicswarroom.com/feed",
 "ok": true,
 "status": 200,
-"items": 1,
+"items": 0,
 "newest": "2026-12-24T16:57:35Z"
 },
 {
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 5,
-"newest": "2026-12-26T02:52:23Z"
+"items": 6,
+"newest": "2026-12-26T17:30:35Z"
 },
 {
 "id": "the-dispatch",
@@ -259,7 +259,7 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
+"items": 5,
 "newest": "2026-12-26T08:00:00Z"
 },
 {
@@ -284,6 +284,24 @@
 }
 ],
 "items": [
+{
+"feed": "the-bulwark",
+"title": "Look What You Did in 2026",
+"link": "https://www.thebulwark.com/p/look-what-you-did-in-2026",
+"published": "2026-12-26T17:30:35Z"
+},
+{
+"feed": "abc-politics",
+"title": "Zach Ertz surprisingly snubbed during Eagles' loss to Texans on Christmas Eve",
+"link": "https://abcnews.com/Politics/wireStory/zach-ertz-surprisingly-snubbed-eagles-loss-texans-christmas-139187481",
+"published": "2026-12-26T17:02:33Z"
+},
+{
+"feed": "abc-politics",
+"title": "Broncos stay upbeat after 24-20 Christmas loss to Buffalo, but 2 streaks quietly vanish at home",
+"link": "https://abcnews.com/Politics/wireStory/broncos-stay-upbeat-after-24-20-christmas-loss-139188146",
+"published": "2026-12-26T17:02:29Z"
+},
 {
 "feed": "washington-examiner",
 "title": "Lawmakers from both parties oppose military operation against Cuba",
@@ -877,24 +895,6 @@
 "title": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
 "link": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
 "published": "2026-12-24T17:50:24Z"
-},
-{
-"feed": "fox-politics",
-"title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
-"link": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
-"published": "2026-12-24T17:11:07Z"
-},
-{
-"feed": "the-dispatch",
-"title": "The GOP Can’t Win by Pandering to the Far Right",
-"link": "https://thedispatch.com/newsletter/gfile/tucker-carlson-tpusa-vance-republicans/",
-"published": "2026-12-24T17:00:00Z"
-},
-{
-"feed": "sub-politics-war-room",
-"title": "A Cause For Celebration with Judy Woodruff",
-"link": "https://www.politicswarroom.com/p/a-cause-for-celebration-with-judy",
-"published": "2026-12-24T16:57:35Z"
 }
 ]
 }
