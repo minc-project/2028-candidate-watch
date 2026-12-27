@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-27T10:16:33Z",
+"asOf": "2026-12-27T11:23:35Z",
 "hours": 48,
 "feeds": [
 {
@@ -29,7 +29,7 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 17,
+"items": 16,
 "newest": "2026-12-27T10:00:52Z"
 },
 {
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 8,
-"newest": "2026-12-26T11:00:00Z"
+"items": 9,
+"newest": "2026-12-27T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -59,8 +59,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 4,
-"newest": "2026-12-26T23:35:44Z"
+"items": 5,
+"newest": "2026-12-27T10:23:45Z"
 },
 {
 "id": "newsnation-politics",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 19,
-"newest": "2026-12-27T08:00:00Z"
+"items": 20,
+"newest": "2026-12-27T11:00:00Z"
 },
 {
 "id": "npr-politics",
@@ -79,7 +79,7 @@
 "url": "https://feeds.npr.org/1014/rss.xml",
 "ok": true,
 "status": 200,
-"items": 7,
+"items": 6,
 "newest": "2026-12-27T10:00:00Z"
 },
 {
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
+"items": 5,
 "newest": "2026-12-26T20:00:17Z"
 },
 {
@@ -280,10 +280,70 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-27T10:00:00Z"
+"newest": "2026-12-27T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "national-review",
+"title": "What’s on the Holiday Menu? Squabbling with a Side of Yams",
+"link": "https://www.nationalreview.com/article/what-s-on-the-holiday-menu-squabbling-with-a-side-of-yams",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Mitch McConnell’s Judicial Legacy",
+"link": "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Christmas Reminds Us that Family Is the Most Fundamental Human Experience",
+"link": "https://www.nationalreview.com/article/christmas-reminds-us-that-family-is-the-most-fundamental-human-experience",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "2026 in Books: The Year of the Conservative Woman",
+"link": "https://www.nationalreview.com/article/2026-in-books-the-year-of-the-conservative-woman",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Minimum wage is rising in these 16 states to start 2027",
+"link": "https://www.newsnationnow.com/business/your-money/minimum-wage-16-states-2027/",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "First round of January Social Security payments goes out in 17 days",
+"link": "https://www.washingtonexaminer.com/news/4817233/first-round-of-january-social-security-payments-goes-out-in-17-days/",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Which states have passed gun legislation in 2026?",
+"link": "https://www.washingtonexaminer.com/news/crime/4833469/which-states-passed-gun-legislation-2026/",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Anti-abortion lobby fears ‘Medicare for all’",
+"link": "https://www.washingtonexaminer.com/policy/healthcare/4839614/anti-abortion-lobby-fears-medicare-for-all/",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "What’s in Democrats’ ‘affordability’ agenda",
+"link": "https://www.washingtonexaminer.com/in_focus/4843585/democrats-affordability-agenda/",
+"published": "2026-12-27T11:00:00Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+"link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+"published": "2026-12-27T10:23:45Z"
+},
 {
 "feed": "fox-politics",
 "title": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
@@ -298,14 +358,14 @@
 },
 {
 "feed": "washington-examiner",
-"title": "Democrats’ $25 minimum wage would make America less affordable",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4843392/democrats-25-minimum-wage-america-less-affordable/",
+"title": "Senate pickleball diehards hope to expand their ranks in January",
+"link": "https://www.washingtonexaminer.com/news/senate/4840377/senate-pickleball-diehards-expand-ranks-january/",
 "published": "2026-12-27T10:00:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "Senate pickleball diehards hope to expand their ranks in January",
-"link": "https://www.washingtonexaminer.com/news/senate/4840377/senate-pickleball-diehards-expand-ranks-january/",
+"title": "Democrats’ $25 minimum wage would make America less affordable",
+"link": "https://www.washingtonexaminer.com/opinion/editorials/4843392/democrats-25-minimum-wage-america-less-affordable/",
 "published": "2026-12-27T10:00:00Z"
 },
 {
@@ -465,22 +525,10 @@
 "published": "2026-12-26T21:21:54Z"
 },
 {
-"feed": "washington-examiner",
-"title": "You will make all-natural shoes with your hands, and you will like it",
-"link": "https://www.washingtonexaminer.com/restoring-america/4844936/all-natural-shoes-will-like-it/",
-"published": "2026-12-26T20:43:08Z"
-},
-{
 "feed": "abc-politics",
 "title": "Josh Allen and the Buffalo Bills make a case for being the AFC's best team after beating the Broncos",
 "link": "https://abcnews.com/Politics/wireStory/josh-allen-buffalo-bills-make-case-afcs-best-139188768",
 "published": "2026-12-26T20:23:12Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Texas wins $75 million settlement from Roblox after child safety lawsuit",
-"link": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
-"published": "2026-12-26T20:09:36Z"
 },
 {
 "feed": "cbs-politics",
@@ -549,12 +597,6 @@
 "published": "2026-12-26T17:44:10Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
-"link": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
-"published": "2026-12-26T17:40:22Z"
-},
-{
 "feed": "the-bulwark",
 "title": "Look What You Did in 2026",
 "link": "https://www.thebulwark.com/p/look-what-you-did-in-2026",
@@ -571,12 +613,6 @@
 "title": "Broncos stay upbeat after 24-20 Christmas loss to Buffalo, but 2 streaks quietly vanish at home",
 "link": "https://abcnews.com/Politics/wireStory/broncos-stay-upbeat-after-24-20-christmas-loss-139188146",
 "published": "2026-12-26T17:02:29Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Lawmakers from both parties oppose military operation against Cuba",
-"link": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/",
-"published": "2026-12-26T16:34:19Z"
 },
 {
 "feed": "thehill-campaign",
@@ -871,42 +907,6 @@
 "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
 "link": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
 "published": "2026-12-25T12:05:44Z"
-},
-{
-"feed": "fox-politics",
-"title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
-"link": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
-"published": "2026-12-25T11:00:16Z"
-},
-{
-"feed": "national-review",
-"title": "God with Us",
-"link": "https://www.nationalreview.com/article/god-with-us",
-"published": "2026-12-25T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Light Still Shines, No Matter How Dark the World Becomes",
-"link": "https://www.nationalreview.com/article/the-light-still-shines-no-matter-how-dark-the-world-becomes",
-"published": "2026-12-25T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "<i>Possible Love </i>Solves the<i> Parasite </i>Puzzle",
-"link": "https://www.nationalreview.com/article/possible-love-solves-the-parasite-puzzle",
-"published": "2026-12-25T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Ranking the Top 8 potential Democratic candidates for president",
-"link": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
-"published": "2026-12-25T11:00:00Z"
-},
-{
-"feed": "npr-politics",
-"title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-"link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-"published": "2026-12-25T10:56:42Z"
 }
 ]
 }
