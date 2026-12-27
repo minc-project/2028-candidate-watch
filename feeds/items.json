@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-27T16:48:52Z",
+"asOf": "2026-12-27T17:38:25Z",
 "hours": 48,
 "feeds": [
 {
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 9,
-"newest": "2026-12-27T16:17:11Z"
+"items": 10,
+"newest": "2026-12-27T17:15:22Z"
 },
 {
 "id": "fox-politics",
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 5,
+"items": 4,
 "newest": "2026-12-27T13:02:22Z"
 },
 {
@@ -280,21 +280,33 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-27T15:59:57Z"
+"newest": "2026-12-27T17:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "cbs-politics",
+"title": "U.S. lawmakers warn Trump against military action in Cuba",
+"link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+"published": "2026-12-27T17:15:22Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Playing hooky: The lawmakers with the worst attendance records this Congress",
+"link": "https://www.washingtonexaminer.com/news/senate/4839777/lawmakers-worst-attendance-records-this-congress/",
+"published": "2026-12-27T17:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Israel kills Hezbollah chief of staff in targeted strike, citing ‘immediate threat’",
+"link": "https://www.washingtonexaminer.com/news/world/4845038/israel-hezbollah-chief-of-staff-abu-issa-killed/",
+"published": "2026-12-27T16:57:28Z"
+},
 {
 "feed": "fox-politics",
 "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
 "link": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy",
 "published": "2026-12-27T16:17:29Z"
-},
-{
-"feed": "cbs-politics",
-"title": "U.S. lawmakers warn Trump against military action in Cuba",
-"link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-"published": "2026-12-27T16:17:11Z"
 },
 {
 "feed": "fox-politics",
@@ -307,6 +319,12 @@
 "title": "Feds have issued at least 80 subpoenas in sprawling Ilhan Omar investigation: Report",
 "link": "https://www.washingtonexaminer.com/news/house/4845022/feds-issue-80-subpoenas-ilhan-omar-investigation/",
 "published": "2026-12-27T15:59:57Z"
+},
+{
+"feed": "cbs-politics",
+"title": "12/27: Face The Nation",
+"link": "https://www.cbsnews.com/video/122726-face-the-nation/",
+"published": "2026-12-27T15:30:00Z"
 },
 {
 "feed": "sub-zeteo",
@@ -459,12 +477,6 @@
 "published": "2026-12-27T11:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "What’s in Democrats’ ‘affordability’ agenda",
-"link": "https://www.washingtonexaminer.com/in_focus/4843585/democrats-affordability-agenda/",
-"published": "2026-12-27T11:00:00Z"
-},
-{
 "feed": "nbc-politics",
 "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
 "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
@@ -480,12 +492,6 @@
 "feed": "npr-politics",
 "title": "The president is now in charge of picking the head of the Copyright Office",
 "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-"published": "2026-12-27T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Senate pickleball diehards hope to expand their ranks in January",
-"link": "https://www.washingtonexaminer.com/news/senate/4840377/senate-pickleball-diehards-expand-ranks-january/",
 "published": "2026-12-27T10:00:00Z"
 },
 {
@@ -943,12 +949,6 @@
 "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
 "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
 "published": "2026-12-25T18:31:56Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Trump’s Most Dangerous Operative Hides in Plain Sight (w/ JVL)",
-"link": "https://www.thebulwark.com/p/trumps-most-dangerous-operative-hides",
-"published": "2026-12-25T17:18:31Z"
 }
 ]
 }
