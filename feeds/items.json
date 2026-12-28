@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-27T17:38:25Z",
+"asOf": "2026-12-28T10:32:41Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,8 +9,8 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2026-12-26T21:57:21Z"
+"items": 11,
+"newest": "2026-12-28T00:35:00Z"
 },
 {
 "id": "cbs-politics",
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 10,
-"newest": "2026-12-27T17:15:22Z"
+"items": 13,
+"newest": "2026-12-28T00:11:00Z"
 },
 {
 "id": "fox-politics",
@@ -29,8 +29,8 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 17,
-"newest": "2026-12-27T16:17:29Z"
+"items": 20,
+"newest": "2026-12-28T01:45:05Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 9,
-"newest": "2026-12-27T11:00:00Z"
+"items": 12,
+"newest": "2026-12-28T10:31:48Z"
 },
 {
 "id": "nbc-politics",
@@ -60,7 +60,7 @@
 "ok": true,
 "status": 200,
 "items": 7,
-"newest": "2026-12-27T14:19:13Z"
+"newest": "2026-12-28T10:17:27Z"
 },
 {
 "id": "newsnation-politics",
@@ -70,7 +70,7 @@
 "ok": true,
 "status": 200,
 "items": 18,
-"newest": "2026-12-27T11:00:00Z"
+"newest": "2026-12-28T04:35:22Z"
 },
 {
 "id": "npr-politics",
@@ -79,8 +79,8 @@
 "url": "https://feeds.npr.org/1014/rss.xml",
 "ok": true,
 "status": 200,
-"items": 9,
-"newest": "2026-12-27T13:09:53Z"
+"items": 10,
+"newest": "2026-12-28T10:00:00Z"
 },
 {
 "id": "sub-downballot",
@@ -99,7 +99,7 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 3,
+"items": 2,
 "newest": "2026-12-26T19:08:00Z"
 },
 {
@@ -139,8 +139,8 @@
 "url": "https://www.thenationalpress.com/feed",
 "ok": true,
 "status": 200,
-"items": 0,
-"newest": "2026-12-23T10:01:52Z"
+"items": 2,
+"newest": "2026-12-28T10:01:57Z"
 },
 {
 "id": "sub-off-message",
@@ -170,7 +170,7 @@
 "ok": true,
 "status": 200,
 "items": 1,
-"newest": "2026-12-26T01:09:19Z"
+"newest": "2026-12-27T23:07:03Z"
 },
 {
 "id": "sub-popular-information",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 4,
-"newest": "2026-12-27T13:02:22Z"
+"items": 6,
+"newest": "2026-12-27T23:49:31Z"
 },
 {
 "id": "the-dispatch",
@@ -259,8 +259,8 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
-"newest": "2026-12-27T12:00:00Z"
+"items": 5,
+"newest": "2026-12-28T08:00:00Z"
 },
 {
 "id": "thehill-campaign",
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 4,
+"items": 3,
 "newest": "2026-12-26T20:00:17Z"
 },
 {
@@ -280,27 +280,327 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-27T17:00:00Z"
+"newest": "2026-12-28T10:00:00Z"
 }
 ],
 "items": [
 {
+"feed": "national-review",
+"title": "The Havana Strikes",
+"link": "https://www.nationalreview.com/article/the-havana-strikes",
+"published": "2026-12-28T10:31:48Z"
+},
+{
+"feed": "nbc-politics",
+"title": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
+"link": "https://www.nbcnews.com/video/nbc-news-jose-diaz-balart-examines-past-u-s-cuba-military-tensions-275943493706",
+"published": "2026-12-28T10:17:27Z"
+},
+{
+"feed": "sub-national-press",
+"title": "Farmers Were Told Fertilizer Made From Sewage Was Safe. Is It Really?",
+"link": "https://www.thenationalpress.com/p/december-28-2026",
+"published": "2026-12-28T10:01:57Z"
+},
+{
+"feed": "npr-politics",
+"title": "How botched executions and a firing squad defined the death penalty in 2026",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+"published": "2026-12-28T10:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "High schools are for children, not immigrant men",
+"link": "https://www.washingtonexaminer.com/opinion/editorials/4843540/high-schools-for-children-not-immigrant-men/",
+"published": "2026-12-28T10:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "AI dominates news headlines in 2026",
+"link": "https://www.washingtonexaminer.com/policy/technology/4834027/ai-dominates-headlines-2026/",
+"published": "2026-12-28T10:00:00Z"
+},
+{
+"feed": "sub-national-press",
+"title": "Farmers Were Told Fertilizer Made From Sewage Was Safe. Is It Really?",
+"link": "https://www.thenationalpress.com/p/farmers-were-told-fertilizer-made",
+"published": "2026-12-28T09:55:28Z"
+},
+{
+"feed": "npr-politics",
+"title": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
+"published": "2026-12-28T09:45:13Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump announces ‘precision strike’ against Cuban military targets",
+"link": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+"published": "2026-12-28T08:02:40Z"
+},
+{
+"feed": "the-dispatch",
+"title": "The Czars Were Very Lenient, Actually | Interview: Charles C. W. Cooke",
+"link": "https://thedispatch.com/podcast/remnant/the-czars-were-very-lenient-actually-interview-charles-c-w-cooke/",
+"published": "2026-12-28T08:00:00Z"
+},
+{
+"feed": "nbc-politics",
+"title": "U.S. launches military strike on Cuba",
+"link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+"published": "2026-12-28T07:24:25Z"
+},
+{
+"feed": "npr-politics",
+"title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+"published": "2026-12-28T06:31:56Z"
+},
+{
+"feed": "the-dispatch",
+"title": "What Mattered in National Security in 2026",
+"link": "https://thedispatch.com/article/national-security-2026-year-in-review/",
+"published": "2026-12-28T06:01:00Z"
+},
+{
+"feed": "the-dispatch",
+"title": "Can Gen Z Fall in Love?",
+"link": "https://thedispatch.com/article/gen-z-love-marriage/",
+"published": "2026-12-28T06:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Putin says he has ‘a certain chemistry’ with Trump",
+"link": "https://www.newsnationnow.com/world/russia-at-war/putin-says-he-has-a-certain-chemistry-with-trump/",
+"published": "2026-12-28T04:35:22Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Air Force study finds Iran war exposed US flaws against China",
+"link": "https://www.newsnationnow.com/us-news/military/air-force-finds-iran-war-china/",
+"published": "2026-12-28T04:15:45Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Schumer and AOC join Democrats warning against Cuba action",
+"link": "https://www.washingtonexaminer.com/news/world/4845187/schumer-aoc-join-democrats-warning-cuba-action/",
+"published": "2026-12-28T04:10:21Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Whitmer: Navigating Trump 2.0 requires different ‘mindset and skills’",
+"link": "https://www.washingtonexaminer.com/news/white-house/4845182/whitmer-trump-2-requires-different-mindset-skills-reflects-relationship/",
+"published": "2026-12-28T02:45:02Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+"link": "https://www.newsnationnow.com/politics/ai-2027-takeover-geoffrey-hinton/",
+"published": "2026-12-28T02:17:37Z"
+},
+{
+"feed": "fox-politics",
+"title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
+"link": "https://www.foxnews.com/politics/after-christmas-wish-list-democrats-weigh-most-consequential-senate-move",
+"published": "2026-12-28T01:45:05Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Democrats prepare Trump probes on Epstein, Nvidia and corruption",
+"link": "https://www.newsnationnow.com/politics/democrats-trump-epstein-nvidia-corruption/",
+"published": "2026-12-28T01:01:12Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The Trump balance sheet",
+"link": "https://www.washingtonexaminer.com/daily-memo/4845151/the-trump-balance-sheet/",
+"published": "2026-12-28T01:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Mamdani delivers mayhem — Amazon delivers jobs",
+"link": "https://www.washingtonexaminer.com/op-eds/4843957/nyc-delivery-protection-act-amazon/",
+"published": "2026-12-28T01:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
+"link": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
+"published": "2026-12-28T00:51:33Z"
+},
+{
+"feed": "national-review",
+"title": "Twilight of the Cuban Regime",
+"link": "https://www.nationalreview.com/article/twilight-of-the-cuban-regime",
+"published": "2026-12-28T00:37:17Z"
+},
+{
+"feed": "abc-politics",
+"title": "Vikings offense stays stuck, as the pressure mounts on O'Connell after a late abandonment of the run",
+"link": "https://abcnews.com/Politics/wireStory/vikings-offense-stays-stuck-pressure-mounts-oconnell-after-139200085",
+"published": "2026-12-28T00:35:00Z"
+},
+{
 "feed": "cbs-politics",
 "title": "U.S. lawmakers warn Trump against military action in Cuba",
 "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-"published": "2026-12-27T17:15:22Z"
+"published": "2026-12-28T00:11:00Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Eisenkot faces trouble in Israel amid more violent protests",
+"link": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
+"published": "2026-12-28T00:11:00Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Lawmakers warn Trump against military action in Cuba",
+"link": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/",
+"published": "2026-12-28T00:10:00Z"
+},
+{
+"feed": "cbs-politics",
+"title": "12/27/2026: Electric Shock; Human Towers",
+"link": "https://www.cbsnews.com/video/60minutes-2026-12-27/",
+"published": "2026-12-28T00:00:00Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Trump’s CIA Is Becoming a Ghost Town",
+"link": "https://www.thebulwark.com/p/rats-episode-6-members",
+"published": "2026-12-27T23:49:31Z"
+},
+{
+"feed": "cbs-politics",
+"title": "12/27: CBS Weekend News",
+"link": "https://www.cbsnews.com/video/122726-cbs-weekend-news/",
+"published": "2026-12-27T23:30:00Z"
+},
+{
+"feed": "abc-politics",
+"title": "Commanders stay alive in NFC East race with win against another playoff team",
+"link": "https://abcnews.com/Politics/wireStory/commanders-stay-alive-nfc-east-race-win-playoff-139199902",
+"published": "2026-12-27T23:22:20Z"
+},
+{
+"feed": "sub-politics-x3",
+"title": "Let’s Have a Conversation About Cuba",
+"link": "https://www.politicspoliticspolitics.com/p/lets-have-a-conversation-about-cuba",
+"published": "2026-12-27T23:07:03Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+"link": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+"published": "2026-12-27T22:43:01Z"
 },
 {
 "feed": "washington-examiner",
-"title": "Playing hooky: The lawmakers with the worst attendance records this Congress",
-"link": "https://www.washingtonexaminer.com/news/senate/4839777/lawmakers-worst-attendance-records-this-congress/",
-"published": "2026-12-27T17:00:00Z"
+"title": "Israel’s Eisenkot pledges ‘firm hand’ after third weekend of anti-government protests",
+"link": "https://www.washingtonexaminer.com/news/world/4845129/eisenkot-pledges-firm-hand-third-weekend-protests/",
+"published": "2026-12-27T22:07:29Z"
+},
+{
+"feed": "nbc-politics",
+"title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
+"link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+"published": "2026-12-27T22:03:34Z"
+},
+{
+"feed": "npr-politics",
+"title": "What are the Trump administration's goals with Cuba?",
+"link": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+"published": "2026-12-27T22:01:22Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump reverses course, refuses to sign AI chip export bill over China concerns",
+"link": "https://www.newsnationnow.com/politics/trump-refuses-ai-chip-export-bill-china/",
+"published": "2026-12-27T22:00:32Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+"link": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+"published": "2026-12-27T21:37:04Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+"link": "https://www.newsnationnow.com/politics/trump-ban-money-transfers-somalia/",
+"published": "2026-12-27T21:36:00Z"
+},
+{
+"feed": "npr-politics",
+"title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+"link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+"published": "2026-12-27T21:12:10Z"
 },
 {
 "feed": "washington-examiner",
-"title": "Israel kills Hezbollah chief of staff in targeted strike, citing ‘immediate threat’",
-"link": "https://www.washingtonexaminer.com/news/world/4845038/israel-hezbollah-chief-of-staff-abu-issa-killed/",
-"published": "2026-12-27T16:57:28Z"
+"title": "Russian strikes kill 12 in Ukraine as drones spill over European borders",
+"link": "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/",
+"published": "2026-12-27T21:05:36Z"
+},
+{
+"feed": "abc-politics",
+"title": "Running game begins to find its stride as Bengals continue drive toward a playoff berth",
+"link": "https://abcnews.com/Politics/wireStory/running-game-begins-find-stride-bengals-continue-drive-139198232",
+"published": "2026-12-27T20:58:22Z"
+},
+{
+"feed": "the-bulwark",
+"title": "A Damning Pentagon Leak Lands Just as Trump Eyes Another War",
+"link": "https://www.thebulwark.com/p/a-damning-pentagon-leak-lands-just",
+"published": "2026-12-27T20:45:42Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Cuba-bound diesel seized as US tanker planes move to Florida",
+"link": "https://www.newsnationnow.com/world/cuba-diesel-military-planes-florida-trump/",
+"published": "2026-12-27T20:38:29Z"
+},
+{
+"feed": "national-review",
+"title": "Citizen Clint",
+"link": "https://www.nationalreview.com/article/citizen-clint",
+"published": "2026-12-27T20:05:27Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+"link": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
+"published": "2026-12-27T19:46:44Z"
+},
+{
+"feed": "fox-politics",
+"title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
+"link": "https://www.foxnews.com/politics/doj-says-trump-critics-trying-judge-shop-block-capital-construction-projects",
+"published": "2026-12-27T18:38:14Z"
+},
+{
+"feed": "fox-politics",
+"title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
+"link": "https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing",
+"published": "2026-12-27T18:30:55Z"
+},
+{
+"feed": "abc-politics",
+"title": "Colts coach not changing the plan for final 2 weeks, intends to stick with QB Anthony Richardson",
+"link": "https://abcnews.com/Politics/wireStory/colts-coach-changing-plan-final-2-weeks-intends-139196577",
+"published": "2026-12-27T18:09:26Z"
+},
+{
+"feed": "the-bulwark",
+"title": "The Walls Are Closing In on Trump—and He Knows It (w/ Tom Joscelyn) | Bulwark on Sunday",
+"link": "https://www.thebulwark.com/p/the-walls-are-closing-in-on-trumpand",
+"published": "2026-12-27T17:55:09Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+"link": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+"published": "2026-12-27T17:53:39Z"
 },
 {
 "feed": "fox-politics",
@@ -315,12 +615,6 @@
 "published": "2026-12-27T16:00:55Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Feds have issued at least 80 subpoenas in sprawling Ilhan Omar investigation: Report",
-"link": "https://www.washingtonexaminer.com/news/house/4845022/feds-issue-80-subpoenas-ilhan-omar-investigation/",
-"published": "2026-12-27T15:59:57Z"
-},
-{
 "feed": "cbs-politics",
 "title": "12/27: Face The Nation",
 "link": "https://www.cbsnews.com/video/122726-face-the-nation/",
@@ -331,12 +625,6 @@
 "title": "Best of ‘We’re Not Kidding’ 2026 – Big Guests, Big Awards, and a Big Thank You",
 "link": "https://zeteo.com/p/best-of-were-not-kidding-2026",
 "published": "2026-12-27T15:01:12Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Jeffries says war ‘not the answer’ to Cuba’s humanitarian crisis",
-"link": "https://www.washingtonexaminer.com/news/house/4845002/hakeem-jeffries-cuba-war-trump/",
-"published": "2026-12-27T14:48:07Z"
 },
 {
 "feed": "sub-silver-bulletin",
@@ -363,21 +651,9 @@
 "published": "2026-12-27T14:09:49Z"
 },
 {
-"feed": "nbc-politics",
-"title": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
-"link": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551",
-"published": "2026-12-27T14:00:09Z"
-},
-{
 "feed": "cbs-politics",
 "title": "12/27: Sunday Morning",
 "link": "https://www.cbsnews.com/video/122726-sunday-morning/",
-"published": "2026-12-27T14:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "January Supplemental Security direct payment up to $1,029 goes out in four days",
-"link": "https://www.washingtonexaminer.com/news/4819568/january-supplemental-security-payment-four-days/",
 "published": "2026-12-27T14:00:00Z"
 },
 {
@@ -411,21 +687,9 @@
 "published": "2026-12-27T13:00:25Z"
 },
 {
-"feed": "washington-examiner",
-"title": "GOP’s Somali fraud messaging supercharged some Democratic voters in Minnesota but blunted blue wave",
-"link": "https://www.washingtonexaminer.com/news/campaigns/state/4840153/gop-somali-fraud-messaging-blunted-minnesota-blue-wave/",
-"published": "2026-12-27T13:00:00Z"
-},
-{
 "feed": "the-dispatch",
 "title": "Pagans Are Having a Revival Too",
 "link": "https://thedispatch.com/newsletter/dispatch-faith/pagan-revival-gen-z-christianity/",
-"published": "2026-12-27T12:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Five offshore wind projects that have survived Trump’s crackdown",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4837311/five-offshore-wind-projects-survived-trump/",
 "published": "2026-12-27T12:00:00Z"
 },
 {
@@ -456,24 +720,6 @@
 "feed": "newsnation-politics",
 "title": "Minimum wage is rising in these 16 states to start 2027",
 "link": "https://www.newsnationnow.com/business/your-money/minimum-wage-16-states-2027/",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "First round of January Social Security payments goes out in 17 days",
-"link": "https://www.washingtonexaminer.com/news/4817233/first-round-of-january-social-security-payments-goes-out-in-17-days/",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Which states have passed gun legislation in 2026?",
-"link": "https://www.washingtonexaminer.com/news/crime/4833469/which-states-passed-gun-legislation-2026/",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Anti-abortion lobby fears ‘Medicare for all’",
-"link": "https://www.washingtonexaminer.com/policy/healthcare/4839614/anti-abortion-lobby-fears-medicare-for-all/",
 "published": "2026-12-27T11:00:00Z"
 },
 {
@@ -523,12 +769,6 @@
 "title": "Israel says it targeted Hezbollah's chief of staff in strike",
 "link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
 "published": "2026-12-27T04:50:12Z"
-},
-{
-"feed": "npr-politics",
-"title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-"link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-"published": "2026-12-27T04:25:20Z"
 },
 {
 "feed": "newsnation-politics",
@@ -753,20 +993,8 @@
 "published": "2026-12-26T13:00:05Z"
 },
 {
-"feed": "npr-politics",
-"title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-"link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-"published": "2026-12-26T12:38:21Z"
-},
-{
-"feed": "npr-politics",
-"title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-"link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
-"published": "2026-12-26T12:38:18Z"
-},
-{
 "feed": "sub-free-press",
-"title": "They Became Symbols This Year",
+"title": "2026 in Review: They Became Symbols This Year",
 "link": "https://www.thefp.com/p/they-became-symbols-this-year",
 "published": "2026-12-26T11:01:52Z"
 },
@@ -811,144 +1039,6 @@
 "title": "5 Republicans most likely to succeed Trump as president",
 "link": "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
 "published": "2026-12-26T11:00:00Z"
-},
-{
-"feed": "sub-free-press",
-"title": "Could Japan Have Survived 1945? With James M. Scott",
-"link": "https://www.thefp.com/p/could-japan-have-survived-1945-with",
-"published": "2026-12-26T10:02:00Z"
-},
-{
-"feed": "npr-politics",
-"title": "Ahead of 2028, Vance navigates the VP trap",
-"link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-"published": "2026-12-26T10:00:00Z"
-},
-{
-"feed": "the-dispatch",
-"title": "Of Actors and Movie Stars | Ruminant",
-"link": "https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/",
-"published": "2026-12-26T08:00:00Z"
-},
-{
-"feed": "the-dispatch",
-"title": "To Be a Mainer Is to Go Into the Woods",
-"link": "https://thedispatch.com/article/maine-woods-identity-north/",
-"published": "2026-12-26T06:00:00Z"
-},
-{
-"feed": "the-dispatch",
-"title": "This Winter, Let ‘War and Peace’ Win You Over",
-"link": "https://thedispatch.com/article/war-and-peace-human-relationships/",
-"published": "2026-12-26T06:00:00Z"
-},
-{
-"feed": "the-dispatch",
-"title": "‘Artificial’ Doesn’t Get Sam Altman",
-"link": "https://thedispatch.com/article/artificial-review-sam-altman-openai-agi-elon-musk/",
-"published": "2026-12-26T06:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Ukrainian American singer travels to war-torn homeland to honor fallen cousin",
-"link": "https://www.newsnationnow.com/entertainment-news/singer-kelsie-kimberlin-ukraine-documentary/",
-"published": "2026-12-26T05:54:46Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Greene on 2028 race: Trump is 'last endorsement' a GOP candidate would want",
-"link": "https://www.newsnationnow.com/politics/greene-on-2028-race-trump-endorsement-toxic/",
-"published": "2026-12-26T03:01:11Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Sarah Longwell Looks Back at the Year Everything Changed",
-"link": "https://www.thebulwark.com/p/sarah-longwell-looks-back-at-the",
-"published": "2026-12-26T02:52:23Z"
-},
-{
-"feed": "fox-politics",
-"title": "DOJ rebukes Rep Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-"link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-"published": "2026-12-26T02:42:18Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "US warship spotted near Cuba: 'Wow, this is crazy'",
-"link": "https://www.newsnationnow.com/politics/us-warship-spotted-near-cuba-wow-this-is-crazy/",
-"published": "2026-12-26T02:34:54Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-"link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-"published": "2026-12-26T01:50:22Z"
-},
-{
-"feed": "sub-politics-x3",
-"title": "Meet the Bella: A Christmas Day Special",
-"link": "https://www.politicspoliticspolitics.com/p/meet-the-bella-a-christmas-day-special",
-"published": "2026-12-26T01:09:19Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Trump marks Christmas with holiday greetings and political grievances",
-"link": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
-"published": "2026-12-26T00:40:51Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Hillary Clinton recalls leaving Chelsea at Kremlin in 'Home Alone' moment",
-"link": "https://www.newsnationnow.com/us-news/holidays/hillary-clinton-home-alone-chelsea-kremlin/",
-"published": "2026-12-26T00:08:51Z"
-},
-{
-"feed": "cbs-politics",
-"title": "12/25: CBS Evening News",
-"link": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
-"published": "2026-12-25T23:30:00Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Trinidad and Tobago recalls its diplomats from Cuba",
-"link": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
-"published": "2026-12-25T23:17:09Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Top House Democrat clashes with Justice Department over Epstein files",
-"link": "https://www.newsnationnow.com/politics/epstein-files-robert-garcia/",
-"published": "2026-12-25T22:22:24Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump's new K-12 scholarship tax credit moves closer to launch",
-"link": "https://www.newsnationnow.com/business/your-money/trump-education-freedom-tax-credit-scholarships/",
-"published": "2026-12-25T20:05:05Z"
-},
-{
-"feed": "nbc-politics",
-"title": "New law on Epstein files sparks fight between Democrats and DOJ",
-"link": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
-"published": "2026-12-25T19:59:01Z"
-},
-{
-"feed": "fox-politics",
-"title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
-"link": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
-"published": "2026-12-25T19:00:57Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump's Christmas message to Americans reiterates focus on crime",
-"link": "https://www.newsnationnow.com/politics/trump-christmas-message-focus-on-crime/",
-"published": "2026-12-25T18:38:29Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
-"link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
-"published": "2026-12-25T18:31:56Z"
 }
 ]
 }
