@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-28T10:32:41Z",
+"asOf": "2026-12-28T11:31:03Z",
 "hours": 48,
 "feeds": [
 {
@@ -29,8 +29,8 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 20,
-"newest": "2026-12-28T01:45:05Z"
+"items": 21,
+"newest": "2026-12-28T11:00:26Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-28T10:31:48Z"
+"items": 11,
+"newest": "2026-12-28T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -59,8 +59,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2026-12-28T10:17:27Z"
+"items": 10,
+"newest": "2026-12-28T11:07:04Z"
 },
 {
 "id": "newsnation-politics",
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 2,
-"newest": "2026-12-26T19:08:00Z"
+"newest": "2026-12-28T11:00:49Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -259,7 +259,7 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 5,
+"items": 4,
 "newest": "2026-12-28T08:00:00Z"
 },
 {
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 3,
+"items": 2,
 "newest": "2026-12-26T20:00:17Z"
 },
 {
@@ -280,10 +280,82 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-28T10:00:00Z"
+"newest": "2026-12-28T11:19:00Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "Political heavyweights, Hollywood legends, and cultural icons: Who we lost in 2026",
+"link": "https://www.washingtonexaminer.com/news/entertainment/4833180/political-heavyweights-hollywood-legends-we-lost-2026/",
+"published": "2026-12-28T11:19:00Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
+"link": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563",
+"published": "2026-12-28T11:07:04Z"
+},
+{
+"feed": "sub-free-press",
+"title": "2026 in Review: The Crack-Up We Saw Coming",
+"link": "https://www.thefp.com/p/2026-in-review-the-crack-up-we-saw",
+"published": "2026-12-28T11:00:49Z"
+},
+{
+"feed": "fox-politics",
+"title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
+"link": "https://www.foxnews.com/politics/wigs-dresses-phantom-day-cares-bogus-placental-bandages-2026s-wildest-fraud-schemes",
+"published": "2026-12-28T11:00:26Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
+"link": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats",
+"published": "2026-12-28T11:00:12Z"
+},
+{
+"feed": "national-review",
+"title": "The Sinner’s Hope",
+"link": "https://www.nationalreview.com/article/the-sinner-s-hope",
+"published": "2026-12-28T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "GDP Is a Great Measurement of Society’s Success",
+"link": "https://www.nationalreview.com/article/gdp-is-a-great-measurement-of-society-s-success",
+"published": "2026-12-28T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "A Better Way to Reform Childcare Policy",
+"link": "https://www.nationalreview.com/article/a-better-way-to-reform-childcare-policy",
+"published": "2026-12-28T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "It’s Been Grand: The Republican Party Through 1945",
+"link": "https://www.nationalreview.com/article/it-s-been-grand-the-republican-party-through-1945",
+"published": "2026-12-28T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Liberal dreams denied? Democrats will struggle just to pay for reversing Trump 2.0 policies",
+"link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4839868/liberal-dreams-denied-democrats-will-struggle-just-to-pay-for-reversing-trump-2-0-policies/",
+"published": "2026-12-28T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump’s plan to bankrupt Iran is backfiring",
+"link": "https://www.washingtonexaminer.com/op-eds/4843914/iran-sanctions-not-enough/",
+"published": "2026-12-28T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "What is Cuba planning on doing with 300 military drones?",
+"link": "https://www.washingtonexaminer.com/op-eds/4844795/cuba-drone-threat-us-security/",
+"published": "2026-12-28T11:00:00Z"
+},
 {
 "feed": "national-review",
 "title": "The Havana Strikes",
@@ -310,14 +382,14 @@
 },
 {
 "feed": "washington-examiner",
-"title": "High schools are for children, not immigrant men",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4843540/high-schools-for-children-not-immigrant-men/",
+"title": "AI dominates news headlines in 2026",
+"link": "https://www.washingtonexaminer.com/policy/technology/4834027/ai-dominates-headlines-2026/",
 "published": "2026-12-28T10:00:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "AI dominates news headlines in 2026",
-"link": "https://www.washingtonexaminer.com/policy/technology/4834027/ai-dominates-headlines-2026/",
+"title": "High schools are for children, not immigrant men",
+"link": "https://www.washingtonexaminer.com/opinion/editorials/4843540/high-schools-for-children-not-immigrant-men/",
 "published": "2026-12-28T10:00:00Z"
 },
 {
@@ -331,6 +403,18 @@
 "title": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
 "link": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
 "published": "2026-12-28T09:45:13Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Cuban Americans in Miami's Little Havana react to U.S. ‘precision’ strike on Cuba",
+"link": "https://www.nbcnews.com/video/cuban-americans-in-miami-s-little-havana-react-to-u-s-precision-strike-on-cuba-275942981506",
+"published": "2026-12-28T09:37:26Z"
+},
+{
+"feed": "nbc-politics",
+"title": "NBC News’ Tom Llamas sheds light on Cuban strife pre-U.S. strike",
+"link": "https://www.nbcnews.com/video/nbc-news-tom-llamas-sheds-light-on-cuban-strife-pre-u-s-strike-275942469534",
+"published": "2026-12-28T09:18:41Z"
 },
 {
 "feed": "washington-examiner",
@@ -355,12 +439,6 @@
 "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
 "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
 "published": "2026-12-28T06:31:56Z"
-},
-{
-"feed": "the-dispatch",
-"title": "What Mattered in National Security in 2026",
-"link": "https://thedispatch.com/article/national-security-2026-year-in-review/",
-"published": "2026-12-28T06:01:00Z"
 },
 {
 "feed": "the-dispatch",
@@ -412,21 +490,9 @@
 },
 {
 "feed": "washington-examiner",
-"title": "The Trump balance sheet",
-"link": "https://www.washingtonexaminer.com/daily-memo/4845151/the-trump-balance-sheet/",
-"published": "2026-12-28T01:00:00Z"
-},
-{
-"feed": "washington-examiner",
 "title": "Mamdani delivers mayhem — Amazon delivers jobs",
 "link": "https://www.washingtonexaminer.com/op-eds/4843957/nyc-delivery-protection-act-amazon/",
 "published": "2026-12-28T01:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
-"link": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
-"published": "2026-12-28T00:51:33Z"
 },
 {
 "feed": "national-review",
@@ -495,12 +561,6 @@
 "published": "2026-12-27T22:43:01Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Israel’s Eisenkot pledges ‘firm hand’ after third weekend of anti-government protests",
-"link": "https://www.washingtonexaminer.com/news/world/4845129/eisenkot-pledges-firm-hand-third-weekend-protests/",
-"published": "2026-12-27T22:07:29Z"
-},
-{
 "feed": "nbc-politics",
 "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
 "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
@@ -535,12 +595,6 @@
 "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
 "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
 "published": "2026-12-27T21:12:10Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Russian strikes kill 12 in Ukraine as drones spill over European borders",
-"link": "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/",
-"published": "2026-12-27T21:05:36Z"
 },
 {
 "feed": "abc-politics",
@@ -991,54 +1045,6 @@
 "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
 "link": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
 "published": "2026-12-26T13:00:05Z"
-},
-{
-"feed": "sub-free-press",
-"title": "2026 in Review: They Became Symbols This Year",
-"link": "https://www.thefp.com/p/they-became-symbols-this-year",
-"published": "2026-12-26T11:01:52Z"
-},
-{
-"feed": "fox-politics",
-"title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
-"link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
-"published": "2026-12-26T11:00:07Z"
-},
-{
-"feed": "national-review",
-"title": "Trump Accounts Spur a New Form of Philanthropy",
-"link": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
-"published": "2026-12-26T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "A Federal Judge’s Failure to Impose Life Sentence on Luigi Mangione",
-"link": "https://www.nationalreview.com/article/a-federal-judge-s-failure-to-impose-life-sentence-on-luigi-mangione",
-"published": "2026-12-26T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Tolkien and Lewis Were Rebels with a Cause",
-"link": "https://www.nationalreview.com/article/tolkien-and-lewis-were-rebels-with-a-cause",
-"published": "2026-12-26T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Christmas Has Come and Gone — Let’s Bite Some Bullets",
-"link": "https://www.nationalreview.com/article/christmas-has-come-and-gone-let-s-bite-some-bullets",
-"published": "2026-12-26T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "George Washington’s Boldest Stroke",
-"link": "https://www.nationalreview.com/article/george-washington-s-boldest-stroke",
-"published": "2026-12-26T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "5 Republicans most likely to succeed Trump as president",
-"link": "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
-"published": "2026-12-26T11:00:00Z"
 }
 ]
 }
