@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-28T17:02:09Z",
+"asOf": "2026-12-28T17:52:30Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,8 +9,8 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-28T16:49:22Z"
+"items": 11,
+"newest": "2026-12-28T17:14:21Z"
 },
 {
 "id": "cbs-politics",
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 14,
-"newest": "2026-12-28T16:53:43Z"
+"items": 16,
+"newest": "2026-12-28T17:38:03Z"
 },
 {
 "id": "fox-politics",
@@ -29,7 +29,7 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 24,
+"items": 23,
 "newest": "2026-12-28T16:00:45Z"
 },
 {
@@ -60,7 +60,7 @@
 "ok": true,
 "status": 200,
 "items": 7,
-"newest": "2026-12-28T15:44:55Z"
+"newest": "2026-12-28T17:25:07Z"
 },
 {
 "id": "newsnation-politics",
@@ -99,8 +99,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 3,
-"newest": "2026-12-28T14:44:39Z"
+"items": 4,
+"newest": "2026-12-28T17:01:56Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -250,7 +250,7 @@
 "ok": true,
 "status": 200,
 "items": 7,
-"newest": "2026-12-28T14:23:25Z"
+"newest": "2026-12-28T17:10:13Z"
 },
 {
 "id": "the-dispatch",
@@ -280,7 +280,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-28T16:51:33Z"
+"newest": "2026-12-28T17:24:13Z"
 }
 ],
 "items": [
@@ -288,7 +288,67 @@
 "feed": "cbs-politics",
 "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
 "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-"published": "2026-12-28T16:53:43Z"
+"published": "2026-12-28T17:38:03Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Democratic Rep. Ro Khanna calls for Trump's impeachment after Cuba strike",
+"link": "https://www.nbcnews.com/now/video/democratic-rep-ro-khanna-calls-for-trump-s-impeachment-after-cuba-strike-275962949938",
+"published": "2026-12-28T17:25:07Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump says Maduro to face new legal action over foreign prisoners entering US",
+"link": "https://www.washingtonexaminer.com/news/justice/4845611/maduro-new-legal-action-foreign-prisoners-entering-united-states-trump/",
+"published": "2026-12-28T17:24:13Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Obamagate opens with a bed Trump never slept in",
+"link": "https://www.washingtonexaminer.com/op-eds/4843937/steele-dossier-pee-tape/",
+"published": "2026-12-28T17:18:25Z"
+},
+{
+"feed": "abc-politics",
+"title": "Strong defensive effort bodes well for Panthers, who have won six of their last seven",
+"link": "https://abcnews.com/Politics/wireStory/strong-defensive-effort-bodes-panthers-won-139215659",
+"published": "2026-12-28T17:14:21Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Crowds gather in Little Havana to celebrate U.S. strike on Cuba",
+"link": "https://www.nbcnews.com/video/crowds-gather-in-little-havana-to-celebrate-u-s-strike-on-cuba-275961413988",
+"published": "2026-12-28T17:12:48Z"
+},
+{
+"feed": "washington-examiner",
+"title": "East Coast hit by intensifying nor’easter bomb cyclone, threatens coastal flooding",
+"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4845465/east-coast-noreaster-bomb-cyclone-coastal-flooding-high-winds-vehicle-use-warning/",
+"published": "2026-12-28T17:10:45Z"
+},
+{
+"feed": "the-bulwark",
+"title": "BREAKING: Trump Attacks Cuba, Threatens Further Strikes | Command Post",
+"link": "https://www.thebulwark.com/p/breaking-trump-attacks-cuba-threatens",
+"published": "2026-12-28T17:10:13Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Vance was not heavily involved in Cuba operation, sources say",
+"link": "https://www.cbsnews.com/news/vance-cuba-military-strikes-trump/",
+"published": "2026-12-28T17:08:13Z"
+},
+{
+"feed": "sub-free-press",
+"title": "How to Die Well",
+"link": "https://www.thefp.com/p/how-to-die-well",
+"published": "2026-12-28T17:01:56Z"
+},
+{
+"feed": "abc-politics",
+"title": "The Chiefs were on a downward slide. Then they turned everything around with a win over the 49ers",
+"link": "https://abcnews.com/Politics/wireStory/chiefs-downward-slide-turned-win-49ers-139214739",
+"published": "2026-12-28T16:58:17Z"
 },
 {
 "feed": "washington-examiner",
@@ -307,12 +367,6 @@
 "title": "The U.S. strikes Cuba.",
 "link": "https://www.readtangle.com/us-strikes-cuba-december-2026/",
 "published": "2026-12-28T16:50:00Z"
-},
-{
-"feed": "abc-politics",
-"title": "The Chiefs were on a downward slide. Then they turned everything around with a win over the 49ers",
-"link": "https://abcnews.com/Politics/wireStory/chiefs-downward-slide-turned-win-49ers-139214739",
-"published": "2026-12-28T16:49:22Z"
 },
 {
 "feed": "sub-jim-acosta",
@@ -357,8 +411,14 @@
 "published": "2026-12-28T16:10:55Z"
 },
 {
+"feed": "cbs-politics",
+"title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
+"link": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
+"published": "2026-12-28T16:08:41Z"
+},
+{
 "feed": "newsnation-politics",
-"title": "Watch live: Trump signs bill to strengthen veterans' benefits",
+"title": "Trump signs major bill ending retirement pay cuts for combat-injured vets",
 "link": "https://www.newsnationnow.com/politics/trump-signs-major-richard-star-act/",
 "published": "2026-12-28T16:08:39Z"
 },
@@ -387,12 +447,6 @@
 "published": "2026-12-28T15:58:14Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Incoming Senate Intelligence Committee chairman Warner demands legal justification for Cuba strikes",
-"link": "https://www.washingtonexaminer.com/policy/foreign-policy/4845422/senate-intelligence-committee-chairman-mark-warner-demands-legal-justification-cuba-strikes/",
-"published": "2026-12-28T15:54:28Z"
-},
-{
 "feed": "nbc-politics",
 "title": "Trump Following US Strike on Havana: ‘Cuba Will Be Free’",
 "link": "https://www.today.com/video/-cuba-will-be-free-trump-says-following-us-strike-on-havana-275955269923",
@@ -405,40 +459,16 @@
 "published": "2026-12-28T15:37:54Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Strategic Petroleum Reserve hits lowest level in recorded history",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4845440/strategic-petroleum-reserve-hits-lowest-level-in-recorded-history/",
-"published": "2026-12-28T15:33:50Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Gen. Dan Caine Urges Cuba Not to Retaliate After US Strike",
-"link": "https://www.today.com/video/gen-dan-caine-urges-cuba-not-to-retaliate-after-us-strike-275954245690",
-"published": "2026-12-28T15:33:25Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Was the US strike on Cuba legal?",
 "link": "https://www.newsnationnow.com/world/us-strike-cuba-legal/",
 "published": "2026-12-28T15:29:04Z"
 },
 {
-"feed": "nbc-politics",
-"title": "Rubio: ‘There is an opportunity for a better future for Cuba’",
-"link": "https://www.nbcnews.com/video/rubio-says-after-u-s-strikes-cuban-people-have-a-chance-at-a-better-future-275954245545",
-"published": "2026-12-28T15:22:29Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Cuba 'combat-ready' after 'limited' US strike,  Díaz-Canel says",
 "link": "https://www.newsnationnow.com/us-news/military/cuba-combat-ready-after-limited-us-strike-diaz-canel-says/",
 "published": "2026-12-28T15:19:01Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Ro Khanna calls for Trump impeachment over Cuba strikes",
-"link": "https://www.washingtonexaminer.com/news/house/4845434/ro-khanna-calls-trump-impeachment-cuba-strikes/",
-"published": "2026-12-28T15:16:36Z"
 },
 {
 "feed": "fox-politics",
@@ -592,7 +622,7 @@
 },
 {
 "feed": "npr-politics",
-"title": "How botched executions and a firing squad defined the death penalty in 2026",
+"title": "Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026",
 "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
 "published": "2026-12-28T10:00:00Z"
 },
@@ -1072,8 +1102,8 @@
 },
 {
 "feed": "fox-politics",
-"title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
-"link": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+"title": "Ex-LA Mayor Bass under the microscope as California expands ethics probe into payments she sought from AT&T",
+"link": "https://www.foxnews.com/politics/ex-la-mayor-bass-under-microscope-california-expands-ethics-probe-payments-she-sought-from-att",
 "published": "2026-12-26T19:36:39Z"
 },
 {
@@ -1117,30 +1147,6 @@
 "title": "Jaxon Smith-Njigba's pursuit of history fuels Seahawks' push toward playoffs",
 "link": "https://abcnews.com/Politics/wireStory/jaxon-smith-njigbas-pursuit-history-fuels-seahawks-push-139188405",
 "published": "2026-12-26T18:31:04Z"
-},
-{
-"feed": "fox-politics",
-"title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
-"link": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
-"published": "2026-12-26T17:44:10Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Look What You Did in 2026",
-"link": "https://www.thebulwark.com/p/look-what-you-did-in-2026",
-"published": "2026-12-26T17:30:35Z"
-},
-{
-"feed": "abc-politics",
-"title": "Zach Ertz surprisingly snubbed during Eagles' loss to Texans on Christmas Eve",
-"link": "https://abcnews.com/Politics/wireStory/zach-ertz-surprisingly-snubbed-eagles-loss-texans-christmas-139187481",
-"published": "2026-12-26T17:02:33Z"
-},
-{
-"feed": "abc-politics",
-"title": "Broncos stay upbeat after 24-20 Christmas loss to Buffalo, but 2 streaks quietly vanish at home",
-"link": "https://abcnews.com/Politics/wireStory/broncos-stay-upbeat-after-24-20-christmas-loss-139188146",
-"published": "2026-12-26T17:02:29Z"
 }
 ]
 }
