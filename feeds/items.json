@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-28T17:52:30Z",
+"asOf": "2026-12-29T10:32:19Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,8 +9,8 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 11,
-"newest": "2026-12-28T17:14:21Z"
+"items": 17,
+"newest": "2026-12-29T07:35:08Z"
 },
 {
 "id": "cbs-politics",
@@ -19,8 +19,8 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 16,
-"newest": "2026-12-28T17:38:03Z"
+"items": 19,
+"newest": "2026-12-29T08:20:59Z"
 },
 {
 "id": "fox-politics",
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 23,
-"newest": "2026-12-28T16:00:45Z"
+"newest": "2026-12-29T10:00:44Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 11,
-"newest": "2026-12-28T11:00:00Z"
+"items": 12,
+"newest": "2026-12-28T18:44:00Z"
 },
 {
 "id": "nbc-politics",
@@ -59,8 +59,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2026-12-28T17:25:07Z"
+"items": 6,
+"newest": "2026-12-28T23:53:27Z"
 },
 {
 "id": "newsnation-politics",
@@ -70,7 +70,7 @@
 "ok": true,
 "status": 200,
 "items": 24,
-"newest": "2026-12-28T16:50:18Z"
+"newest": "2026-12-29T09:50:50Z"
 },
 {
 "id": "npr-politics",
@@ -80,7 +80,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-28T15:00:24Z"
+"newest": "2026-12-29T10:00:00Z"
 },
 {
 "id": "sub-downballot",
@@ -99,8 +99,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 4,
-"newest": "2026-12-28T17:01:56Z"
+"items": 8,
+"newest": "2026-12-29T10:01:58Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -109,7 +109,7 @@
 "url": "https://www.jimacosta.com/feed",
 "ok": true,
 "status": 200,
-"items": 3,
+"items": 2,
 "newest": "2026-12-28T16:46:15Z"
 },
 {
@@ -129,8 +129,8 @@
 "url": "https://www.kenklippenstein.com/feed",
 "ok": true,
 "status": 200,
-"items": 0,
-"newest": "2026-12-24T23:54:45Z"
+"items": 1,
+"newest": "2026-12-28T20:20:32Z"
 },
 {
 "id": "sub-national-press",
@@ -139,8 +139,8 @@
 "url": "https://www.thenationalpress.com/feed",
 "ok": true,
 "status": 200,
-"items": 2,
-"newest": "2026-12-28T10:01:57Z"
+"items": 4,
+"newest": "2026-12-29T10:01:55Z"
 },
 {
 "id": "sub-off-message",
@@ -189,8 +189,8 @@
 "url": "https://www.patrickruffini.com/feed",
 "ok": true,
 "status": 200,
-"items": 0,
-"newest": "2026-12-18T15:37:51Z"
+"items": 1,
+"newest": "2026-12-28T19:32:04Z"
 },
 {
 "id": "sub-silver-bulletin",
@@ -199,8 +199,8 @@
 "url": "https://www.natesilver.net/feed",
 "ok": true,
 "status": 200,
-"items": 2,
-"newest": "2026-12-27T14:48:00Z"
+"items": 3,
+"newest": "2026-12-28T20:39:24Z"
 },
 {
 "id": "sub-strength-in-numbers",
@@ -240,7 +240,7 @@
 "ok": true,
 "status": 200,
 "items": 3,
-"newest": "2026-12-28T16:00:53Z"
+"newest": "2026-12-28T19:30:29Z"
 },
 {
 "id": "the-bulwark",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2026-12-28T17:10:13Z"
+"items": 12,
+"newest": "2026-12-29T01:27:18Z"
 },
 {
 "id": "the-dispatch",
@@ -259,8 +259,8 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
-"newest": "2026-12-28T14:00:00Z"
+"items": 10,
+"newest": "2026-12-29T08:00:00Z"
 },
 {
 "id": "thehill-campaign",
@@ -269,8 +269,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 1,
-"newest": "2026-12-26T20:00:17Z"
+"items": 3,
+"newest": "2026-12-29T04:17:27Z"
 },
 {
 "id": "washington-examiner",
@@ -280,63 +280,537 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-28T17:24:13Z"
+"newest": "2026-12-29T10:30:00Z"
 }
 ],
 "items": [
 {
+"feed": "washington-examiner",
+"title": "Stop the moral relativism over Cuba strikes",
+"link": "https://www.washingtonexaminer.com/op-eds/4846084/stop-the-moral-relativism-over-cuba-strikes-to-that-of-russia-freedom-gained-or-threatened-by-castro-fall/",
+"published": "2026-12-29T10:30:00Z"
+},
+{
+"feed": "sub-free-press",
+"title": "What to Expect in 2027 with Ross Douthat, Nellie Bowles, Tyler Cowen, John McWhorter, and More!",
+"link": "https://www.thefp.com/p/honestly-is-back-bari-weiss",
+"published": "2026-12-29T10:01:58Z"
+},
+{
+"feed": "sub-national-press",
+"title": "The Sexual Assault Case Challenging Military Accountability",
+"link": "https://www.thenationalpress.com/p/december-29-2026",
+"published": "2026-12-29T10:01:55Z"
+},
+{
+"feed": "fox-politics",
+"title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
+"link": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
+"published": "2026-12-29T10:00:44Z"
+},
+{
+"feed": "fox-politics",
+"title": "Leftist Latin American leaders have ‘vested interest’ in Cuba regime’s survival, expert warns",
+"link": "https://www.foxnews.com/politics/leftist-latin-american-leaders-vested-interest-cuba-regimes-survival-expert-warns",
+"published": "2026-12-29T10:00:34Z"
+},
+{
+"feed": "npr-politics",
+"title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+"link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+"published": "2026-12-29T10:00:00Z"
+},
+{
+"feed": "npr-politics",
+"title": "What the first Muslim U.S. senator will mean to these American Muslims",
+"link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+"published": "2026-12-29T10:00:00Z"
+},
+{
+"feed": "npr-politics",
+"title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+"link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+"published": "2026-12-29T10:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The Cold War didn’t end",
+"link": "https://www.washingtonexaminer.com/op-eds/4845678/cold-war-never-ended-us-fight-communism/",
+"published": "2026-12-29T10:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Public deserves to know what Trump’s Cuba strategy is",
+"link": "https://www.washingtonexaminer.com/opinion/editorials/4845748/americans-deserve-to-know-trump-cuba-strategy/",
+"published": "2026-12-29T10:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump’s Cuba strikes offer early preview of 2028 Democratic primary",
+"link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4846120/trump-cuba-strike-preview-2028-democratic-primary/",
+"published": "2026-12-29T10:00:00Z"
+},
+{
+"feed": "sub-national-press",
+"title": "The Sexual Assault Case Challenging Military Accountability",
+"link": "https://www.thenationalpress.com/p/the-sexual-assault-case-challenging",
+"published": "2026-12-29T09:55:32Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Republican: If Cuba goes wrong, 'Defund the Police will become Defund the Military'",
+"link": "https://www.newsnationnow.com/politics/republicans-concerns-cuba-strikes-defense-funding/",
+"published": "2026-12-29T09:50:50Z"
+},
+{
+"feed": "npr-politics",
+"title": "4 million Americans lack a vote in Congress. Their delegates want change",
+"link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
+"published": "2026-12-29T09:43:07Z"
+},
+{
+"feed": "fox-politics",
+"title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+"link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+"published": "2026-12-29T09:02:47Z"
+},
+{
 "feed": "cbs-politics",
 "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
 "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-"published": "2026-12-28T17:38:03Z"
+"published": "2026-12-29T08:20:59Z"
 },
 {
-"feed": "nbc-politics",
-"title": "Democratic Rep. Ro Khanna calls for Trump's impeachment after Cuba strike",
-"link": "https://www.nbcnews.com/now/video/democratic-rep-ro-khanna-calls-for-trump-s-impeachment-after-cuba-strike-275962949938",
-"published": "2026-12-28T17:25:07Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump says Maduro to face new legal action over foreign prisoners entering US",
-"link": "https://www.washingtonexaminer.com/news/justice/4845611/maduro-new-legal-action-foreign-prisoners-entering-united-states-trump/",
-"published": "2026-12-28T17:24:13Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Obamagate opens with a bed Trump never slept in",
-"link": "https://www.washingtonexaminer.com/op-eds/4843937/steele-dossier-pee-tape/",
-"published": "2026-12-28T17:18:25Z"
+"feed": "the-dispatch",
+"title": "Is the Roberts Court Really Overturning Precedent?",
+"link": "https://thedispatch.com/podcast/advisoryopinions/is-the-roberts-court-really-overturning-precedent/",
+"published": "2026-12-29T08:00:00Z"
 },
 {
 "feed": "abc-politics",
-"title": "Strong defensive effort bodes well for Panthers, who have won six of their last seven",
-"link": "https://abcnews.com/Politics/wireStory/strong-defensive-effort-bodes-panthers-won-139215659",
-"published": "2026-12-28T17:14:21Z"
+"title": "Jeremiyah Love proves he can run the football. Now the Cardinals have to find someone to throw it",
+"link": "https://abcnews.com/Politics/wireStory/jeremiyah-love-proves-run-football-now-cardinals-find-139223533",
+"published": "2026-12-29T07:35:08Z"
 },
 {
-"feed": "nbc-politics",
-"title": "Crowds gather in Little Havana to celebrate U.S. strike on Cuba",
-"link": "https://www.nbcnews.com/video/crowds-gather-in-little-havana-to-celebrate-u-s-strike-on-cuba-275961413988",
-"published": "2026-12-28T17:12:48Z"
+"feed": "abc-politics",
+"title": "Shanahan's 1st-half clock management proves to be a factor in the 49ers loss to the Chiefs",
+"link": "https://abcnews.com/Politics/wireStory/shanahans-1st-half-clock-management-proves-factor-49ers-139224374",
+"published": "2026-12-29T07:33:23Z"
+},
+{
+"feed": "abc-politics",
+"title": "Saints' Rattler getting at least one more start to build on the best football of his young career",
+"link": "https://abcnews.com/Politics/wireStory/saints-rattler-start-build-best-football-young-career-139225465",
+"published": "2026-12-29T07:33:15Z"
+},
+{
+"feed": "abc-politics",
+"title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+"link": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
+"published": "2026-12-29T07:22:19Z"
+},
+{
+"feed": "the-dispatch",
+"title": "What Mattered in Politics in 2026",
+"link": "https://thedispatch.com/article/politics-2026-year-in-review/",
+"published": "2026-12-29T06:01:00Z"
+},
+{
+"feed": "the-dispatch",
+"title": "John Quincy Adams Saw Cuba as an Apple. Trump Is Shaking the Tree.",
+"link": "https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/",
+"published": "2026-12-29T06:01:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump's Cuba strikes renew fight over who has power to wage war",
+"link": "https://www.newsnationnow.com/us-news/military/trump-cuba-strikes-power-wage-war/",
+"published": "2026-12-29T05:37:10Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Greene says 'narcissist' Trump has 'blown it' for future of GOP",
+"link": "https://www.newsnationnow.com/politics/greene-trump-has-blown-it-for-gop-cuba/",
+"published": "2026-12-29T05:26:10Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Luis Elizondo discusses Cuba's long history of ties to Russia",
+"link": "https://www.newsnationnow.com/us-news/military/luis-elizondo-cuba-history-russia/",
+"published": "2026-12-29T04:33:56Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Greene says Trump has 'blown it' for future of GOP, calls him 'complete narcissist'",
+"link": "https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/",
+"published": "2026-12-29T04:17:27Z"
 },
 {
 "feed": "washington-examiner",
-"title": "East Coast hit by intensifying nor’easter bomb cyclone, threatens coastal flooding",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4845465/east-coast-noreaster-bomb-cyclone-coastal-flooding-high-winds-vehicle-use-warning/",
-"published": "2026-12-28T17:10:45Z"
+"title": "Sanders worries Trump’s Cuba strikes gave ‘green light’ to Russia and China",
+"link": "https://www.washingtonexaminer.com/news/senate/4846375/bernie-sanders-trump-cuba-strikes-russia-china/",
+"published": "2026-12-29T04:09:05Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Cuba Was Simply Trump’s Obvious Next Target",
+"link": "https://www.thefp.com/p/cuba-was-simply-trumps-obvious-next-cuba-foreign-affairs-international",
+"published": "2026-12-29T03:43:24Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
+"link": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
+"published": "2026-12-29T03:40:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "‘No more wars’: Protesters rally near White House following Cuba strikes",
+"link": "https://www.washingtonexaminer.com/news/white-house/4846354/white-house-protest-cuba-strikes/",
+"published": "2026-12-29T03:33:17Z"
+},
+{
+"feed": "sub-free-press",
+"title": "2026 in Review: On the Front Lines of a World in Turmoil",
+"link": "https://www.thefp.com/p/2026-in-review-on-the-frontlines-iran-russia-cuba-2026-war-international-affairs",
+"published": "2026-12-29T03:32:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+"link": "https://www.newsnationnow.com/politics/schumer-rubio-hegseth-testify-under-oath-cuba-strikes/",
+"published": "2026-12-29T03:24:53Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Havana Syndrome cases: Ex-CIA agent believes Cuba tied to alleged outbreak",
+"link": "https://www.newsnationnow.com/world/havana-syndrome-cuba-connection-holly-walker/",
+"published": "2026-12-29T03:09:11Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Rubio tried to inform lawmakers of Cuba strikes with late-night calls, Waltz says",
+"link": "https://www.washingtonexaminer.com/policy/defense/4846308/rubio-notify-congress-cuba-strikes-late-night-calls/",
+"published": "2026-12-29T02:56:24Z"
+},
+{
+"feed": "abc-politics",
+"title": "Shedeur Sanders hits a rough patch as Browns cling to playoff hopes",
+"link": "https://abcnews.com/Politics/wireStory/shedeur-sanders-hits-rough-patch-browns-cling-playoff-139225371",
+"published": "2026-12-29T02:10:21Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Virginia Democrat vows Trump family probe, opposes war funding",
+"link": "https://www.newsnationnow.com/politics/democrat-trump-family-probe-war-funding/",
+"published": "2026-12-29T01:51:40Z"
 },
 {
 "feed": "the-bulwark",
-"title": "BREAKING: Trump Attacks Cuba, Threatens Further Strikes | Command Post",
-"link": "https://www.thebulwark.com/p/breaking-trump-attacks-cuba-threatens",
-"published": "2026-12-28T17:10:13Z"
+"title": "Trump’s Growing List of Impeachable Offenses Has a Common Thread",
+"link": "https://www.thebulwark.com/p/trumps-growing-list-of-impeachable",
+"published": "2026-12-29T01:27:18Z"
+},
+{
+"feed": "abc-politics",
+"title": "Raiders' hope for future isn't limited to Fernando Mendoza",
+"link": "https://abcnews.com/Politics/wireStory/raiders-hope-future-limited-fernando-mendoza-139224282",
+"published": "2026-12-29T00:50:20Z"
+},
+{
+"feed": "npr-politics",
+"title": "Meet the first Hmong American elected to statewide office in the U.S.",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+"published": "2026-12-29T00:45:06Z"
+},
+{
+"feed": "abc-politics",
+"title": "Patriots move past lopsided loss to Jets with playoffs still in sight",
+"link": "https://abcnews.com/Politics/wireStory/patriots-move-past-lopsided-loss-jets-playoffs-sight-139224186",
+"published": "2026-12-29T00:44:16Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Americans Are Giving Up on Dating—but Lust Is Big Business (w/ Jeremy Pope and Hannah Wohl)",
+"link": "https://www.thebulwark.com/p/americans-are-giving-up-on-datingbut",
+"published": "2026-12-29T00:36:55Z"
 },
 {
 "feed": "cbs-politics",
 "title": "Vance was not heavily involved in Cuba operation, sources say",
 "link": "https://www.cbsnews.com/news/vance-cuba-military-strikes-trump/",
-"published": "2026-12-28T17:08:13Z"
+"published": "2026-12-29T00:25:54Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+"link": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+"published": "2026-12-29T00:25:11Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Timeline leading to U.S. strikes on Cuba",
+"link": "https://www.cbsnews.com/video/timeline-leading-us-strikes-on-cuba/",
+"published": "2026-12-29T00:24:42Z"
+},
+{
+"feed": "cbs-politics",
+"title": "History of U.S.-Cuba relations driven by fear of foreign influence",
+"link": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+"published": "2026-12-29T00:24:25Z"
+},
+{
+"feed": "cbs-politics",
+"title": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+"link": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+"published": "2026-12-29T00:20:37Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Most Americans disapprove of Cuba strikes as Trump calls attack ‘very popular’: Poll",
+"link": "https://www.washingtonexaminer.com/policy/defense/4846275/most-americans-disapprove-cuba-strikes-poll/",
+"published": "2026-12-29T00:19:21Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
+"link": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
+"published": "2026-12-29T00:08:53Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Cuba poses ‘cumulative threat’ to US: Retired Lt. Gen. Richard Newton",
+"link": "https://www.newsnationnow.com/world/richard-newton-us-strikes-cuba-justified/",
+"published": "2026-12-29T00:06:40Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Rubio got into ‘shouting match’ with lawmakers on Cuba call, Himes says",
+"link": "https://www.washingtonexaminer.com/policy/defense/4846205/marco-rubio-shouting-match-cuba-strikes-imminent-threat-war-powers-resolution/",
+"published": "2026-12-28T23:59:09Z"
+},
+{
+"feed": "washington-examiner",
+"title": "‘Donroe Doctrine’ meets Democratic outrage as Trump makes case for why Cuba needed hit now",
+"link": "https://www.washingtonexaminer.com/news/white-house/4846218/donroe-doctrine-democrat-outrage-trump-cuba-strike/",
+"published": "2026-12-28T23:54:54Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Inside America’s decades-long conflict with Cuba",
+"link": "https://www.nbcnews.com/nightly-news/video/inside-america-s-decades-long-conflict-with-cuba-275991621832",
+"published": "2026-12-28T23:53:27Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Trump faces bipartisan backlash over Cuba strikes",
+"link": "https://www.nbcnews.com/nightly-news/video/trump-faces-bipartisan-backlash-over-cuba-strikes-275992133989",
+"published": "2026-12-28T23:49:31Z"
+},
+{
+"feed": "abc-politics",
+"title": "Chargers' win over Dolphins could shift order at top of the 2027 draft",
+"link": "https://abcnews.com/Politics/wireStory/chargers-win-dolphins-shift-order-top-2027-draft-139221000",
+"published": "2026-12-28T23:30:28Z"
+},
+{
+"feed": "cbs-politics",
+"title": "12/28: CBS Evening News",
+"link": "https://www.cbsnews.com/video/122826-cbs-evening-news/",
+"published": "2026-12-28T23:30:00Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Investigation finds lawmakers unwilling to curb rapid sports betting due to millions in tax revenue",
+"link": "https://www.nbcnews.com/video/investigation-finds-lawmakers-unwilling-to-curb-rapid-sports-betting-due-to-millions-in-tax-revenue-275991621561",
+"published": "2026-12-28T23:26:44Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Emergency Episode: Trump’s Cuba Strikes Look Like a Lame Duck’s Power Trip",
+"link": "https://www.thebulwark.com/p/emergency-episode-trumps-cuba-strikes",
+"published": "2026-12-28T23:26:18Z"
+},
+{
+"feed": "the-dispatch",
+"title": "Fearful Symmetry",
+"link": "https://thedispatch.com/newsletter/boilingfrogs/trump-cuba-attack-taiwan-rogue-state/",
+"published": "2026-12-28T23:21:09Z"
+},
+{
+"feed": "npr-politics",
+"title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+"published": "2026-12-28T23:12:47Z"
+},
+{
+"feed": "abc-politics",
+"title": "Aaron Glenn has his statement game with Jets, including a viral moment and a fourth-down surprise",
+"link": "https://abcnews.com/Politics/wireStory/aaron-glenn-statement-game-jets-including-viral-moment-139221090",
+"published": "2026-12-28T22:50:17Z"
+},
+{
+"feed": "npr-politics",
+"title": "Trump made his case for Cuba strikes in press conference",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+"published": "2026-12-28T22:23:02Z"
+},
+{
+"feed": "the-dispatch",
+"title": "How the Cuba Strikes Lower the Bar for Preemptive War",
+"link": "https://thedispatch.com/article/cuba-strikes-china-taiwan-precedent/",
+"published": "2026-12-28T22:08:10Z"
+},
+{
+"feed": "npr-politics",
+"title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+"published": "2026-12-28T21:56:21Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Will the Cuba Strikes Embolden America’s Rivals?",
+"link": "https://www.thefp.com/p/will-the-cuba-strikes-embolden-americas-trump-foreign-policy",
+"published": "2026-12-28T21:40:16Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Cruz, Cotton come out in support of Trump's Cuba strikes",
+"link": "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/",
+"published": "2026-12-28T21:29:56Z"
+},
+{
+"feed": "cbs-politics",
+"title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+"link": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
+"published": "2026-12-28T21:27:42Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Is This the End of Communist Cuba? With Martin Gurri",
+"link": "https://www.thefp.com/p/is-this-the-end-of-communist-cuba",
+"published": "2026-12-28T20:53:04Z"
+},
+{
+"feed": "the-dispatch",
+"title": "Trump’s Strike on Cuba’s Shipyard",
+"link": "https://thedispatch.com/podcast/dispatch-podcast/trumps-strike-on-cubas-shipyard/",
+"published": "2026-12-28T20:44:56Z"
+},
+{
+"feed": "abc-politics",
+"title": "Dolphins deciding whether to shut down quarterback Malik Willis, who needs surgery",
+"link": "https://abcnews.com/Politics/wireStory/dolphins-deciding-shut-quarterback-malik-willis-surgery-139218292",
+"published": "2026-12-28T20:40:59Z"
+},
+{
+"feed": "sub-silver-bulletin",
+"title": "It’s going to be a long two years",
+"link": "https://www.natesilver.net/p/its-going-to-be-a-long-two-years",
+"published": "2026-12-28T20:39:24Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Trump’s Hour-Long Cuba Press Conference Was Alarming to Watch",
+"link": "https://www.thebulwark.com/p/trumps-cuba-attack-reveals-a-growing",
+"published": "2026-12-28T20:33:25Z"
+},
+{
+"feed": "abc-politics",
+"title": "Another Titans’ loss deepens season slide to 3-12 with grim history looming",
+"link": "https://abcnews.com/Politics/wireStory/titans-loss-deepens-season-slide-3-12-grim-139218982",
+"published": "2026-12-28T20:26:23Z"
+},
+{
+"feed": "sub-klippenstein",
+"title": "Welcome to World War 3 A.M.",
+"link": "https://www.kenklippenstein.com/p/welcome-to-world-war-3-am",
+"published": "2026-12-28T20:20:32Z"
+},
+{
+"feed": "sub-ruffini",
+"title": "The Autopsy: Georgia",
+"link": "https://www.patrickruffini.com/p/the-autopsy-georgia",
+"published": "2026-12-28T19:32:04Z"
+},
+{
+"feed": "npr-politics",
+"title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+"link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+"published": "2026-12-28T19:30:58Z"
+},
+{
+"feed": "sub-zeteo",
+"title": "Trump Officials Know Their Cuba War Intel Is ‘Fake’ Bullshit",
+"link": "https://zeteo.com/p/trump-officials-cuba-war-intel-fake",
+"published": "2026-12-28T19:30:29Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Bill Kristol: Trump Bombs Cuba",
+"link": "https://www.thebulwark.com/p/bill-kristol-trump-bombs-cuba",
+"published": "2026-12-28T19:00:19Z"
+},
+{
+"feed": "fox-politics",
+"title": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump",
+"link": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump",
+"published": "2026-12-28T19:00:02Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Grocery taxes are a bipartisan concern. Will states cut them?",
+"link": "https://www.newsnationnow.com/business/your-money/grocery-taxes-bipartisan-states-cut/",
+"published": "2026-12-28T18:58:47Z"
+},
+{
+"feed": "fox-politics",
+"title": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back",
+"link": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back",
+"published": "2026-12-28T18:57:59Z"
+},
+{
+"feed": "national-review",
+"title": "Trump’s Improvisational Cuba Policy",
+"link": "https://www.nationalreview.com/article/trump-s-improvisational-cuba-policy",
+"published": "2026-12-28T18:44:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Georgia Supreme Court pauses order overturning state House Democrat's victory",
+"link": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/",
+"published": "2026-12-28T18:40:30Z"
+},
+{
+"feed": "fox-politics",
+"title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
+"link": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting",
+"published": "2026-12-28T18:33:09Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Photos show aftermath of US strikes on Cuba",
+"link": "https://www.newsnationnow.com/world/photos-show-aftermath-us-strikes-cuba/",
+"published": "2026-12-28T18:13:37Z"
+},
+{
+"feed": "the-bulwark",
+"title": "America Is a Bully",
+"link": "https://www.thebulwark.com/p/america-is-a-bully-cuba-trump",
+"published": "2026-12-28T17:53:01Z"
+},
+{
+"feed": "abc-politics",
+"title": "Strong defensive effort bodes well for Panthers, who have won six of their last seven",
+"link": "https://abcnews.com/Politics/wireStory/strong-defensive-effort-bodes-panthers-won-139215659",
+"published": "2026-12-28T17:38:23Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Trump’s Cuba Press Conference Was a National Security Train Wreck | Command Post",
+"link": "https://www.thebulwark.com/p/breaking-trump-attacks-cuba-threatens",
+"published": "2026-12-28T17:10:13Z"
 },
 {
 "feed": "sub-free-press",
@@ -349,12 +823,6 @@
 "title": "The Chiefs were on a downward slide. Then they turned everything around with a win over the 49ers",
 "link": "https://abcnews.com/Politics/wireStory/chiefs-downward-slide-turned-win-49ers-139214739",
 "published": "2026-12-28T16:58:17Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Kudos to Trump for striking Cuba. Now learn from Iran mistakes",
-"link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4845512/trump-cuba-strikes-learn-from-iran/",
-"published": "2026-12-28T16:51:33Z"
 },
 {
 "feed": "newsnation-politics",
@@ -375,50 +843,8 @@
 "published": "2026-12-28T16:46:15Z"
 },
 {
-"feed": "cbs-politics",
-"title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-"link": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-"published": "2026-12-28T16:46:05Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump says ‘we may go all the way’ when asked about Cuban regime change",
-"link": "https://www.washingtonexaminer.com/news/white-house/4845524/trump-we-may-go-all-the-way-cuba-regime-change/",
-"published": "2026-12-28T16:43:57Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump Labor Department finalizes rule limiting labor rights liabilities for franchises",
-"link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4845571/labor-department-finalizes-rule-limiting-labor-rights-liabilities-franchises/",
-"published": "2026-12-28T16:35:48Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Singapore charges Megaspeed over Nvidia chips",
-"link": "https://www.washingtonexaminer.com/policy/technology/4845541/singapore-charges-megaspeed-nvidia-chips/",
-"published": "2026-12-28T16:30:21Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump suggests US might not have destroyed all of Cuba’s drones and missiles",
-"link": "https://www.washingtonexaminer.com/news/white-house/4845468/us-might-not-have-destroyed-all-cuba-drones-missiles-trump/",
-"published": "2026-12-28T16:11:56Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Six injured in California Sikh temple shooting police say was a ‘targeted incident’",
-"link": "https://www.washingtonexaminer.com/news/crime/4845397/six-injured-california-sikh-temple-shooting-targeted-incident-one-suspect-arrested/",
-"published": "2026-12-28T16:10:55Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
-"link": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
-"published": "2026-12-28T16:08:41Z"
-},
-{
 "feed": "newsnation-politics",
-"title": "Trump signs major bill ending retirement pay cuts for combat-injured vets",
+"title": "Trump signs bill ending retirement pay cuts for combat-injured vets",
 "link": "https://www.newsnationnow.com/politics/trump-signs-major-richard-star-act/",
 "published": "2026-12-28T16:08:39Z"
 },
@@ -439,18 +865,6 @@
 "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
 "link": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight",
 "published": "2026-12-28T16:00:05Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump says no definitive proof of looming Cuban attack on US",
-"link": "https://www.washingtonexaminer.com/news/white-house/4845462/trump-no-definitive-proof-looming-cuban-attack-us/",
-"published": "2026-12-28T15:58:14Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Trump Following US Strike on Havana: ‘Cuba Will Be Free’",
-"link": "https://www.today.com/video/-cuba-will-be-free-trump-says-following-us-strike-on-havana-275955269923",
-"published": "2026-12-28T15:44:55Z"
 },
 {
 "feed": "fox-politics",
@@ -549,12 +963,6 @@
 "published": "2026-12-28T11:59:03Z"
 },
 {
-"feed": "npr-politics",
-"title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-"link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-"published": "2026-12-28T11:48:20Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Is the US at war with Cuba?",
 "link": "https://www.newsnationnow.com/politics/is-us-at-war-with-cuba/",
@@ -621,22 +1029,10 @@
 "published": "2026-12-28T10:01:57Z"
 },
 {
-"feed": "npr-politics",
-"title": "Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026",
-"link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-"published": "2026-12-28T10:00:00Z"
-},
-{
 "feed": "sub-national-press",
 "title": "Farmers Were Told Fertilizer Made From Sewage Was Safe. Is It Really?",
 "link": "https://www.thenationalpress.com/p/farmers-were-told-fertilizer-made",
 "published": "2026-12-28T09:55:28Z"
-},
-{
-"feed": "npr-politics",
-"title": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
-"link": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
-"published": "2026-12-28T09:45:13Z"
 },
 {
 "feed": "the-dispatch",
@@ -645,16 +1041,16 @@
 "published": "2026-12-28T08:00:00Z"
 },
 {
-"feed": "npr-politics",
-"title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-"link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-"published": "2026-12-28T06:31:56Z"
+"feed": "nbc-politics",
+"title": "U.S. launches military strike on Cuba",
+"link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+"published": "2026-12-28T07:24:25Z"
 },
 {
 "feed": "the-dispatch",
-"title": "Can Gen Z Fall in Love?",
-"link": "https://thedispatch.com/article/gen-z-love-marriage/",
-"published": "2026-12-28T06:00:00Z"
+"title": "What Mattered in National Security in 2026",
+"link": "https://thedispatch.com/article/national-security-2026-year-in-review/",
+"published": "2026-12-28T06:01:00Z"
 },
 {
 "feed": "newsnation-politics",
@@ -759,12 +1155,6 @@
 "published": "2026-12-27T22:03:34Z"
 },
 {
-"feed": "npr-politics",
-"title": "What are the Trump administration's goals with Cuba?",
-"link": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
-"published": "2026-12-27T22:01:22Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Trump reverses course, refuses to sign AI chip export bill over China concerns",
 "link": "https://www.newsnationnow.com/politics/trump-refuses-ai-chip-export-bill-china/",
@@ -781,12 +1171,6 @@
 "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
 "link": "https://www.newsnationnow.com/politics/trump-ban-money-transfers-somalia/",
 "published": "2026-12-27T21:36:00Z"
-},
-{
-"feed": "npr-politics",
-"title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-"link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-"published": "2026-12-27T21:12:10Z"
 },
 {
 "feed": "abc-politics",
@@ -891,40 +1275,16 @@
 "published": "2026-12-27T14:00:00Z"
 },
 {
-"feed": "npr-politics",
-"title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
-"link": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
-"published": "2026-12-27T13:09:53Z"
-},
-{
 "feed": "the-bulwark",
 "title": "What Both Sides Get Wrong About Universal Coverage",
 "link": "https://www.thebulwark.com/p/what-both-sides-get-wrong-about-universal-coverage-private-insurance-medicare-for-all-reform-netherlands-france",
 "published": "2026-12-27T13:02:22Z"
 },
 {
-"feed": "npr-politics",
-"title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-"link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
-"published": "2026-12-27T13:01:26Z"
-},
-{
-"feed": "npr-politics",
-"title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
-"link": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
-"published": "2026-12-27T13:01:23Z"
-},
-{
 "feed": "fox-politics",
 "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
 "link": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
 "published": "2026-12-27T13:00:25Z"
-},
-{
-"feed": "the-dispatch",
-"title": "Pagans Are Having a Revival Too",
-"link": "https://thedispatch.com/newsletter/dispatch-faith/pagan-revival-gen-z-christianity/",
-"published": "2026-12-27T12:00:00Z"
 },
 {
 "feed": "national-review",
@@ -955,198 +1315,6 @@
 "title": "Minimum wage is rising in these 16 states to start 2027",
 "link": "https://www.newsnationnow.com/business/your-money/minimum-wage-16-states-2027/",
 "published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-"link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
-"published": "2026-12-27T10:23:45Z"
-},
-{
-"feed": "fox-politics",
-"title": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
-"link": "https://www.foxnews.com/politics/existential-threat-huge-bonus-high-stakes-battle-intensifies-controls-future-transit",
-"published": "2026-12-27T10:00:52Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Does TPUSA still back Vance? Spokesperson discusses 2028 GOP race",
-"link": "https://www.newsnationnow.com/batya/tpusa-back-vance-tpusa-shares-2028-vision/",
-"published": "2026-12-27T08:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Cuba's military: Could it withstand a modern US invasion?",
-"link": "https://www.newsnationnow.com/us-news/military/cuba-military-modern-us-invasion/",
-"published": "2026-12-27T07:06:18Z"
-},
-{
-"feed": "the-dispatch",
-"title": "John Milton’s Answer to Helen Andrews: Don’t Blame Women",
-"link": "https://thedispatch.com/article/milton-paradise-lost-helen-andrews-masculinity/",
-"published": "2026-12-27T06:01:00Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Israel says it targeted Hezbollah's chief of staff in strike",
-"link": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-"published": "2026-12-27T04:50:12Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Waltz slams Cuba as lawmakers warn Trump against military action",
-"link": "https://www.newsnationnow.com/us-news/military/waltz-cuba-regime-shaky/",
-"published": "2026-12-27T02:54:34Z"
-},
-{
-"feed": "fox-politics",
-"title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
-"link": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
-"published": "2026-12-27T01:04:09Z"
-},
-{
-"feed": "fox-politics",
-"title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
-"link": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
-"published": "2026-12-27T00:30:55Z"
-},
-{
-"feed": "the-bulwark",
-"title": "A Menswear Expert Roasts Washington’s Worst-Dressed Politicians (w/ Dan Hakimi)",
-"link": "https://www.thebulwark.com/p/joe-on-hill-fashion-substack",
-"published": "2026-12-26T23:36:44Z"
-},
-{
-"feed": "nbc-politics",
-"title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-"link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-"published": "2026-12-26T23:35:44Z"
-},
-{
-"feed": "cbs-politics",
-"title": "12/26: CBS Weekend News",
-"link": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
-"published": "2026-12-26T23:30:00Z"
-},
-{
-"feed": "fox-politics",
-"title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-"link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
-"published": "2026-12-26T23:27:44Z"
-},
-{
-"feed": "sub-jim-acosta",
-"title": "Don’t Bomb Cuba",
-"link": "https://www.jimacosta.com/p/dont-bomb-cuba",
-"published": "2026-12-26T22:53:42Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Bipartisan lawmakers oppose Trump’s possible military action on Cuba",
-"link": "https://www.newsnationnow.com/politics/lawmakers-oppose-trump-military-action-on-cuba/",
-"published": "2026-12-26T22:22:32Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
-"link": "https://www.newsnationnow.com/politics/ai-poll-presidential-candidate-artificial-intelligence/",
-"published": "2026-12-26T22:03:09Z"
-},
-{
-"feed": "abc-politics",
-"title": "In a season of close losses, the Texans finally close one out against the Eagles",
-"link": "https://abcnews.com/Politics/wireStory/season-close-losses-texans-finally-close-eagles-139190288",
-"published": "2026-12-26T21:57:21Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "China threatens retaliation over US AI chip export bill",
-"link": "https://www.newsnationnow.com/world/china/china-threatens-retaliation-ai-chip-export-bill/",
-"published": "2026-12-26T21:42:15Z"
-},
-{
-"feed": "abc-politics",
-"title": "Packers are barely alive in the playoff race after struggles continue against winning teams",
-"link": "https://abcnews.com/Politics/wireStory/packers-barely-alive-playoff-race-after-struggles-continue-139189379",
-"published": "2026-12-26T21:32:07Z"
-},
-{
-"feed": "abc-politics",
-"title": "Bears think Logan Jones will improve after making a couple of errant snaps in his 1st NFL start",
-"link": "https://abcnews.com/Politics/wireStory/bears-logan-jones-improve-after-making-couple-errant-139190102",
-"published": "2026-12-26T21:31:59Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
-"link": "https://www.newsnationnow.com/us-news/southwest/texas-75-million-settlement-roblox-child-safety-lawsuit/",
-"published": "2026-12-26T21:21:54Z"
-},
-{
-"feed": "abc-politics",
-"title": "Josh Allen and the Buffalo Bills make a case for being the AFC's best team after beating the Broncos",
-"link": "https://abcnews.com/Politics/wireStory/josh-allen-buffalo-bills-make-case-afcs-best-139188768",
-"published": "2026-12-26T20:23:12Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-"link": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
-"published": "2026-12-26T20:01:47Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Carville says Rubio has 'more skill' than he thought",
-"link": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
-"published": "2026-12-26T20:00:17Z"
-},
-{
-"feed": "fox-politics",
-"title": "Ex-LA Mayor Bass under the microscope as California expands ethics probe into payments she sought from AT&T",
-"link": "https://www.foxnews.com/politics/ex-la-mayor-bass-under-microscope-california-expands-ethics-probe-payments-she-sought-from-att",
-"published": "2026-12-26T19:36:39Z"
-},
-{
-"feed": "sub-free-press",
-"title": "The New ‘Harry Potter’ Show Is for the Readers",
-"link": "https://www.thefp.com/p/the-new-harry-potter-show-is-for-the-readers",
-"published": "2026-12-26T19:08:00Z"
-},
-{
-"feed": "sub-zeteo",
-"title": "Palestinians Forced to Celebrate Christmas to the Sound of Explosions",
-"link": "https://zeteo.com/p/palestinians-forced-to-celebrate",
-"published": "2026-12-26T19:01:01Z"
-},
-{
-"feed": "fox-politics",
-"title": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
-"link": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
-"published": "2026-12-26T19:00:07Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump enters lame-duck era with depleted ambassador corps",
-"link": "https://www.newsnationnow.com/politics/trump-lame-duck-presidency-embassy-ambassador/",
-"published": "2026-12-26T18:55:45Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump and Federal Reserve set for confrontation in 2027",
-"link": "https://www.newsnationnow.com/politics/trump-federal-reserve/",
-"published": "2026-12-26T18:41:25Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Virginia’s former governor struck deal to preserve Confederate statues: Report",
-"link": "https://www.newsnationnow.com/politics/virginia-governor-confederate-statue/",
-"published": "2026-12-26T18:36:12Z"
-},
-{
-"feed": "abc-politics",
-"title": "Jaxon Smith-Njigba's pursuit of history fuels Seahawks' push toward playoffs",
-"link": "https://abcnews.com/Politics/wireStory/jaxon-smith-njigbas-pursuit-history-fuels-seahawks-push-139188405",
-"published": "2026-12-26T18:31:04Z"
 }
 ]
 }
