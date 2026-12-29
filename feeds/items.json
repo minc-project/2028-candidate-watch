@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-29T16:59:43Z",
+"asOf": "2026-12-29T17:50:46Z",
 "hours": 48,
 "feeds": [
 {
@@ -29,8 +29,8 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 23,
-"newest": "2026-12-29T15:45:54Z"
+"items": 24,
+"newest": "2026-12-29T17:24:38Z"
 },
 {
 "id": "free-beacon",
@@ -59,8 +59,8 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 6,
-"newest": "2026-12-29T13:19:14Z"
+"items": 7,
+"newest": "2026-12-29T17:26:06Z"
 },
 {
 "id": "newsnation-politics",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 28,
-"newest": "2026-12-29T15:59:11Z"
+"items": 30,
+"newest": "2026-12-29T17:44:13Z"
 },
 {
 "id": "npr-politics",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 14,
-"newest": "2026-12-29T15:48:20Z"
+"items": 16,
+"newest": "2026-12-29T17:35:57Z"
 },
 {
 "id": "the-dispatch",
@@ -280,10 +280,64 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-29T16:52:06Z"
+"newest": "2026-12-29T17:34:02Z"
 }
 ],
 "items": [
+{
+"feed": "newsnation-politics",
+"title": "Ex-Venezuelan President Nicolás Maduro could face new charges: Trump",
+"link": "https://www.newsnationnow.com/world/venezuelan-maduro-charges-trump/",
+"published": "2026-12-29T17:44:13Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Screw It. Impeach Him.",
+"link": "https://www.thebulwark.com/p/screw-it-impeach-him-trump",
+"published": "2026-12-29T17:35:57Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Fidel Castro’s exiled daughter supports US strikes on Cuba",
+"link": "https://www.washingtonexaminer.com/news/world/4846708/alina-fernandez-us-strikes-cuba/",
+"published": "2026-12-29T17:34:02Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
+"link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
+"published": "2026-12-29T17:26:06Z"
+},
+{
+"feed": "fox-politics",
+"title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+"link": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
+"published": "2026-12-29T17:24:38Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Incoming House Armed Services chair sees 'no justification' for Cuba strikes",
+"link": "https://www.newsnationnow.com/politics/adam-smith-armed-services-chair-cuba/",
+"published": "2026-12-29T17:17:54Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Trump Is the Real Imminent Threat | Morning Shots",
+"link": "https://www.thebulwark.com/p/trump-is-the-real-imminent-threat",
+"published": "2026-12-29T17:04:14Z"
+},
+{
+"feed": "nbc-politics",
+"title": "U.N. Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations",
+"link": "https://www.nbcnews.com/video/u-n-ambassador-mike-waltz-addresses-cuba-strike-in-remarks-to-united-nations-276038725991",
+"published": "2026-12-29T17:02:54Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Massachusetts welcomes school choice",
+"link": "https://www.washingtonexaminer.com/restoring-america/community-family/4846659/maura-healey-massachusetts-welcomes-school-choice/",
+"published": "2026-12-29T17:00:00Z"
+},
 {
 "feed": "cbs-politics",
 "title": "U.N. Security Council holds emergency meeting today after Cuba strikes",
@@ -334,14 +388,14 @@
 },
 {
 "feed": "washington-examiner",
-"title": "Follow the money before it leaves the country",
-"link": "https://www.washingtonexaminer.com/restoring-america/fairness-justice/4845652/trump-somalia-remittance-ban/",
+"title": "The hidden monopoly locking up America’s medical records",
+"link": "https://www.washingtonexaminer.com/op-eds/4845258/information-blocking-patient-records/",
 "published": "2026-12-29T16:00:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "The hidden monopoly locking up America’s medical records",
-"link": "https://www.washingtonexaminer.com/op-eds/4845258/information-blocking-patient-records/",
+"title": "Follow the money before it leaves the country",
+"link": "https://www.washingtonexaminer.com/restoring-america/fairness-justice/4845652/trump-somalia-remittance-ban/",
 "published": "2026-12-29T16:00:00Z"
 },
 {
@@ -393,22 +447,10 @@
 "published": "2026-12-29T15:42:01Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Raul Castro, 95, tells family to kill him if US moves to capture him on Cuban soil",
-"link": "https://www.washingtonexaminer.com/news/world/4846516/raul-castro-prefers-death-cuba-us-capture/",
-"published": "2026-12-29T15:38:44Z"
-},
-{
 "feed": "the-dispatch",
 "title": "Serious People Don’t Lie America Into War",
 "link": "https://thedispatch.com/article/rubio-cuba-strikes/",
 "published": "2026-12-29T15:34:10Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump ends 2026 with 33% approval rating",
-"link": "https://www.washingtonexaminer.com/news/white-house/4846503/trump-ends-2026-33-percent-job-approval-rating/",
-"published": "2026-12-29T15:24:06Z"
 },
 {
 "feed": "sub-zeteo",
@@ -469,12 +511,6 @@
 "title": "What is the Ultimate Goal of the United States’ Strike on Cuba?",
 "link": "https://www.today.com/video/what-is-the-ultimate-goal-of-the-united-states-strike-on-cuba-276018245566",
 "published": "2026-12-29T12:25:26Z"
-},
-{
-"feed": "nbc-politics",
-"title": "How Urgent Was the Threat of Cuban Drones to the United States?",
-"link": "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504",
-"published": "2026-12-29T12:20:26Z"
 },
 {
 "feed": "sub-free-press",
