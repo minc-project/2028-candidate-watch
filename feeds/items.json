@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-29T10:32:19Z",
+"asOf": "2026-12-29T11:31:32Z",
 "hours": 48,
 "feeds": [
 {
@@ -29,7 +29,7 @@
 "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
 "ok": true,
 "status": 200,
-"items": 23,
+"items": 24,
 "newest": "2026-12-29T10:00:44Z"
 },
 {
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 12,
-"newest": "2026-12-28T18:44:00Z"
+"items": 16,
+"newest": "2026-12-29T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -70,7 +70,7 @@
 "ok": true,
 "status": 200,
 "items": 24,
-"newest": "2026-12-29T09:50:50Z"
+"newest": "2026-12-29T10:33:19Z"
 },
 {
 "id": "npr-politics",
@@ -80,7 +80,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-29T10:00:00Z"
+"newest": "2026-12-29T11:20:54Z"
 },
 {
 "id": "sub-downballot",
@@ -260,7 +260,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-29T08:00:00Z"
+"newest": "2026-12-29T11:24:48Z"
 },
 {
 "id": "thehill-campaign",
@@ -269,8 +269,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 3,
-"newest": "2026-12-29T04:17:27Z"
+"items": 4,
+"newest": "2026-12-29T11:00:00Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,106 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-29T10:30:00Z"
+"newest": "2026-12-29T11:00:00Z"
 }
 ],
 "items": [
+{
+"feed": "the-dispatch",
+"title": "Trump’s Cuba Strike",
+"link": "https://thedispatch.com/newsletter/morning/trumps-cuba-strike/",
+"published": "2026-12-29T11:24:48Z"
+},
+{
+"feed": "npr-politics",
+"title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+"link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+"published": "2026-12-29T11:20:54Z"
+},
+{
+"feed": "national-review",
+"title": "Trump Kicks Cuba in the Shins",
+"link": "https://www.nationalreview.com/article/trump-kicks-cuba-in-the-shins",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Trump, Xi, and the Perils of ‘Head-of-State Diplomacy’",
+"link": "https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Market Exchange Helps to Civilize the Individual",
+"link": "https://www.nationalreview.com/article/market-exchange-helps-to-civilize-the-individual",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Trump’s Justification for Cuba Strikes Is a Throwback to JFK",
+"link": "https://www.nationalreview.com/article/trump-s-justification-for-cuba-strikes-is-a-throwback-to-jfk",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "What’s Happened in Cuba — and What Happens Next",
+"link": "https://www.nationalreview.com/article/what-s-happened-in-cuba-and-what-happens-next",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Lessons from Knitting",
+"link": "https://www.nationalreview.com/article/lessons-from-knitting",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "The Stunning Rise of Orthodox Christianity in America",
+"link": "https://www.nationalreview.com/article/the-stunning-rise-of-orthodox-christianity-in-america",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "From the Archive: Ernesto de la Fé and the Trial of Fidel Castro",
+"link": "https://www.nationalreview.com/articles/ernesto-de-la-f-and-trial-fidel-castro-john-leonard",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "8 key elections to watch ahead of 2028",
+"link": "https://thehill.com/homenews/campaign/6304682-eight-races-watch-2027/",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump’s Taiwan capitulation hands China the century",
+"link": "https://www.washingtonexaminer.com/in_focus/4845757/trump-taiwan-capitulation-hands-china-century/",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Cuba can be free. Who will own it?",
+"link": "https://www.washingtonexaminer.com/op-eds/4845713/cuba-privatization-regime-insiders/",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump’s Cuba strike complicates Rubio’s potential run for president in 2028",
+"link": "https://www.washingtonexaminer.com/policy/foreign-policy/4845473/trump-cuba-strike-rubio-2028/",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Five times the Trump administration leaned into pop culture memes in 2026",
+"link": "https://www.washingtonexaminer.com/news/white-house/4824525/five-trump-pop-culture-memes-2026/",
+"published": "2026-12-29T11:00:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Experts divided on Trump claims about Cuba's drones",
+"link": "https://www.newsnationnow.com/world/cuba-drones-experts-divided-threat-us-trump/",
+"published": "2026-12-29T10:33:19Z"
+},
 {
 "feed": "washington-examiner",
 "title": "Stop the moral relativism over Cuba strikes",
@@ -307,6 +403,12 @@
 "title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
 "link": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
 "published": "2026-12-29T10:00:44Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump's Havana strike lights fuse on war powers showdown",
+"link": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+"published": "2026-12-29T10:00:38Z"
 },
 {
 "feed": "fox-politics",
@@ -334,8 +436,8 @@
 },
 {
 "feed": "washington-examiner",
-"title": "The Cold War didn’t end",
-"link": "https://www.washingtonexaminer.com/op-eds/4845678/cold-war-never-ended-us-fight-communism/",
+"title": "Trump’s Cuba strikes offer early preview of 2028 Democratic primary",
+"link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4846120/trump-cuba-strike-preview-2028-democratic-primary/",
 "published": "2026-12-29T10:00:00Z"
 },
 {
@@ -346,8 +448,8 @@
 },
 {
 "feed": "washington-examiner",
-"title": "Trump’s Cuba strikes offer early preview of 2028 Democratic primary",
-"link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4846120/trump-cuba-strike-preview-2028-democratic-primary/",
+"title": "The Cold War didn’t end",
+"link": "https://www.washingtonexaminer.com/op-eds/4845678/cold-war-never-ended-us-fight-communism/",
 "published": "2026-12-29T10:00:00Z"
 },
 {
@@ -489,12 +591,6 @@
 "published": "2026-12-29T03:09:11Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Rubio tried to inform lawmakers of Cuba strikes with late-night calls, Waltz says",
-"link": "https://www.washingtonexaminer.com/policy/defense/4846308/rubio-notify-congress-cuba-strikes-late-night-calls/",
-"published": "2026-12-29T02:56:24Z"
-},
-{
 "feed": "abc-politics",
 "title": "Shedeur Sanders hits a rough patch as Browns cling to playoff hopes",
 "link": "https://abcnews.com/Politics/wireStory/shedeur-sanders-hits-rough-patch-browns-cling-playoff-139225371",
@@ -567,12 +663,6 @@
 "published": "2026-12-29T00:20:37Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Most Americans disapprove of Cuba strikes as Trump calls attack ‘very popular’: Poll",
-"link": "https://www.washingtonexaminer.com/policy/defense/4846275/most-americans-disapprove-cuba-strikes-poll/",
-"published": "2026-12-29T00:19:21Z"
-},
-{
 "feed": "cbs-politics",
 "title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
 "link": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
@@ -583,18 +673,6 @@
 "title": "Cuba poses ‘cumulative threat’ to US: Retired Lt. Gen. Richard Newton",
 "link": "https://www.newsnationnow.com/world/richard-newton-us-strikes-cuba-justified/",
 "published": "2026-12-29T00:06:40Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Rubio got into ‘shouting match’ with lawmakers on Cuba call, Himes says",
-"link": "https://www.washingtonexaminer.com/policy/defense/4846205/marco-rubio-shouting-match-cuba-strikes-imminent-threat-war-powers-resolution/",
-"published": "2026-12-28T23:59:09Z"
-},
-{
-"feed": "washington-examiner",
-"title": "‘Donroe Doctrine’ meets Democratic outrage as Trump makes case for why Cuba needed hit now",
-"link": "https://www.washingtonexaminer.com/news/white-house/4846218/donroe-doctrine-democrat-outrage-trump-cuba-strike/",
-"published": "2026-12-28T23:54:54Z"
 },
 {
 "feed": "nbc-politics",
@@ -891,12 +969,6 @@
 "published": "2026-12-28T15:09:48Z"
 },
 {
-"feed": "npr-politics",
-"title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-"link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-"published": "2026-12-28T15:00:24Z"
-},
-{
 "feed": "fox-politics",
 "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
 "link": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation",
@@ -1045,12 +1117,6 @@
 "title": "U.S. launches military strike on Cuba",
 "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
 "published": "2026-12-28T07:24:25Z"
-},
-{
-"feed": "the-dispatch",
-"title": "What Mattered in National Security in 2026",
-"link": "https://thedispatch.com/article/national-security-2026-year-in-review/",
-"published": "2026-12-28T06:01:00Z"
 },
 {
 "feed": "newsnation-politics",
@@ -1285,36 +1351,6 @@
 "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
 "link": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
 "published": "2026-12-27T13:00:25Z"
-},
-{
-"feed": "national-review",
-"title": "What’s on the Holiday Menu? Squabbling with a Side of Yams",
-"link": "https://www.nationalreview.com/article/what-s-on-the-holiday-menu-squabbling-with-a-side-of-yams",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Mitch McConnell’s Judicial Legacy",
-"link": "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Christmas Reminds Us that Family Is the Most Fundamental Human Experience",
-"link": "https://www.nationalreview.com/article/christmas-reminds-us-that-family-is-the-most-fundamental-human-experience",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "2026 in Books: The Year of the Conservative Woman",
-"link": "https://www.nationalreview.com/article/2026-in-books-the-year-of-the-conservative-woman",
-"published": "2026-12-27T11:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Minimum wage is rising in these 16 states to start 2027",
-"link": "https://www.newsnationnow.com/business/your-money/minimum-wage-16-states-2027/",
-"published": "2026-12-27T11:00:00Z"
 }
 ]
 }
