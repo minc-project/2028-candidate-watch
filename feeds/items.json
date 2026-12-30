@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-30T16:57:52Z",
+"asOf": "2026-12-30T17:50:05Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 16,
+"items": 14,
 "newest": "2026-12-30T11:14:21Z"
 },
 {
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-30T16:00:58Z"
+"newest": "2026-12-30T17:30:37Z"
 },
 {
 "id": "free-beacon",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 30,
-"newest": "2026-12-30T15:10:52Z"
+"items": 31,
+"newest": "2026-12-30T17:43:58Z"
 },
 {
 "id": "npr-politics",
@@ -99,7 +99,7 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 14,
+"items": 13,
 "newest": "2026-12-30T11:00:56Z"
 },
 {
@@ -250,7 +250,7 @@
 "ok": true,
 "status": 200,
 "items": 19,
-"newest": "2026-12-30T14:13:43Z"
+"newest": "2026-12-30T17:31:06Z"
 },
 {
 "id": "the-dispatch",
@@ -269,8 +269,8 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2026-12-29T19:39:24Z"
+"items": 8,
+"newest": "2026-12-30T17:29:26Z"
 },
 {
 "id": "washington-examiner",
@@ -280,10 +280,76 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-30T16:40:17Z"
+"newest": "2026-12-30T17:49:00Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "Detainees allege deplorable conditions at Indiana’s ‘Speedway Slammer’: Report",
+"link": "https://www.washingtonexaminer.com/policy/immigration/4847753/speedway-slammer-ice-indiana-state-prison-conditions-detainees/",
+"published": "2026-12-30T17:49:00Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "JFK assassination: The mob, Marilyn Monroe and other theories",
+"link": "https://www.newsnationnow.com/jesse-weber-live/who-killed-jfk-newsnation-special/",
+"published": "2026-12-30T17:43:58Z"
+},
+{
+"feed": "washington-examiner",
+"title": "We need more single-family homes, not just more apartments",
+"link": "https://www.washingtonexaminer.com/restoring-america/4847666/more-single-family-homes-not-just-apartments/",
+"published": "2026-12-30T17:41:40Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Pope Leo XIV urges ‘sincere and constructive dialogue’ after US strikes on Cuba",
+"link": "https://www.washingtonexaminer.com/news/4847830/pope-leo-xiv-urges-dialogue-after-us-strikes-cuba/",
+"published": "2026-12-30T17:36:47Z"
+},
+{
+"feed": "washington-examiner",
+"title": "DSA nonprofit revenue rose $3 million during 2025 resurgence",
+"link": "https://www.washingtonexaminer.com/news/investigations/4847738/dsa-nonprofit-revenue-rose-3-million-2025-resurgence/",
+"published": "2026-12-30T17:35:34Z"
+},
+{
+"feed": "the-bulwark",
+"title": "The Make-A-Wish Presidency",
+"link": "https://www.thebulwark.com/p/the-make-a-wish-presidency",
+"published": "2026-12-30T17:31:06Z"
+},
+{
+"feed": "fox-politics",
+"title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+"link": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+"published": "2026-12-30T17:30:37Z"
+},
+{
+"feed": "thehill-campaign",
+"title": "Carville calls on Democrats to launch Trump impeachment proceedings 'pronto'",
+"link": "https://thehill.com/the-120/6308300-democrats-plan-trump-impeachment/",
+"published": "2026-12-30T17:29:26Z"
+},
+{
+"feed": "washington-examiner",
+"title": "West Coast slammed by storms before New Year amid El Niño winter",
+"link": "https://www.washingtonexaminer.com/policy/infrastructure/4847801/west-coast-california-slammed-storms-new-years-holiday-el-nino/",
+"published": "2026-12-30T17:25:37Z"
+},
+{
+"feed": "washington-examiner",
+"title": "China made ‘progress on its military options’ for Taiwan reunification in 2025",
+"link": "https://www.washingtonexaminer.com/policy/defense/4847712/china-military-taiwan-reunification-2025/",
+"published": "2026-12-30T17:18:23Z"
+},
+{
+"feed": "washington-examiner",
+"title": "America’s Cuban spy problem",
+"link": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4847188/cuban-spies-us-government/",
+"published": "2026-12-30T17:00:00Z"
+},
 {
 "feed": "cbs-politics",
 "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
@@ -339,12 +405,6 @@
 "published": "2026-12-30T16:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "The customer who stole the code",
-"link": "https://www.washingtonexaminer.com/op-eds/4847065/ai-chip-export-controls-china/",
-"published": "2026-12-30T16:00:00Z"
-},
-{
 "feed": "fox-politics",
 "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
 "link": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
@@ -355,18 +415,6 @@
 "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
 "link": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
 "published": "2026-12-30T15:42:08Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump uses holidays as ‘cloak-and-dagger’ cover for Cuba, policing America’s backyard: Christian Datoc",
-"link": "https://www.washingtonexaminer.com/news/white-house/4847689/trump-uses-holidays-cloak-and-dagger-cover-cuba-christian-datoc/",
-"published": "2026-12-30T15:30:09Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Cuban insiders leaked weapons intelligence to US ahead of strike",
-"link": "https://www.washingtonexaminer.com/policy/national-security/4847643/cuba-insiders-leaked-weapon-intelligence-us/",
-"published": "2026-12-30T15:23:26Z"
 },
 {
 "feed": "fox-politics",
@@ -393,34 +441,10 @@
 "published": "2026-12-30T15:01:49Z"
 },
 {
-"feed": "washington-examiner",
-"title": "If there’s a Phase 2 in Cuba, let Congress vote on it",
-"link": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4847120/us-strikes-cuba-let-congress-vote/",
-"published": "2026-12-30T15:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump is building a route around Russia. Moscow’s spy chief praised the country that stayed out",
-"link": "https://www.washingtonexaminer.com/op-eds/4847147/georgia-china-relations-trump-route/",
-"published": "2026-12-30T15:00:00Z"
-},
-{
 "feed": "fox-politics",
 "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
 "link": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
 "published": "2026-12-30T14:54:01Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Socialist white people of DSA want Cuban people to suffer from communism",
-"link": "https://www.washingtonexaminer.com/opinion/4847561/socialists-dsa-want-cuban-people-to-suffer-communism/",
-"published": "2026-12-30T14:45:50Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump announces New Year’s Eve Russia-Ukraine prisoner swap after call with Putin",
-"link": "https://www.washingtonexaminer.com/news/white-house/4847636/trump-announces-new-years-eve-russia-ukraine-prisoner-swap-after-call-with-putin/",
-"published": "2026-12-30T14:44:43Z"
 },
 {
 "feed": "cbs-politics",
@@ -1257,12 +1281,6 @@
 "published": "2026-12-29T09:50:50Z"
 },
 {
-"feed": "fox-politics",
-"title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
-"link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
-"published": "2026-12-29T09:02:47Z"
-},
-{
 "feed": "abc-politics",
 "title": "Jeremiyah Love proves he can run the football. Now the Cardinals have to find someone to throw it",
 "link": "https://abcnews.com/Politics/wireStory/jeremiyah-love-proves-run-football-now-cardinals-find-139223533",
@@ -1537,30 +1555,6 @@
 "title": "America Is a Bully",
 "link": "https://www.thebulwark.com/p/america-is-a-bully-cuba-trump",
 "published": "2026-12-28T17:53:01Z"
-},
-{
-"feed": "abc-politics",
-"title": "Strong defensive effort bodes well for Panthers, who have won six of their last seven",
-"link": "https://abcnews.com/Politics/wireStory/strong-defensive-effort-bodes-panthers-won-139215659",
-"published": "2026-12-28T17:38:23Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Trump’s Cuba Press Conference Was a National Security Train Wreck | Command Post",
-"link": "https://www.thebulwark.com/p/breaking-trump-attacks-cuba-threatens",
-"published": "2026-12-28T17:10:13Z"
-},
-{
-"feed": "sub-free-press",
-"title": "How to Die Well",
-"link": "https://www.thefp.com/p/how-to-die-well",
-"published": "2026-12-28T17:01:56Z"
-},
-{
-"feed": "abc-politics",
-"title": "The Chiefs were on a downward slide. Then they turned everything around with a win over the 49ers",
-"link": "https://abcnews.com/Politics/wireStory/chiefs-downward-slide-turned-win-49ers-139214739",
-"published": "2026-12-28T16:58:17Z"
 }
 ]
 }
