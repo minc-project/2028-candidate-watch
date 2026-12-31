@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-31T16:59:08Z",
+"asOf": "2026-12-31T17:50:51Z",
 "hours": 48,
 "feeds": [
 {
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2026-12-31T16:36:26Z"
+"newest": "2026-12-31T17:26:05Z"
 },
 {
 "id": "free-beacon",
@@ -59,7 +59,7 @@
 "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
 "ok": true,
 "status": 200,
-"items": 9,
+"items": 8,
 "newest": "2026-12-31T12:43:36Z"
 },
 {
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 29,
-"newest": "2026-12-31T15:04:20Z"
+"items": 28,
+"newest": "2026-12-31T17:24:50Z"
 },
 {
 "id": "npr-politics",
@@ -80,7 +80,7 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-30T22:44:09Z"
+"newest": "2026-12-31T17:31:03Z"
 },
 {
 "id": "sub-downballot",
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 17,
+"items": 15,
 "newest": "2026-12-31T14:44:43Z"
 },
 {
@@ -280,10 +280,40 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2026-12-31T16:50:23Z"
+"newest": "2026-12-31T17:11:03Z"
 }
 ],
 "items": [
+{
+"feed": "npr-politics",
+"title": "2026 was the year that AI became impossible to ignore",
+"link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+"published": "2026-12-31T17:31:03Z"
+},
+{
+"feed": "fox-politics",
+"title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
+"link": "https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud",
+"published": "2026-12-31T17:26:05Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+"link": "https://www.newsnationnow.com/world/jd-vance-cuba-strikes/",
+"published": "2026-12-31T17:24:50Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Secret Service failures endangered Kamala Harris during Jan. 6, GOP-led committee report finds",
+"link": "https://www.washingtonexaminer.com/news/house/4848792/secret-service-failures-endangered-kamala-harris-january-6/",
+"published": "2026-12-31T17:11:03Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Three indications Trump is preparing to bomb Iran’s Pickaxe Mountain",
+"link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4848220/three-indications-trump-preparing-bomb-pickaxe-mountain-iran/",
+"published": "2026-12-31T17:04:10Z"
+},
 {
 "feed": "washington-examiner",
 "title": "Trump signs bill banning Chinese cars from US",
@@ -369,12 +399,6 @@
 "published": "2026-12-31T16:00:00Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Jordan is an exception in a troubled Middle East",
-"link": "https://www.washingtonexaminer.com/op-eds/4848299/christians-jordan-king-abdullah/",
-"published": "2026-12-31T16:00:00Z"
-},
-{
 "feed": "sub-zeteo",
 "title": "👀 Check Out Who’s Praising Zeteo",
 "link": "https://zeteo.com/p/check-out-whos-praising-zeteo",
@@ -385,12 +409,6 @@
 "title": "Lawmakers release final report on Epstein’s Zorro Ranch failures",
 "link": "https://www.newsnationnow.com/crime/epstein-zorro-ranch-new-mexico-report-failures/",
 "published": "2026-12-31T15:04:20Z"
-},
-{
-"feed": "washington-examiner",
-"title": "The Democratic Party’s support of Cuban socialism",
-"link": "https://www.washingtonexaminer.com/op-eds/4848207/cuba-strike-democrats-communist-regime/",
-"published": "2026-12-31T15:00:00Z"
 },
 {
 "feed": "cbs-politics",
@@ -1251,12 +1269,6 @@
 "published": "2026-12-30T03:13:51Z"
 },
 {
-"feed": "fox-politics",
-"title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
-"link": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
-"published": "2026-12-30T03:07:41Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Sam Altman's doomsday bunker is common among elites: Consultant",
 "link": "https://www.newsnationnow.com/politics/sam-altman-doomsday-bunker/",
@@ -1353,12 +1365,6 @@
 "published": "2026-12-29T22:58:28Z"
 },
 {
-"feed": "npr-politics",
-"title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
-"link": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
-"published": "2026-12-29T22:10:55Z"
-},
-{
 "feed": "sub-free-press",
 "title": "Niall Ferguson: What I Got Right and Wrong in 2026",
 "link": "https://www.thefp.com/p/niall-ferguson-what-i-got-right-and",
@@ -1447,36 +1453,6 @@
 "title": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
 "link": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
 "published": "2026-12-29T17:53:36Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Ex-Venezuelan President Nicolás Maduro could face new charges: Trump",
-"link": "https://www.newsnationnow.com/world/venezuelan-maduro-charges-trump/",
-"published": "2026-12-29T17:44:13Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Screw It. Impeach Him.",
-"link": "https://www.thebulwark.com/p/screw-it-impeach-him-trump",
-"published": "2026-12-29T17:35:57Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-"link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
-"published": "2026-12-29T17:26:06Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Incoming House Armed Services chair sees 'no justification' for Cuba strikes",
-"link": "https://www.newsnationnow.com/politics/adam-smith-armed-services-chair-cuba/",
-"published": "2026-12-29T17:17:54Z"
-},
-{
-"feed": "the-bulwark",
-"title": "Trump Is the Real Imminent Threat | Morning Shots",
-"link": "https://www.thebulwark.com/p/trump-is-the-real-imminent-threat",
-"published": "2026-12-29T17:04:14Z"
 }
 ]
 }
