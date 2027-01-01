@@ -1,5 +1,5 @@
 {
-"asOf": "2027-01-01T10:31:22Z",
+"asOf": "2027-01-01T11:28:44Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,7 +9,7 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 3,
+"items": 2,
 "newest": "2027-01-01T06:58:36Z"
 },
 {
@@ -19,7 +19,7 @@
 "url": "https://www.cbsnews.com/latest/rss/politics",
 "ok": true,
 "status": 200,
-"items": 24,
+"items": 23,
 "newest": "2027-01-01T03:50:41Z"
 },
 {
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2027-01-01T10:00:44Z"
+"newest": "2027-01-01T11:00:26Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 16,
-"newest": "2026-12-31T14:41:52Z"
+"items": 11,
+"newest": "2027-01-01T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -69,7 +69,7 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 27,
+"items": 26,
 "newest": "2027-01-01T03:41:21Z"
 },
 {
@@ -79,7 +79,7 @@
 "url": "https://feeds.npr.org/1014/rss.xml",
 "ok": true,
 "status": 200,
-"items": 10,
+"items": 9,
 "newest": "2027-01-01T09:16:06Z"
 },
 {
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 7,
-"newest": "2027-01-01T10:02:55Z"
+"newest": "2027-01-01T11:00:57Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 11,
-"newest": "2027-01-01T00:48:48Z"
+"items": 12,
+"newest": "2027-01-01T11:02:03Z"
 },
 {
 "id": "the-dispatch",
@@ -259,7 +259,7 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 8,
+"items": 7,
 "newest": "2027-01-01T06:02:00Z"
 },
 {
@@ -280,39 +280,105 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2027-01-01T10:25:00Z"
+"newest": "2027-01-01T11:20:00Z"
 }
 ],
 "items": [
 {
 "feed": "washington-examiner",
-"title": "How Rubio strangled Cuba to the point that it cannot afford to respond",
-"link": "https://www.washingtonexaminer.com/premium/4846705/how-marco-rubio-strangled-cuba/",
-"published": "2027-01-01T10:25:00Z"
+"title": "Democrat-aligned Electoral College plan within striking distance of 2028",
+"link": "https://www.washingtonexaminer.com/premium/4845791/democrat-aligned-electoral-college-plan-within-striking-distance-of-2028/",
+"published": "2027-01-01T11:20:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "Why do feuding rockers fascinate us?",
-"link": "https://www.washingtonexaminer.com/premium/4845125/rockstar-feuds-sibling-rivalry-romantic-tension/",
-"published": "2027-01-01T10:20:00Z"
+"title": "Congressional Dems mull how to pay for Trump policy-reversals as new majority",
+"link": "https://www.washingtonexaminer.com/premium/4845754/congressional-democrats-now-in-the-majority-wrestle-with-how-to-pay-for-trump-policy-reversal-proposals-some-suggest-ditching-fiscal-offsets/",
+"published": "2027-01-01T11:10:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "The Washington Wizards show the perils of quiet quitting",
-"link": "https://www.washingtonexaminer.com/premium/4834052/quiet-quitting-basketball-court-washington-wizards/",
-"published": "2027-01-01T10:15:00Z"
+"title": "Talarico’s church rejects ‘Lord’ and ‘King’ titles for Jesus Christ",
+"link": "https://www.washingtonexaminer.com/premium/4845864/james-talarico-church-rejects-lord-king-jesus-christmas-hymns/",
+"published": "2027-01-01T11:05:00Z"
+},
+{
+"feed": "the-bulwark",
+"title": "The Lasting Legacy of ‘True Grit’",
+"link": "https://www.thebulwark.com/p/the-lasting-legacy-of-true-grit",
+"published": "2027-01-01T11:02:03Z"
+},
+{
+"feed": "sub-free-press",
+"title": "TGIF: Not the Pope’s Personal Pet",
+"link": "https://www.thefp.com/p/tgif-not-the-popes-personal-pet",
+"published": "2027-01-01T11:00:57Z"
+},
+{
+"feed": "fox-politics",
+"title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
+"link": "https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
+"published": "2027-01-01T11:00:26Z"
+},
+{
+"feed": "national-review",
+"title": "California Promotes a Failing School District",
+"link": "https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
+"published": "2027-01-01T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Forrest McDonald and the Sixth Street Redemption",
+"link": "https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
+"published": "2027-01-01T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "<i>Club Kid</i>: A Broken-Family Movie",
+"link": "https://www.nationalreview.com/article/club-kid-a-broken-family-movie",
+"published": "2027-01-01T11:00:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "The last semester before a second career",
-"link": "https://www.washingtonexaminer.com/premium/4845084/last-semester-college-senioritis/",
-"published": "2027-01-01T10:10:00Z"
+"title": "Trump may face pressure to target employers hiring illegal immigrants in second half of presidency",
+"link": "https://www.washingtonexaminer.com/policy/immigration/4839740/trump-pressure-target-employers-hiring-illegal-immigrants-second-half-of-presidency/",
+"published": "2027-01-01T11:00:00Z"
 },
 {
 "feed": "washington-examiner",
-"title": "Clint Eastwood, 1930-2026",
-"link": "https://www.washingtonexaminer.com/magazine-obituary/4845879/obituary-clint-eastwood-1930-2026-man-with-no-name-hollywood-stardom/",
-"published": "2027-01-01T10:05:00Z"
+"title": "Democrats are coming into a cushy Senate majority. They’ll still need GOP votes",
+"link": "https://www.washingtonexaminer.com/news/senate/4842896/democrats-senate-majority-still-need-republican-votes/",
+"published": "2027-01-01T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Cuba, and the Left’s “Responsibility to Protect” hypocrisy",
+"link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4848461/cuba-left-responsibility-to-protect-hypocrisy/",
+"published": "2027-01-01T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "What happens when Cuba has nothing left to lose?",
+"link": "https://www.washingtonexaminer.com/in_focus/4848800/what-happens-cuba-nothing-left-lose/",
+"published": "2027-01-01T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Trump hands GOP fresh headaches as Democrats seize Congress",
+"link": "https://www.washingtonexaminer.com/news/senate/4849108/trump-hands-gop-fresh-headaches-democrats-seize-congress/",
+"published": "2027-01-01T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Demographic dusk hits retail",
+"link": "https://www.washingtonexaminer.com/premium/4846966/demographic-dusk-hits-retail-childrens-stores/",
+"published": "2027-01-01T10:55:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Three cheers for the Protect College Sports Act",
+"link": "https://www.washingtonexaminer.com/premium/4845980/three-cheers-for-the-protect-college-sports-act-ncaa-enforcement-recruitment-coach-power/",
+"published": "2027-01-01T10:50:00Z"
 },
 {
 "feed": "sub-free-press",
@@ -328,27 +394,9 @@
 },
 {
 "feed": "fox-politics",
-"title": "Firebrands, newcomers, and dark horses: Political rising stars in both parties to watch heading into 2027",
+"title": "Firebrands, newcomers and dark horses: Political rising stars in both parties to watch heading into 2027",
 "link": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027",
 "published": "2027-01-01T10:00:44Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Democrats eye Trump administration’s no-bid contracts as they prepare oversight investigations",
-"link": "https://www.washingtonexaminer.com/news/investigations/4837988/democrats-eye-trump-administrations-no-bid-contracts-as-they-prepare-oversight-investigations/",
-"published": "2027-01-01T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Big things in store for nuclear power in 2027",
-"link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4838713/nuclear-2027-site-reviews-reopening-power-plants/",
-"published": "2027-01-01T10:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Five hopes for 2027",
-"link": "https://www.washingtonexaminer.com/opinion/editorials/4847104/five-hopes-for-2027/",
-"published": "2027-01-01T10:00:00Z"
 },
 {
 "feed": "npr-politics",
@@ -387,12 +435,6 @@
 "published": "2027-01-01T05:22:10Z"
 },
 {
-"feed": "washington-examiner",
-"title": "California Supreme Court rejects Newsom bid to commute hundreds of death sentences",
-"link": "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/",
-"published": "2027-01-01T04:27:03Z"
-},
-{
 "feed": "fox-politics",
 "title": "California Supreme Court blocks Newsom's death row clemency push",
 "link": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
@@ -403,12 +445,6 @@
 "title": "California high court rejects Newsom's request on death row commutations",
 "link": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
 "published": "2027-01-01T03:50:41Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Newsom opts California into Trump’s education tax program",
-"link": "https://www.washingtonexaminer.com/policy/education/4849531/newsom-california-trump-education-tax-program/",
-"published": "2027-01-01T03:47:25Z"
 },
 {
 "feed": "newsnation-politics",
@@ -1191,12 +1227,6 @@
 "published": "2026-12-30T17:31:06Z"
 },
 {
-"feed": "fox-politics",
-"title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-"link": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-"published": "2026-12-30T17:30:37Z"
-},
-{
 "feed": "thehill-campaign",
 "title": "Carville calls on Democrats to launch Trump impeachment proceedings 'pronto'",
 "link": "https://thehill.com/the-120/6308300-democrats-plan-trump-impeachment/",
@@ -1297,90 +1327,6 @@
 "title": "The Year in Popular Information",
 "link": "https://popular.info/p/the-year-in-popular-information-4ff",
 "published": "2026-12-30T11:30:39Z"
-},
-{
-"feed": "the-dispatch",
-"title": "Happy New Year!",
-"link": "https://thedispatch.com/newsletter/morning/happy-new-year-2027/",
-"published": "2026-12-30T11:27:34Z"
-},
-{
-"feed": "abc-politics",
-"title": "South Asians to take elected offices across the US, a first in some states",
-"link": "https://abcnews.com/Politics/wireStory/south-asians-elected-offices-us-new-year-states-139255168",
-"published": "2026-12-30T11:14:21Z"
-},
-{
-"feed": "sub-free-press",
-"title": "The Free Press Heroes of the Year. Niall Ferguson Grades His Predictions. Plus. . .",
-"link": "https://www.thefp.com/p/the-free-press-heroes-of-the-year",
-"published": "2026-12-30T11:00:56Z"
-},
-{
-"feed": "national-review",
-"title": "Taiwan Is Not China",
-"link": "https://www.nationalreview.com/article/taiwan-is-not-china",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "António Guterres Leaves a Diminished U.N.",
-"link": "https://www.nationalreview.com/article/ant-nio-guterres-leaves-a-diminished-u-n",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "William Barclay Allen, R.I.P.",
-"link": "https://www.nationalreview.com/article/william-barclay-allen-r-i-p",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "The Cuban Regime Is Not the Victim",
-"link": "https://www.nationalreview.com/article/the-cuban-regime-is-not-the-victim",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Trump Follows in Biden’s Foreign-Policy Footsteps",
-"link": "https://www.nationalreview.com/article/trump-follows-in-biden-foreign-policy-footsteps",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Trump Cuts to Medicare Advantage Violate Campaign Promise to Seniors",
-"link": "https://www.nationalreview.com/article/trump-cuts-to-medicare-advantage-violate-campaign-promise-to-seniors",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Zach Lahn Lost Iowa. Now He’s Plotting MAHA’s Next Steps",
-"link": "https://www.nationalreview.com/article/zach-lahn-lost-iowa-now-he-s-plotting-maha-s-next-steps",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "<i>Wildwood</i>: Weird Politics for Weird Children",
-"link": "https://www.nationalreview.com/article/wildwood-weird-politics-for-weird-children",
-"published": "2026-12-30T11:00:00Z"
-},
-{
-"feed": "cbs-politics",
-"title": "Netanyahu refusing to leave prime minister's residence, citing security",
-"link": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-"published": "2026-12-30T10:58:15Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Judge says Trump's paid early access to Truth Social posts likely violates First Amendment",
-"link": "https://www.newsnationnow.com/politics/truth-api-judge-ruling-trump-truth-social/",
-"published": "2026-12-30T10:57:07Z"
-},
-{
-"feed": "npr-politics",
-"title": "Five moments that defined the U.S.-Cuba relationship",
-"link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-"published": "2026-12-30T10:45:00Z"
 }
 ]
 }
