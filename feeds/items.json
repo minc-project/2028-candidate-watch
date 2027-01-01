@@ -1,5 +1,5 @@
 {
-"asOf": "2027-01-01T16:56:35Z",
+"asOf": "2027-01-01T17:41:47Z",
 "hours": 48,
 "feeds": [
 {
@@ -9,8 +9,8 @@
 "url": "https://abcnews.com/abcnews/politicsheadlines",
 "ok": true,
 "status": 200,
-"items": 2,
-"newest": "2027-01-01T14:10:21Z"
+"items": 3,
+"newest": "2027-01-01T17:15:56Z"
 },
 {
 "id": "cbs-politics",
@@ -60,7 +60,7 @@
 "ok": true,
 "status": 200,
 "items": 12,
-"newest": "2027-01-01T15:31:51Z"
+"newest": "2027-01-01T17:14:04Z"
 },
 {
 "id": "newsnation-politics",
@@ -69,8 +69,8 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 27,
-"newest": "2027-01-01T15:30:29Z"
+"items": 28,
+"newest": "2027-01-01T17:17:58Z"
 },
 {
 "id": "npr-politics",
@@ -99,8 +99,8 @@
 "url": "https://www.thefp.com/feed",
 "ok": true,
 "status": 200,
-"items": 7,
-"newest": "2027-01-01T11:00:57Z"
+"items": 8,
+"newest": "2027-01-01T17:00:38Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -249,7 +249,7 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 11,
+"items": 10,
 "newest": "2027-01-01T11:02:03Z"
 },
 {
@@ -259,8 +259,8 @@
 "url": "https://thedispatch.com/feed/",
 "ok": true,
 "status": 200,
-"items": 6,
-"newest": "2027-01-01T06:02:00Z"
+"items": 7,
+"newest": "2027-01-01T17:00:00Z"
 },
 {
 "id": "thehill-campaign",
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 5,
+"items": 4,
 "newest": "2026-12-31T16:32:34Z"
 },
 {
@@ -280,10 +280,46 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2027-01-01T16:00:00Z"
+"newest": "2027-01-01T17:33:43Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "China looks to tighten government control over AI with new draft law",
+"link": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
+"published": "2027-01-01T17:33:43Z"
+},
+{
+"feed": "newsnation-politics",
+"title": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
+"link": "https://www.newsnationnow.com/politics/trump-faces-lame-duck-reality-while-eyeing-bipartisan-opportunities/",
+"published": "2027-01-01T17:17:58Z"
+},
+{
+"feed": "abc-politics",
+"title": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter",
+"link": "https://abcnews.com/Politics/wireStory/ohio-rep-jim-jordan-prepares-lead-republican-minority-139297095",
+"published": "2027-01-01T17:15:56Z"
+},
+{
+"feed": "nbc-politics",
+"title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+"link": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886",
+"published": "2027-01-01T17:14:04Z"
+},
+{
+"feed": "sub-free-press",
+"title": "The Rise and Fall of the American Girl Doll",
+"link": "https://www.thefp.com/p/the-rise-and-fall-of-the-american-girl-doll",
+"published": "2027-01-01T17:00:38Z"
+},
+{
+"feed": "the-dispatch",
+"title": "The Limits of Coalition Politics",
+"link": "https://thedispatch.com/newsletter/gfile/post-trump-right-coalition-politics/",
+"published": "2027-01-01T17:00:00Z"
+},
 {
 "feed": "cbs-politics",
 "title": "U.S. intel officials reveal details about Cuba drone program",
@@ -421,12 +457,6 @@
 "title": "Christian voters told us what issues Republicans need to take seriously",
 "link": "https://www.washingtonexaminer.com/op-eds/4848311/ohio-christian-voters-gop-2028/",
 "published": "2027-01-01T13:00:00Z"
-},
-{
-"feed": "washington-examiner",
-"title": "California Democrat crime reforms keep helping convicted rapists",
-"link": "https://www.washingtonexaminer.com/premium/4847004/california-democrat-crime-reforms-keep-helping-convicted-rapists/",
-"published": "2027-01-01T12:16:56Z"
 },
 {
 "feed": "nbc-politics",
@@ -634,7 +664,7 @@
 },
 {
 "feed": "npr-politics",
-"title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+"title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
 "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
 "published": "2026-12-31T23:16:36Z"
 },
@@ -685,12 +715,6 @@
 "title": "From Pop-Tarts to Mayo, the ACC fed a tough diet of postseason losses",
 "link": "https://abcnews.com/Politics/wireStory/pop-tarts-mayo-acc-fed-tough-diet-postseason-139288081",
 "published": "2026-12-31T21:39:10Z"
-},
-{
-"feed": "nbc-politics",
-"title": "Incoming House Armed Services chair ‘deeply ambivalent’ about impeaching Trump",
-"link": "https://www.nbcnews.com/meet-the-press/video/incoming-house-armed-services-chair-deeply-ambivalent-about-impeaching-trump-276155973584",
-"published": "2026-12-31T21:33:34Z"
 },
 {
 "feed": "fox-politics",
@@ -1273,18 +1297,6 @@
 "title": "JFK assassination: The mob, Marilyn Monroe and other theories",
 "link": "https://www.newsnationnow.com/jesse-weber-live/who-killed-jfk-newsnation-special/",
 "published": "2026-12-30T17:43:58Z"
-},
-{
-"feed": "the-bulwark",
-"title": "The Make-A-Wish Presidency",
-"link": "https://www.thebulwark.com/p/the-make-a-wish-presidency",
-"published": "2026-12-30T17:31:06Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "Carville calls on Democrats to launch Trump impeachment proceedings 'pronto'",
-"link": "https://thehill.com/the-120/6308300-democrats-plan-trump-impeachment/",
-"published": "2026-12-30T17:29:26Z"
 }
 ]
 }
