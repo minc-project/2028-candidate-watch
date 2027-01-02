@@ -1,5 +1,5 @@
 {
-"asOf": "2027-01-02T10:15:28Z",
+"asOf": "2027-01-02T11:15:36Z",
 "hours": 48,
 "feeds": [
 {
@@ -30,7 +30,7 @@
 "ok": true,
 "status": 200,
 "items": 25,
-"newest": "2027-01-02T03:29:27Z"
+"newest": "2027-01-02T11:00:06Z"
 },
 {
 "id": "free-beacon",
@@ -49,8 +49,8 @@
 "url": "https://www.nationalreview.com/feed/",
 "ok": true,
 "status": 200,
-"items": 11,
-"newest": "2027-01-02T03:49:24Z"
+"items": 10,
+"newest": "2027-01-02T11:00:00Z"
 },
 {
 "id": "nbc-politics",
@@ -69,7 +69,7 @@
 "url": "https://www.newsnationnow.com/politics/feed/",
 "ok": true,
 "status": 200,
-"items": 32,
+"items": 31,
 "newest": "2027-01-02T04:28:43Z"
 },
 {
@@ -100,7 +100,7 @@
 "ok": true,
 "status": 200,
 "items": 12,
-"newest": "2027-01-02T02:35:14Z"
+"newest": "2027-01-02T11:01:46Z"
 },
 {
 "id": "sub-jim-acosta",
@@ -249,8 +249,8 @@
 "url": "https://www.thebulwark.com/feed",
 "ok": true,
 "status": 200,
-"items": 8,
-"newest": "2027-01-02T01:48:44Z"
+"items": 9,
+"newest": "2027-01-02T11:01:51Z"
 },
 {
 "id": "the-dispatch",
@@ -269,7 +269,7 @@
 "url": "https://thehill.com/homenews/campaign/feed/",
 "ok": true,
 "status": 200,
-"items": 3,
+"items": 1,
 "newest": "2026-12-31T16:32:34Z"
 },
 {
@@ -280,10 +280,94 @@
 "ok": true,
 "status": 200,
 "items": 10,
-"newest": "2027-01-02T10:00:00Z"
+"newest": "2027-01-02T11:05:00Z"
 }
 ],
 "items": [
+{
+"feed": "washington-examiner",
+"title": "Looking ahead to religion and politics in 2027",
+"link": "https://www.washingtonexaminer.com/premium/4846403/faith-on-the-docket-in-the-chamber/",
+"published": "2027-01-02T11:05:00Z"
+},
+{
+"feed": "the-bulwark",
+"title": "Sarah Saw the GOP Collapse Coming but Couldn’t Quite Believe It (w/ Conor Kilgore)",
+"link": "https://www.thebulwark.com/p/sarah-saw-the-gop-collapse-coming",
+"published": "2027-01-02T11:01:51Z"
+},
+{
+"feed": "sub-free-press",
+"title": "Nobody Said Motherhood Is Easy. Plus. . .",
+"link": "https://www.thefp.com/p/nobody-said-motherhood-is-easy-plus",
+"published": "2027-01-02T11:01:46Z"
+},
+{
+"feed": "fox-politics",
+"title": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+"link": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
+"published": "2027-01-02T11:00:06Z"
+},
+{
+"feed": "national-review",
+"title": "The U.S. Must Be Ready to Deploy a Modern Nuclear ICBM Force",
+"link": "https://www.nationalreview.com/article/the-u-s-must-be-ready-to-deploy-a-modern-nuclear-icbm-force",
+"published": "2027-01-02T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "Van Eyck’s Portraits, on View in London",
+"link": "https://www.nationalreview.com/article/van-eyck-s-portraits-on-view-in-london",
+"published": "2027-01-02T11:00:00Z"
+},
+{
+"feed": "national-review",
+"title": "America Didn’t Bring War to Ukraine",
+"link": "https://www.nationalreview.com/article/america-didn-t-bring-war-to-ukraine",
+"published": "2027-01-02T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "First round of January Social Security payments goes out in 11 days",
+"link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4817245/first-round-january-social-security-11-days/",
+"published": "2027-01-02T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Five ways Trump, congressional GOP, and Janeese Lewis George could clash over DC’s future",
+"link": "https://www.washingtonexaminer.com/news/white-house/4838531/five-ways-trump-janeese-lewis-george-clash-dc-future/",
+"published": "2027-01-02T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "The liberal media’s renewed war on JK Rowling",
+"link": "https://www.washingtonexaminer.com/in_focus/4849785/liberal-media-renewed-war-jk-rowling/",
+"published": "2027-01-02T11:00:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "A time to build: Review of ‘Why We Can’t Have Nice Things’",
+"link": "https://www.washingtonexaminer.com/premium/4845157/books-a-time-to-build-red-tape-government-agencies-should-face-less-scrutiny-argument/",
+"published": "2027-01-02T10:50:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "Clint Eastwood was a star in front of the camera, and brilliant behind it",
+"link": "https://www.washingtonexaminer.com/premium/4846287/dont-overlook-clint-eastwood-auteur/",
+"published": "2027-01-02T10:45:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "New book revisits J.R.R. Tolkien, C.S. Lewis, and the other Inklings",
+"link": "https://www.washingtonexaminer.com/premium/4845094/tolkien-inklings-men-of-the-west-bradley-birzer-book-review/",
+"published": "2027-01-02T10:35:00Z"
+},
+{
+"feed": "washington-examiner",
+"title": "This show gets Austen all wrong",
+"link": "https://www.washingtonexaminer.com/premium/4845089/tv-this-show-gets-austen-all-wrong-badly-chosen-actors-bland-performances/",
+"published": "2027-01-02T10:25:00Z"
+},
 {
 "feed": "washington-examiner",
 "title": "A new left-wing bloc is heading to the Senate. How does it differ?",
@@ -307,12 +391,6 @@
 "title": "Congress is getting younger after Democratic victories, AP analysis shows",
 "link": "https://abcnews.com/Politics/wireStory/congress-younger-after-democratic-victories-ap-analysis-shows-139309477",
 "published": "2027-01-02T07:14:49Z"
-},
-{
-"feed": "washington-examiner",
-"title": "IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman",
-"link": "https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/",
-"published": "2027-01-02T06:17:22Z"
 },
 {
 "feed": "the-dispatch",
@@ -351,12 +429,6 @@
 "published": "2027-01-02T03:49:24Z"
 },
 {
-"feed": "washington-examiner",
-"title": "Vance calls US troops best in the world in first comments since new strikes",
-"link": "https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/",
-"published": "2027-01-02T03:45:52Z"
-},
-{
 "feed": "fox-politics",
 "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
 "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
@@ -375,46 +447,16 @@
 "published": "2027-01-02T03:04:05Z"
 },
 {
-"feed": "washington-examiner",
-"title": "‘Mother of All Bombs’ used on Iran for first time in new year strikes",
-"link": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
-"published": "2027-01-02T02:56:22Z"
-},
-{
-"feed": "washington-examiner",
-"title": "US prepares for possible second round of Cuba strikes: Report",
-"link": "https://www.washingtonexaminer.com/policy/defense/4849915/us-prepares-second-round-cuba-strikes/",
-"published": "2027-01-02T02:54:31Z"
-},
-{
 "feed": "newsnation-politics",
-"title": "LIVE Updates: Israeli military targeting Iran's supreme leader",
+"title": "LIVE Updates: Iran's president vows 'crushing' response to attacks",
 "link": "https://www.newsnationnow.com/politics/live-updates-mother-of-all-bombs-used-in-new-iran-strikes/",
 "published": "2027-01-02T02:53:42Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Ro Khanna pledges to ‘introduce articles of impeachment’ against Trump over Iran and Cuba",
-"link": "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
-"published": "2027-01-02T02:39:14Z"
 },
 {
 "feed": "sub-free-press",
 "title": "Why Trump Struck Iran Now",
 "link": "https://www.thefp.com/p/why-trump-struck-iran-now",
 "published": "2027-01-02T02:35:14Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Iran hits Israel and the UAE in retaliatory strikes",
-"link": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/",
-"published": "2027-01-02T02:32:09Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Democrats vow to take action to end the war in Iran",
-"link": "https://www.washingtonexaminer.com/policy/foreign-policy/4849910/democrats-vow-to-take-action-to-end-the-war-in-iran/",
-"published": "2027-01-02T02:28:22Z"
 },
 {
 "feed": "newsnation-politics",
@@ -457,12 +499,6 @@
 "title": "California Supreme Court rejects Newsom’s death row commutations",
 "link": "https://www.nbcnews.com/nightly-news/video/california-supreme-court-rejects-newsom-s-death-row-commutations-276183621984",
 "published": "2027-01-02T00:57:06Z"
-},
-{
-"feed": "washington-examiner",
-"title": "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers",
-"link": "https://www.washingtonexaminer.com/policy/defense/4849901/trump-says-iran-planned-to-disperse-aerosolized-fentanyl-over-population-centers/",
-"published": "2027-01-02T00:55:05Z"
 },
 {
 "feed": "nbc-politics",
@@ -1161,12 +1197,6 @@
 "published": "2026-12-31T14:11:16Z"
 },
 {
-"feed": "fox-politics",
-"title": "Cuban dissident released but placed under house arrest as repression mounts after US strike",
-"link": "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes",
-"published": "2026-12-31T14:02:51Z"
-},
-{
 "feed": "newsnation-politics",
 "title": "Americans should consider leaving Cuba, US Embassy says",
 "link": "https://www.newsnationnow.com/world/americans-should-consider-leaving-cuba-us-embassy-says/",
@@ -1201,54 +1231,6 @@
 "title": "WAKE FOREST TAKES ON MIGHTY TEXAS",
 "link": "https://www.politicswarroom.com/p/wake-forest-takes-on-mighty-texas",
 "published": "2026-12-31T12:21:13Z"
-},
-{
-"feed": "sub-free-press",
-"title": "More Dinner Parties, Less Shopping, and Other 2027 Resolutions",
-"link": "https://www.thefp.com/p/more-dinner-parties-less-shopping",
-"published": "2026-12-31T11:02:35Z"
-},
-{
-"feed": "national-review",
-"title": "Wishing for a Moon Base",
-"link": "https://www.nationalreview.com/article/wishing-for-a-moon-base",
-"published": "2026-12-31T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Don’t Lift the Social Security Tax Cap",
-"link": "https://www.nationalreview.com/article/don-t-lift-the-social-security-tax-cap",
-"published": "2026-12-31T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "Van Gogh, the King of Tureens, and the Revenge Dress Power Art Auctions to New Heights",
-"link": "https://www.nationalreview.com/article/van-gogh-the-king-of-tureens-and-the-revenge-dress-power-art-auctions-to-new-heights",
-"published": "2026-12-31T11:00:00Z"
-},
-{
-"feed": "national-review",
-"title": "It’s Been Grand: The Republican Party from 1945 to Today",
-"link": "https://www.nationalreview.com/article/it-s-been-grand-the-republican-party-from-1945-to-today",
-"published": "2026-12-31T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "The biggest political winners and losers of 2026",
-"link": "https://thehill.com/homenews/campaign/6303815-trump-midterm-winners-losers/",
-"published": "2026-12-31T11:00:00Z"
-},
-{
-"feed": "thehill-campaign",
-"title": "New laws taking effect in 2027 target transgender athletes, AI and guns",
-"link": "https://thehill.com/homenews/state-watch/6300586-new-state-laws-taking-effect-january/",
-"published": "2026-12-31T11:00:00Z"
-},
-{
-"feed": "newsnation-politics",
-"title": "Trump formally informs Congress of Cuba strikes",
-"link": "https://www.newsnationnow.com/politics/trump-cuba-attack-congress/",
-"published": "2026-12-31T10:32:49Z"
 }
 ]
 }
